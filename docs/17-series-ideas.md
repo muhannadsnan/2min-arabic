@@ -87,6 +87,14 @@ other: Top 10/20 words (vocab Short) · sentences ("I wear…", "I buy…") as a
 story · a ranked Top-7 or quiz filler · a long "Top 50/100 words" video. First pack: **clothes** (Story 2 brings in
 قميص). Planned in the early-February plan session (docs/24 backlog −1).
 
+## One verb, all its forms (owner 2026-11-29)
+
+Take one verb the viewer already knows and show who does it: أنام · تنام · تنامين · ينام · تنام (she) · ننام ·
+تنامون · ينامون … — I / you (m) / you (f) / he / she / we / you all / they. One picture per person (Sami, Lina, the
+family, a group), the same verb on every card, the changing beginning/ending highlighted. Shapes: a course day
+("Who sleeps early?"), a Short per verb (sleep, eat, drink, go, want — verbs from Days 15–35), later a long "Top 10 verbs
+in every form" video. Fits the topic packs (the "3 verbs" step). Lines go on a recording sheet when it's planned.
+
 ## "It's…" — إنه / إنها (owner 2026-11-17)
 
 Stating a fact with إنه (masculine) / إنها (feminine; the ة rule from Day 9): إنه وقت الغداء · إنها غرفة سامي ·

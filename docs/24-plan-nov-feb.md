@@ -90,6 +90,8 @@ cover (Claude makes the hooks ahead) + Hindi/Urdu test · YouTube Posts with the
    words (vocab Short) → "I wear / I buy…" sentences (course day) → 3 verbs → a Sami/Lina mini story → a ranked
    Top-7 / quiz filler → a long "Top 50/100" video. Then house, weather, transport, shopping, kitchen (pick by
    suggest.py). Also: **4 dialects #1** (moved from Fri 11 Dec for Day 38).
+   **One verb, all its forms (owner 29 Nov):** أنام تنام تنامين ينام ننام تنامون ينامون — a course day + one Short per
+   known verb (docs/17).
 0. The Part / compilation of 8 Feb (moved for Story 4) · Story 5+: more Sami/Lina real-life stories (a story week a month)
 1. Month 2 continues (Days 39+): more life questions ("What year were you born?", "Are you married?", "Do you have brothers/sisters?", "What's your favourite season?") + **Arabic by place: at home · at work · at school · at a restaurant**
 2. "Your language is full of Arabic words": Turkish, Indonesian/Malay, Swahili, Persian editions (each also as a trial in that language)
