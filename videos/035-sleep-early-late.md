@@ -43,7 +43,7 @@ This is Month two, Day five, so after your hobby, now your sleep.
 ### 🎬 Scene 3 — The question
 
 🖼️ **Image:** the bedroom at night
-🔤 **On screen:** هل تنام مبكرا أم متأخرا؟ · *hal tanaamu mubakkiran am muta'akhiran?* · Do you sleep early or late?
+🔤 **On screen:** هل تنام مبكرا أم متأخرا؟ · *hal tanamu mubakiran am muta'akhiran?* · Do you sleep early or late?
 
 ```say:narrator
 Here is the question, and it starts with the yes or no word from Day twenty-five, so, do you sleep early or late?
@@ -56,7 +56,7 @@ Here is the question, and it starts with the yes or no word from Day twenty-five
 ### 🎬 Scene 4 — To a woman
 
 🖼️ **Image:** the bedroom at night
-🔤 **On screen:** هل تنامين مبكرا أم متأخرا؟ · *hal tanaamiina mubakkiran am muta'akhiran?* · Do you sleep early or late? (to a woman)
+🔤 **On screen:** هل تنامين مبكرا أم متأخرا؟ · *hal tanamina mubakiran am muta'akhiran?* · Do you sleep early or late? (to a woman)
 
 ```say:narrator
 And when you are asking a woman, the word for you sleep becomes a little longer, with an een sound at the end.
@@ -69,7 +69,7 @@ And when you are asking a woman, the word for you sleep becomes a little longer,
 ### 🎬 Scene 5 — Answer 1: early
 
 🖼️ **Image:** the early-morning sun rising over the roofs, seen through the bedroom window
-🔤 **On screen:** مبكرا · *mubakkiran* · early · Answer 1/2
+🔤 **On screen:** مبكرا · *mubakiran* · early · Answer 1/2
 
 ```say:narrator
 The first answer is early, like the sun coming up over the roofs.
@@ -95,7 +95,7 @@ And the second answer is late, for everyone who is still awake under the moon.
 ### 🎬 Scene 7 — A morning person
 
 🖼️ **Image:** the sunrise window (same as Answer 1)
-🔤 **On screen:** أنام مبكرا، وأستيقظ مبكرا · *anaamu mubakkiran, wa astayqidhu mubakkiran* · I sleep early, and I wake up early.
+🔤 **On screen:** أنام مبكرا، وأستيقظ مبكرا · *anamu mubakiran, wa astayqidhu mubakiran* · I sleep early, and I wake up early.
 
 ```say:narrator
 A morning person says it like this, and the second half means and I wake up early.
@@ -108,7 +108,7 @@ A morning person says it like this, and the second half means and I wake up earl
 ### 🎬 Scene 8 — A night owl
 
 🖼️ **Image:** the moon window (same as Answer 2)
-🔤 **On screen:** أنام متأخرا، بعد منتصف الليل · *anaamu muta'akhiran, ba'da muntasafi allayl* · I sleep late, after midnight.
+🔤 **On screen:** أنام متأخرا، بعد منتصف الليل · *anamu muta'akhiran, baada muntasafi alayl* · I sleep late, after midnight.
 
 ```say:narrator
 And a night owl says it like this, and the last three words mean, after midnight.
@@ -121,7 +121,7 @@ And a night owl says it like this, and the last three words mean, after midnight
 ### 🎬 Scene 9 — Sami's answer
 
 🖼️ **Image:** Sami and Lina on the city balcony in the evening (wide two-shot), Sami talks
-🔤 **On screen:** أنا؟ أنام متأخرا… وأستيقظ متأخرا! · *anaa? anaamu muta'akhiran… wa astayqidhu muta'akhiran!* · Me? I sleep late… and I wake up late!
+🔤 **On screen:** أنا؟ أنام متأخرا… وأستيقظ متأخرا! · *ana? anamu muta'akhiran… wa astayqidhu muta'akhiran!* · Me? I sleep late… and I wake up late!
 
 ```say:narrator
 Now it is time to ask our friend Sami about his nights.
@@ -136,7 +136,7 @@ And I am quite sure that you can already guess what he will tell us.
 ### 🎬 Scene 10 — Sami asks Lina
 
 🖼️ **Image:** over Lina's shoulder: Sami talks (cartoon shot)
-🔤 **On screen:** وأنتِ يا لينا؟ · *wa anti yaa liinaa?* · And you, Lina?
+🔤 **On screen:** وأنتِ يا لينا؟ · *wa anti ya lina?* · And you, Lina?
 
 ```say:narrator
 He goes to bed late and he wakes up late, of course, and then he turns to Lina.
@@ -148,7 +148,7 @@ He goes to bed late and he wakes up late, of course, and then he turns to Lina.
 ### 🎬 Scene 11 — Lina's answer
 
 🖼️ **Image:** over Sami's shoulder: Lina talks (cartoon shot)
-🔤 **On screen:** أنا؟ أنام مبكرا! · *anaa? anaamu mubakkiran!* · Me? I sleep early!
+🔤 **On screen:** أنا؟ أنام مبكرا! · *ana? anamu mubakiran!* · Me? I sleep early!
 
 ```say:lina
 أنا؟ أنام مبكرا!
@@ -167,7 +167,7 @@ Now let's play a little game together, so look at each picture carefully, and th
 ### 🎬 Scene 13 — Answer 1
 
 🖼️ **Image:** the coffee at sunrise
-🔤 **On screen:** مبكرا · *mubakkiran* · early
+🔤 **On screen:** مبكرا · *mubakiran* · early
 
 ```say:teacher
 مبكرا
@@ -195,7 +195,7 @@ And here is the next one, which is exactly how Sami spends his nights.
 ### 🎬 Scene 16 — Your answer: the question
 
 🖼️ **Image:** the laptop at night (same as the scene before: the Arabic question comes before Sami's close-up, owner 29 Nov)
-🔤 **On screen:** وأنت، هل تنام مبكرا أم متأخرا؟ · *wa anta, hal tanaamu mubakkiran am muta'akhiran?* · And you, do you sleep early or late?
+🔤 **On screen:** وأنت، هل تنام مبكرا أم متأخرا؟ · *wa anta, hal tanamu mubakiran am muta'akhiran?* · And you, do you sleep early or late?
 
 ```say:teacher
 وأنت، هل تنام مبكرا أم متأخرا؟
@@ -203,8 +203,7 @@ And here is the next one, which is exactly how Sami spends his nights.
 
 ### 🎬 Scene 17 — Your answer: tell me
 
-🖼️ **Image:** Sami close-up talks — the narrator speaks from the first frame
-🔤 **On screen:** وأنت، هل تنام مبكرا أم متأخرا؟ · *wa anta, hal tanaamu mubakkiran am muta'akhiran?* · And you, do you sleep early or late?
+🖼️ **Image:** Sami close-up talks — the narrator speaks from the first frame; no card (he speaks English, owner 29 Nov)
 
 ```say:narrator
 Now tell me in the comments, are you early or late, and remember, even one word from today is perfect.

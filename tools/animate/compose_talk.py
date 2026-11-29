@@ -53,7 +53,7 @@ def keyed(path, mirror=False):
     return im
 
 
-def place(canvas, im, x, h, bg_mean):
+def place(canvas, im, x, h, bg_mean, drop=0):
     hh = int(H * h); ww = int(im.width * hh / im.height)
     ch = im.resize((ww, hh), Image.LANCZOS)
     arr = np.asarray(ch, dtype=np.float32)
@@ -64,7 +64,7 @@ def place(canvas, im, x, h, bg_mean):
     sh = Image.new("L", (W, H), 0)
     ImageDraw.Draw(sh).ellipse((x0 + ww * 0.15, H - 60, x0 + ww * 0.85, H + 60), fill=90)
     canvas = Image.composite(Image.new("RGB", (W, H), (20, 15, 10)), canvas, sh.filter(ImageFilter.GaussianBlur(40)))
-    canvas.paste(ch, (x0, H - hh), ch)
+    canvas.paste(ch, (x0, H - hh + int(drop)), ch)   # drop: px lower, under the scene's card (owner 2026-11-29)
     return canvas
 
 
@@ -132,7 +132,7 @@ def main():
                         c = place_free(c, keyed(k, l.get("mirror", False)), l.get("x", 0.5), l["top"], l["height"], bg_mean,
                                        l.get("edge"), l.get("blur", 0))
                     else:
-                        c = place(c, keyed(k, l.get("mirror", False)), l["x"], l["h"], bg_mean)
+                        c = place(c, keyed(k, l.get("mirror", False)), l["x"], l["h"], bg_mean, l.get("drop", 0))
                 frames_cache[keys] = np.asarray(c, dtype=np.float32)
             cur = frames_cache[keys]
             if prev_key is not None and keys != prev_key:

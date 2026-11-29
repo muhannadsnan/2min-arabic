@@ -21,13 +21,13 @@ Do You Sleep Early or Late? Say It in Arabic | Conversation · Month 2
 Month 2, Day 5 — ask «do you sleep early or late?» in Arabic and answer like a morning person or a night owl. And Sami? He sleeps late… and wakes up late!
 
 🌙 Ask and answer:
-hal tanaamu mubakkiran am muta'akhiran? — Do you sleep early or late? — ⁧هل تنام مبكرا أم متأخرا؟⁩
-hal tanaamiina mubakkiran am muta'akhiran? — (to a woman) — ⁧هل تنامين مبكرا أم متأخرا؟⁩
-anaamu mubakkiran, wa astayqidhu mubakkiran — I sleep early, and I wake up early. — ⁧أنام مبكرا، وأستيقظ مبكرا⁩
-anaamu muta'akhiran, ba'da muntasafi allayl — I sleep late, after midnight. — ⁧أنام متأخرا، بعد منتصف الليل⁩
+hal tanamu mubakiran am muta'akhiran? — Do you sleep early or late? — ⁧هل تنام مبكرا أم متأخرا؟⁩
+hal tanamina mubakiran am muta'akhiran? — (to a woman) — ⁧هل تنامين مبكرا أم متأخرا؟⁩
+anamu mubakiran, wa astayqidhu mubakiran — I sleep early, and I wake up early. — ⁧أنام مبكرا، وأستيقظ مبكرا⁩
+anamu muta'akhiran, baada muntasafi alayl — I sleep late, after midnight. — ⁧أنام متأخرا، بعد منتصف الليل⁩
 
 ☀️ 2 answers:
-mubakkiran — early — ⁧مبكرا⁩
+mubakiran — early — ⁧مبكرا⁩
 muta'akhiran — late — ⁧متأخرا⁩
 
 ▶️ Start from Day 1: https://youtu.be/XTQXhypYDLU
@@ -95,6 +95,7 @@ Month 2, Day 5 ✅ Early or late? Answer in Arabic: أنام مبكرا or أن�
 
 ## Quality check (Claude)
 - **Rebuilt Sun 29 Nov (owner feedback):** sunrise through the window instead of the clock, simple transliteration (muta'akhiran, wa astayqidhu, wa anta), over-the-shoulder shots facing each other, the closing question over the laptop before Sami's close-up. 2:14.4 · −14.1 LUFS · peak −2.3 dB · 64 captions (12 timed from the voiceover timeline: Whisper skipped 28–57 s, the lines checked by a separate transcription) · metadata 0 FAIL.
+  Round 2 (same day): no doubled letters (mubakiran, tanamu, ya lina; baada for بعد — ع keeps the double vowel), Sami's over-the-shoulder shot with Lina's back bigger in front, no card on the narrator's English scene, people sit under every card. 64 captions.
 
 - Gate: **SHIP 7/7** — 035, Sun 29 Nov · 1 Hook ✅ "What if you could tell an Arab when your day really starts, not just say good morning?" + EARLY OR LATE? over Sami's close-up, narrator from 0.0 s · 2 Pair ✅ EARLY OR LATE? + مبكرا on the moon window from the video · 3 Promise ✅ (the question, both answers, Sami's answer at ~79 s) · 4 Length ✅ 2:14.4 · 5 Ending ✅ share hook → teaser → subscribe → goodbye · 6 Distinct ✅ (one either/or question + two whole-life sentences, vs Day 34's 6-word list) · 7 Metadata ✅ (21/21)
 - All Arabic real: your sheet B 14–22 + Koki's «أنا؟ أنام مبكرا!» (29 Nov). Narrator: 9 lines reworded until the audio gate was clean (rushed lines).

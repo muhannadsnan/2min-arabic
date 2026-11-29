@@ -10,7 +10,9 @@ complicated prefix grammar, not a sound"):
   "alqiraa'a"; inside a phrase the article keeps its own spelling: "hiwaayatii r-rasm" → "hiwaayatii arrasm";
 - no capital letters for the "heavy" sounds: S D T H Z DH → s d t h z dh;
 - a doubled two-letter sound is written once: khkh → kh, shsh → sh, thth → th, dhdh → dh, ghgh → gh.
-Long vowels (aa, ii, uu) and the apostrophe (a short break) stay: they help reading.
+- long vowels are written once (owner, same day: aa reads like a madda; muusiiqaa -> musiqa):
+  maa hiwaayatuki -> ma hiwayatuki, al-muusiiqaa -> almusiqa, liinaa -> lina.
+- no doubled letters at all (mubakiran, uhibu, arasm) — a doubled vowel only for ع: ba'da → baada.\nThe apostrophe (a short break, hamza) stays.
 """
 import pathlib
 import re
@@ -26,9 +28,28 @@ def simplify(s: str) -> str:
     s = re.sub(r"(^|[\s?!,…])l-", r"\1al", s)          # "l-layl" → "allayl"
     s = re.sub(r"-", "", s)                            # the article joins its word: "at-taSwiir" → "attaSwiir"
     s = s.lower()
-    for d in ("kh", "sh", "th", "dh", "gh"):
-        s = s.replace(d + d, d)
-    return s
+    out = []
+    for tok in s.split(" "):
+        if "\x02" not in tok:   # a word with ع keeps its doubled vowel (below)
+            for d in ("kh", "sh", "th", "dh", "gh"):
+                tok = tok.replace(d + d, d)
+            tok = re.sub(r"([aiu])\1+", r"\1", tok)   # owner 29 Nov: "muusiiqaa: enough is musiqa"
+            tok = re.sub(r"([b-df-hj-np-tv-z])\1", r"\1", tok)   # "a doubled letter should be mostly for ع"
+        out.append(tok)
+    s = " ".join(out)
+    s = re.sub(r"([aiu])\x01", r"\1\1", s)   # ع after a vowel: ba'da → baada
+    s = re.sub(r"\x01([aiu])", r"\1\1", s)   # ع before a vowel: 'arabi → aarabi
+    return s.replace("\x01", "").replace("\x02", "")
+
+
+def mark_ain(arabic: str, translit: str) -> str:
+    """words with ع: their apostrophe becomes a doubled vowel (owner 29 Nov: the doubled letter is for ع), and the
+    word is flagged so its doubled vowel survives a re-run"""
+    aw = [w for w in re.split(r"[\s،,.؟?!…]+", arabic) if w]
+    tw = translit.split(" ")
+    if "ع" not in arabic or len(aw) != len(tw):
+        return translit
+    return " ".join(t.replace("'", "\x01") + "\x02" if "ع" in a else t for a, t in zip(aw, tw))
 
 
 def fix_script(text: str):
@@ -38,7 +59,7 @@ def fix_script(text: str):
             head, rest = line.split(":**", 1)
             parts = rest.split(" · ")
             if len(parts) > 1 and ARABIC.search(parts[0]) and parts[1].strip().startswith("*"):
-                new = "*" + simplify(parts[1].strip().strip("*")) + "*"
+                new = "*" + simplify(mark_ain(parts[0], parts[1].strip().strip("*"))) + "*"
                 if new != parts[1].strip():
                     changes.append((parts[1].strip(), new))
                     parts[1] = " " + new if parts[1].startswith(" ") else new
@@ -54,7 +75,8 @@ def fix_description(text: str):
         if "⁧" in line and " — " in line:
             pre, post = line.split(" — ", 1)
             m = re.match(r"^(\W*)(.*)$", pre)
-            new = m.group(1) + simplify(m.group(2))
+            ar = line[line.find("\u2067") + 1:line.find("\u2069")] if "\u2069" in line else ""
+            new = m.group(1) + simplify(mark_ain(ar, m.group(2)))
             if new != pre:
                 changes.append((pre, new))
                 line = new + " — " + post

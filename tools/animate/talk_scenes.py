@@ -32,11 +32,13 @@ from voiced import voiced_parts   # noqa: E402
 SETS = ROOT / "library" / "sets" / "v2"
 # framing in px on the 1080×1920 frame (picture top, picture height); bg zoom / blur / which part of the room
 # over-the-shoulder (owner 2026-11-29: the med34 speakers "look at a third person, not at Lina"): the speaker is the
-# near-camera set (face toward the camera, eyes just past the lens on the partner's side), the partner's back on that side
+# near-camera set (face toward the camera, eyes just past the lens on the partner's side), the partner's back on that side;
+# depth (owner 2026-11-29, Sami's shot: "the far one looks bigger than the close one"): Lina's near back ~1.5x Sami.
+# Lina's shot stays as it is (owner: "lina talking is acceptable")
 SHOTS = {
     "ots_sami": {"bg_zoom": 1.35, "bg_blur": 3, "bg_cx": 0.3, "layers": [
-        {"who": "sami", "set": "sami_near", "x": 0.34, "top": 380, "height": 2000},
-        {"who": "-", "set": "lina_back", "edge": "right", "top": 700, "height": 1450, "blur": 2}]},
+        {"who": "sami", "set": "sami_near", "x": 0.33, "top": 520, "height": 1500},
+        {"who": "-", "set": "lina_back", "edge": "right", "top": 560, "height": 2300, "blur": 2}]},
     "ots_lina": {"bg_zoom": 1.35, "bg_blur": 3, "bg_cx": 0.7, "layers": [
         {"who": "lina", "set": "lina_near", "x": 0.62, "top": 330, "height": 2000},
         {"who": "-", "set": "sami_back", "edge": "left", "top": 640, "height": 1700, "blur": 2}]},
@@ -55,6 +57,20 @@ def main():
     P = json.load(open(ROOT / "images" / a.video / "prompts.json"))
     tl = json.load(open(ROOT / "audio" / a.video / "timeline.json"))
     used, changed = {}, False
+    sys.path.insert(0, str(ROOT / "tools"))
+    import assemble   # the same card renderer + card position as the final video
+    screens = assemble.on_screen_by_scene(ROOT / "videos" / f"{a.video}.md")
+    card_top = 290 if any(isinstance(e, dict) and "stars" in e for e in P) else 170   # assemble's CARD_Y
+
+    def card_bottom(s):
+        if s > len(screens) or not screens[s - 1]:
+            return 0
+        import tempfile
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as td:
+            f = pathlib.Path(td) / "c.png"
+            assemble.render_card(screens[s - 1], f, all_bold=(s == 1))
+            return card_top + Image.open(f).getbbox()[3]
     for o in P:
         if "talk" not in o:
             continue
@@ -87,6 +103,18 @@ def main():
             if L.get("mirror"):
                 lay["mirror"] = True
             layers.append(lay)
+        # a person under a card sits low enough that the card never touches the head (owner 2026-11-29: "the card is
+        # sitting on his head — shift the person a bit down, this should be a rule"); the hook scene keeps its look
+        cb = card_bottom(s) if not o.get("hook") else 0
+        if cb:
+            from compose_talk import keyed
+            for lay in layers:
+                if "h" in lay and "top" not in lay:
+                    im = keyed(str(ROOT / lay["still"]), lay.get("mirror", False))
+                    hh = 1920 * lay["h"]; bb = im.getchannel("A").point(lambda v: 255 if v > 128 else 0).getbbox()
+                    head_top = 1920 - hh + (bb[1] if bb else 0) * hh / im.height
+                    if head_top < cb + 40:
+                        lay["drop"] = int(min(cb + 40 - head_top, 500))
         spec = {"layers": layers, "bg": T["bg"], "seconds": round(t1 - t0, 2)}
         spec.update({k2: T[k2] for k2 in ("bg_zoom", "bg_blur", "bg_cx") if k2 in T})
         name = pathlib.Path(o["clip"]).name

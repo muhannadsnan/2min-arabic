@@ -283,6 +283,9 @@ burst on its own; a loud burst that isn't part of the line (throat clearing, a c
 — no hyphens (wa anta, attaswiir), no capital "heavy" letters (taswiir, not taSwiir), no doubled digraphs (muta'akhiran).
 **Talking close-up = narrator from its first frame (owner 2026-11-29):** the closing Arabic question ("And you, …?")
 plays over the PREVIOUS picture in its own scene; the presenter close-up starts with the narrator's line.
+**The narrator's close-up has no Arabic card while he speaks English (owner 2026-11-29: "why is the Arabic card still
+hanging there, sitting on him?")** — leave out the 🔤 line in that scene. Any talking person under a card sits below it:
+talk_scenes.py drops the figure so its head starts 40 px under the scene's card (automatic, `drop` in the spec).
 
 Copy the markup of the previous day (`say:<speaker>` blocks, `🎬 Scene`, `🖼️ Image`, `🔤 On screen`,
 `⏸️ Pause`, `🎥 Clip: hello` / `🎥 Clip: goodbye`). Rules that matter:

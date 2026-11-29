@@ -21,18 +21,18 @@ Your Hobby in Arabic: 6 Hobbies + "My Hobby Is" | Conversation · Month 2
 Month 2, Day 4 — ask «what's your hobby?» in Arabic and answer «my hobby is…». Six hobbies: reading, drawing, music, cooking, travel and photography. And Sami's hobby? Cooking… and eating the cooking!
 
 🎨 Ask and answer:
-maa hiwaayatuk? — What's your hobby? — ⁧ما هوايتك؟⁩
-maa hiwaayatuki? — What's your hobby? (to a woman) — ⁧ما هوايتكِ؟⁩
-hiwaayatii alqiraa'a — My hobby is reading. — ⁧هوايتي القراءة⁩
-uhibbu arrasm wal muusiiqaa — I love drawing and music. — ⁧أحب الرسم والموسيقى⁩
+ma hiwayatuk? — What's your hobby? — ⁧ما هوايتك؟⁩
+ma hiwayatuki? — What's your hobby? (to a woman) — ⁧ما هوايتكِ؟⁩
+hiwayati alqira'a — My hobby is reading. — ⁧هوايتي القراءة⁩
+uhibu arasm wal musiqa — I love drawing and music. — ⁧أحب الرسم والموسيقى⁩
 
 📚 6 hobbies:
-alqiraa'a — reading — ⁧القراءة⁩
-arrasm — drawing — ⁧الرسم⁩
-almuusiiqaa — music — ⁧الموسيقى⁩
-attabkh — cooking — ⁧الطبخ⁩
-assafar — travel — ⁧السفر⁩
-attaswiir — photography — ⁧التصوير⁩
+alqira'a — reading — ⁧القراءة⁩
+arasm — drawing — ⁧الرسم⁩
+almusiqa — music — ⁧الموسيقى⁩
+atabkh — cooking — ⁧الطبخ⁩
+asafar — travel — ⁧السفر⁩
+ataswir — photography — ⁧التصوير⁩
 
 ▶️ Start from Day 1: https://youtu.be/XTQXhypYDLU
 📄 Free PDFs: https://muhannadsnan.github.io/2min-arabic/free/
@@ -99,6 +99,7 @@ Month 2, Day 4 ✅ What's YOUR hobby? Answer in Arabic: هوايتي … (even o
 
 ## Quality check (Claude)
 - **Rebuilt Sun 29 Nov (owner feedback):** simpler pictures (one open book · headphones for music · a painting + headphones), new thumbnail (headphones), simple transliteration (wa anta, attaswiir, arrasm), over-the-shoulder shots where Sami and Lina look at each other, the closing question «وأنت، ما هوايتك؟» over the cooking pot before Sami's close-up. 2:14.4 · −14.1 LUFS · peak −2.2 dB · 73 captions, 0 weak · metadata 0 FAIL.
+  Round 2 (same day): no doubled letters in the transliteration (ma hiwayatuki, musiqa, arasm, ataswir), Sami's over-the-shoulder shot with Lina's back bigger in front, no card on the narrator's English scene, people sit under every card. 73 captions (1 timed from the voiceover timeline).
 
 - Gate: **SHIP 7/7** — 034, Sun 29 Nov · 1 Hook ✅ "What if you could tell an Arab what you really love doing…" + YOUR HOBBY? over Sami's close-up, narrator from 0.0 s · 2 Pair ✅ YOUR HOBBY? + هواية, the easel + oud from the video · 3 Promise ✅ (6 hobbies, Sami's strange one at ~86 s) · 4 Length ✅ 2:14.4 · 5 Ending ✅ share hook → teaser → subscribe → goodbye · 6 Distinct ✅ (word list + game, vs Day 33's one rule) · 7 Metadata ✅
 - Koki's «هوايتي الرسم» in (29 Nov; re-cut from the raw file — the cleanup gate had muted the soft ه). Woman's question = «ما هوايتكِ؟» (owner 27 Nov), cut from Sami's own line. Star 2 at 62 % (owner 27 Nov).
