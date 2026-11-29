@@ -577,7 +577,7 @@ def resolve_video(y, ref):
     fill can be queued before the id is known (owner 2026-10-18). Anything else is returned as an id."""
     if not ref.startswith("title:"):
         return ref
-    norm = lambda t: re.sub(r"[\s_\-]+", " ", t.strip().lower())   # YouTube turns "v1-listen-carefully.mp4" into "v1 listen carefully"
+    norm = lambda t: re.sub(r"^day ?\d+ ", "", re.sub(r"[\s_\-]+", " ", t.strip().lower()))   # YouTube turns "v1-listen-carefully.mp4" into "v1 listen carefully"; a "day34-" hand-over prefix is ignored (29 Nov)
     want = norm(ref[6:])
     up = y.channels().list(part="contentDetails", mine=True).execute(num_retries=3)["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
     items = y.playlistItems().list(part="snippet", playlistId=up, maxResults=50).execute(num_retries=3)["items"]
@@ -706,6 +706,14 @@ def fill(a):
         localize(argparse.Namespace(video=a.video, apply=True, channel=a.channel, base_tags=tags))
     else:
         print("  ⚠️ no translated titles yet: add this video to tools/localizations.json (13 languages), then run localize")
+    # the Instagram refill finds Shorts only by this line (upload-handover); a queued fill writes it itself (29 Nov)
+    sheet_now = sheet_file.read_text(encoding="utf-8")
+    if "Uploaded + filled by Claude" not in sheet_now:
+        lines = sheet_now.split("\n")
+        k = next((i for i, l in enumerate(lines) if l.startswith("**Thumbnail:**")), 3)
+        lines.insert(k + 1, f"> ✅ **Uploaded + filled by Claude** — video id `{a.video}`")
+        sheet_file.write_text("\n".join(lines), encoding="utf-8")
+        print(f"  ✅ sheet marked uploaded ({sheet_file.name})")
     print("Left for Studio (no API): Education Type = Concept overview, Level = Beginner\n"
           "  · Automatic chapters ✅, places ❌, concepts ❌ · Parts: end screen/cards/quiz.\n"
           "  After it goes live (desktop notification): pin the comment + set Related video.")
