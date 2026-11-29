@@ -127,6 +127,11 @@ video, faces stay pretty, the room doesn't flicker. Owner preferred blends over 
   Lessons from making them (library/work/poses1/): never write "a friend" in a one-person prompt (it draws one —
   write "ALONE, nobody else visible"); Lina in side/profile views needs "a LOOSE roomy cardigan… no visible body shape"
   and a crop below the collar; a back view is cut by its own picture edge → `edge` puts that edge on the frame edge.
+  **Over-the-shoulder = the near set as the speaker (owner 2026-11-29):** with the med34 sets the speaker "looks at a
+  third person, not at Lina" (a near-profile looking past the partner's head). The speaker must face the camera almost
+  fully, eyes just past the lens on the partner's side, the partner's head at the speaker's eye line → `ots_*` use
+  `sami_near` / `lina_near`; the med34 sets are kept for wide/medium two-shots only. A regenerate with "a friend in
+  front of him" in the prompt drew a second Sami (29 Nov) — the "never write a friend" rule holds for gaze prompts too.
 - **One person talking alone → often a close-up** (owner 2026-10-29), not the standing full figure; two people talking
   → the two-shot.
 - **Close-up framing (owner 2026-10-29, Day 27):** the person sits in the **lower half** of the picture (cards, badge and

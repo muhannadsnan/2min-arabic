@@ -1,5 +1,36 @@
 # 12 — Channel reviews (newest on top)
 
+## 2026-11-29 (YouTube API to 26 Nov · Instagram + Facebook API to 28 Nov · data API quota used up today → audit tomorrow)
+
+**Week 20–26 Nov: 982 views (+12 % on 880), 6 new subs (19).** By source (20–28 Nov): Shorts feed 321 · **search 295
+(best week again, 231 → 295)** · subscribers 174 · channel page 77 · related 43 · notifications 34.
+
+| Short (published) | Kind | Views now | Note |
+|---|---|---|---|
+| Q&A 5 questions (21 Nov) | list/conversation | 127 | |
+| Alif, letter 1 (24 Nov) | letters | 126 | 119 in 7 d, 1 sub |
+| 10 English words (22 Nov) | vocab list | 116 | 1 sub |
+| Numbers 1–20 (26 Nov) | numbers | 115 | 4 likes |
+| Family words (28 Nov) | vocab list | 73 (1 day) | |
+| Day 31 colour (23 Nov) | Month 2 life question | 38 | |
+| Day 33 weekend (27 Nov) | Month 2 life question | 29 | |
+| Day 32 food (25 Nov) | Month 2 life question | 26 | |
+| Episode 2 long (28 Nov) | long 16:9 | 19 (1 day) | |
+
+**Pattern (3 vs 5 Shorts, same weeks): Month 2 "life question" days get ~30 views, word lists / letters / numbers
+~115–127 — four times more.** The lists are found by search and the feed; the Month 2 days live on subscribers, and
+the subscriber source keeps shrinking (476 → 311 → 285 → 174 a week).
+**Instagram:** trials keep winning (Urdu story 1,439 · Turkish 1,530); English pencil Reels 174–483 (verdict 11 Dec).
+**Facebook:** "Day 5 — Arabic has no word for is" (a rule Reel) 984 plays + **7 follows** in 2 days; everything else
+~200 plays or less → rule Reels again (fb-what-works).
+**Comments (2 unanswered):** @ghaliaabd2837 on Numbers 1–20 "my dad has the best channel for learning arabic ever" ·
+@danygranger-ny on Day 20 (23 Oct) "Some voice recordings sound not so good. Nice video though" — replies drafted,
+waiting for the owner's OK (public).
+
+**Proposals for the owner:** 1. Month 2 day titles lead with the searched words (Day 35 → "Early and Late in Arabic:
+I Sleep Early, I Wake Up Late | Conversation · Month 2"). 2. Each Month 2 day gets a word-list hook in its first
+2 s ("6 hobbies…"), the shape that wins on all three platforms.
+
 ## 2026-11-27 (YouTube API to 24 Nov · Instagram API · Facebook: no read access yet)
 
 **Owner's question:** "YouTube is having a dip — the new hand-drawn style?"

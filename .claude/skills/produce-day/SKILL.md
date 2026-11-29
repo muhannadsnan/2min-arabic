@@ -154,6 +154,10 @@ caps them. A Day may now land at ~1:50 — that's fine.
 3. **Clothing:** modest per the rule below; sleeves, hems and collars continuous (no clothing melting into skin).
 4. **Objects complete:** spiral wires, cup handles, chair legs, clock faces, books — whole and believable (prefer
    objects without fiddly details: a hardcover notebook instead of a spiral one).
+   **Simplest object per word, in the videos too (owner 2026-11-29: the Day 34 book stack, the oud with guitar tuners
+   and the Day 35 alarm clock "look odd… misaligned, ugly, false dimension"):** one single object, plain shapes — one
+   open book (not a stack), headphones for music (not an instrument), a sunrise through the window (not a clock); a
+   clock only as a digital clock with real numbers composited by us.
 5. **No text, letters or fake writing** on boards, signs, screens or book covers.
 6. **Two-person scenes:** both characters correct (refs for both), no touching between unrelated men and women.
 7. **Poses that break arms — avoid them in prompts:** a hand on the chest, holding a bag strap, a hand near the face
@@ -274,6 +278,11 @@ burst on its own; a loud burst that isn't part of the line (throat clearing, a c
 (`--fix`, original kept as *-orig.wav). Run it after building map.json and before make_audio — every video.
 
 ## 1. Script — `videos/NNN-<slug>.md`
+
+**Simple transliteration (owner 2026-11-29):** after writing the cards run `python3 tools/simple_translit.py videos/<stem>.md --apply`
+— no hyphens (wa anta, attaswiir), no capital "heavy" letters (taswiir, not taSwiir), no doubled digraphs (muta'akhiran).
+**Talking close-up = narrator from its first frame (owner 2026-11-29):** the closing Arabic question ("And you, …?")
+plays over the PREVIOUS picture in its own scene; the presenter close-up starts with the narrator's line.
 
 Copy the markup of the previous day (`say:<speaker>` blocks, `🎬 Scene`, `🖼️ Image`, `🔤 On screen`,
 `⏸️ Pause`, `🎥 Clip: hello` / `🎥 Clip: goodbye`). Rules that matter:

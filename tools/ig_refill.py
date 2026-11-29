@@ -41,7 +41,11 @@ def sheets():
         if not (vid and f and th) or "Short" not in t.split("\n", 3)[2]:
             continue
         desc = s.with_name(s.name.replace("-upload.md", "-description.txt"))
-        out[vid.group(1)] = (s, ROOT / f.group(1), ROOT / th.group(1), desc)
+        thumb = ROOT / th.group(1)
+        if not thumb.exists():   # the sheet named an old thumbnail (x12, 29 Nov) → the one thumbnail next to the video
+            alt = sorted((ROOT / f.group(1)).parent.glob("*thumbnail*.jpg"))
+            thumb = alt[0] if len(alt) == 1 else thumb
+        out[vid.group(1)] = (s, ROOT / f.group(1), thumb, desc)
     return out
 
 

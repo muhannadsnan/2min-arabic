@@ -3,16 +3,16 @@ Month 2, Day 4 — ask «what's your hobby?» in Arabic and answer «my hobby is
 🎨 Ask and answer:
 maa hiwaayatuk? — What's your hobby? — ⁧ما هوايتك؟⁩
 maa hiwaayatuki? — What's your hobby? (to a woman) — ⁧ما هوايتكِ؟⁩
-hiwaayatii al-qiraa'a — My hobby is reading. — ⁧هوايتي القراءة⁩
-uHibbu r-rasm wa-l-muusiiqaa — I love drawing and music. — ⁧أحب الرسم والموسيقى⁩
+hiwaayatii alqiraa'a — My hobby is reading. — ⁧هوايتي القراءة⁩
+uhibbu arrasm wal muusiiqaa — I love drawing and music. — ⁧أحب الرسم والموسيقى⁩
 
 📚 6 hobbies:
-al-qiraa'a — reading — ⁧القراءة⁩
-ar-rasm — drawing — ⁧الرسم⁩
-al-muusiiqaa — music — ⁧الموسيقى⁩
-aT-Tabkh — cooking — ⁧الطبخ⁩
-as-safar — travel — ⁧السفر⁩
-at-taSwiir — photography — ⁧التصوير⁩
+alqiraa'a — reading — ⁧القراءة⁩
+arrasm — drawing — ⁧الرسم⁩
+almuusiiqaa — music — ⁧الموسيقى⁩
+attabkh — cooking — ⁧الطبخ⁩
+assafar — travel — ⁧السفر⁩
+attaswiir — photography — ⁧التصوير⁩
 
 ▶️ Start from Day 1: https://youtu.be/XTQXhypYDLU
 📄 Free PDFs: https://muhannadsnan.github.io/2min-arabic/free/

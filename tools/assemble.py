@@ -530,7 +530,8 @@ def main():
         hook1 = opts.get(1, {}).get("hook")
         cues = [("whoosh", float(hook1.get("seconds", 1.5)) - 0.2, 0.55)] if hook1 else []
         for i, sc in enumerate(tl["scenes"][1:], 2):
-            if screens[i - 1] and not any(-0.1 < sc["start"] - c < 0.8 for c in chimes):
+            if (screens[i - 1] and screens[i - 1] != screens[i - 2]   # the same card again = no swoosh (it stays)
+                    and not any(-0.1 < sc["start"] - c < 0.8 for c in chimes)):
                 cues.append(("card", sc["start"], 0.45))
         for p in tl["pauses"]:
             cues.append(("pop", p["start"], 0.4))

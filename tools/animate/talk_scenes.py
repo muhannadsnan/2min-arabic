@@ -31,13 +31,15 @@ from voiced import voiced_parts   # noqa: E402
 
 SETS = ROOT / "library" / "sets" / "v2"
 # framing in px on the 1080×1920 frame (picture top, picture height); bg zoom / blur / which part of the room
+# over-the-shoulder (owner 2026-11-29: the med34 speakers "look at a third person, not at Lina"): the speaker is the
+# near-camera set (face toward the camera, eyes just past the lens on the partner's side), the partner's back on that side
 SHOTS = {
     "ots_sami": {"bg_zoom": 1.35, "bg_blur": 3, "bg_cx": 0.3, "layers": [
-        {"who": "sami", "set": "sami_med34", "x": 0.34, "top": 640, "height": 2300},
-        {"who": "-", "set": "lina_back", "edge": "right", "top": 450, "height": 1700, "blur": 2}]},
+        {"who": "sami", "set": "sami_near", "x": 0.34, "top": 380, "height": 2000},
+        {"who": "-", "set": "lina_back", "edge": "right", "top": 700, "height": 1450, "blur": 2}]},
     "ots_lina": {"bg_zoom": 1.35, "bg_blur": 3, "bg_cx": 0.7, "layers": [
-        {"who": "lina", "set": "lina_med34", "x": 0.64, "top": 520, "height": 2300},
-        {"who": "-", "set": "sami_back", "edge": "left", "top": 700, "height": 1700, "blur": 2}]},
+        {"who": "lina", "set": "lina_near", "x": 0.62, "top": 330, "height": 2000},
+        {"who": "-", "set": "sami_back", "edge": "left", "top": 640, "height": 1700, "blur": 2}]},
     "prof_sami": {"bg_zoom": 1.6, "bg_blur": 5, "bg_cx": 0.25, "layers": [{"who": "sami", "set": "sami_prof", "x": 0.45, "top": 680, "height": 1900}]},
     "prof_lina": {"bg_zoom": 1.6, "bg_blur": 5, "bg_cx": 0.75, "layers": [{"who": "lina", "set": "lina_prof", "x": 0.55, "top": 660, "height": 2050}]},
     "near_sami": {"bg_zoom": 1.45, "bg_blur": 4, "bg_cx": 0.35, "layers": [{"who": "sami", "set": "sami_near", "x": 0.5, "top": 280, "height": 2100}]},

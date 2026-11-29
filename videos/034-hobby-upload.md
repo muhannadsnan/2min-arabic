@@ -23,16 +23,16 @@ Month 2, Day 4 — ask «what's your hobby?» in Arabic and answer «my hobby is
 🎨 Ask and answer:
 maa hiwaayatuk? — What's your hobby? — ⁧ما هوايتك؟⁩
 maa hiwaayatuki? — What's your hobby? (to a woman) — ⁧ما هوايتكِ؟⁩
-hiwaayatii al-qiraa'a — My hobby is reading. — ⁧هوايتي القراءة⁩
-uHibbu r-rasm wa-l-muusiiqaa — I love drawing and music. — ⁧أحب الرسم والموسيقى⁩
+hiwaayatii alqiraa'a — My hobby is reading. — ⁧هوايتي القراءة⁩
+uhibbu arrasm wal muusiiqaa — I love drawing and music. — ⁧أحب الرسم والموسيقى⁩
 
 📚 6 hobbies:
-al-qiraa'a — reading — ⁧القراءة⁩
-ar-rasm — drawing — ⁧الرسم⁩
-al-muusiiqaa — music — ⁧الموسيقى⁩
-aT-Tabkh — cooking — ⁧الطبخ⁩
-as-safar — travel — ⁧السفر⁩
-at-taSwiir — photography — ⁧التصوير⁩
+alqiraa'a — reading — ⁧القراءة⁩
+arrasm — drawing — ⁧الرسم⁩
+almuusiiqaa — music — ⁧الموسيقى⁩
+attabkh — cooking — ⁧الطبخ⁩
+assafar — travel — ⁧السفر⁩
+attaswiir — photography — ⁧التصوير⁩
 
 ▶️ Start from Day 1: https://youtu.be/XTQXhypYDLU
 📄 Free PDFs: https://muhannadsnan.github.io/2min-arabic/free/
@@ -98,6 +98,7 @@ Month 2, Day 4 ✅ What's YOUR hobby? Answer in Arabic: هوايتي … (even o
 | Can You Say Your Hobby in Arabic? | challenge | CAN YOU? |
 
 ## Quality check (Claude)
+- **Rebuilt Sun 29 Nov (owner feedback):** simpler pictures (one open book · headphones for music · a painting + headphones), new thumbnail (headphones), simple transliteration (wa anta, attaswiir, arrasm), over-the-shoulder shots where Sami and Lina look at each other, the closing question «وأنت، ما هوايتك؟» over the cooking pot before Sami's close-up. 2:14.4 · −14.1 LUFS · peak −2.2 dB · 73 captions, 0 weak · metadata 0 FAIL.
 
 - Gate: **SHIP 7/7** — 034, Sun 29 Nov · 1 Hook ✅ "What if you could tell an Arab what you really love doing…" + YOUR HOBBY? over Sami's close-up, narrator from 0.0 s · 2 Pair ✅ YOUR HOBBY? + هواية, the easel + oud from the video · 3 Promise ✅ (6 hobbies, Sami's strange one at ~86 s) · 4 Length ✅ 2:14.4 · 5 Ending ✅ share hook → teaser → subscribe → goodbye · 6 Distinct ✅ (word list + game, vs Day 33's one rule) · 7 Metadata ✅
 - Koki's «هوايتي الرسم» in (29 Nov; re-cut from the raw file — the cleanup gate had muted the soft ه). Woman's question = «ما هوايتكِ؟» (owner 27 Nov), cut from Sami's own line. Star 2 at 62 % (owner 27 Nov).

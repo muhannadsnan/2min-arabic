@@ -184,6 +184,25 @@ def main():
                     t[a_ + j] = (win[b_ + j][1], win[b_ + j][2]); last = b_ + j
             p += off + last + 1
             by_event[k] = [(w, *tt) for w, tt in zip(words, fill(t)) if tt]
+    # 1b. a narrator line Whisper didn't hear at all (29 Nov: two Day 35 lines vanished from its transcript) →
+    #     its voiceover timeline times, shifted by the median offset of the lines that DID match (no silent gaps in CC)
+    tl_path = ROOT / "audio" / pathlib.Path(a.script).stem / "timeline.json"
+    if tl_path.exists():
+        tl_clips = {c["text"].strip(): c for c in json.load(open(tl_path))["clips"] if c["speaker"] == "narrator"}
+        offs = [by_event[k][0][1] - tl_clips[e[2].strip()]["start"] for k, e in enumerate(events)
+                if k in by_event and e[2].strip() in tl_clips]
+        off = float(np.median(offs)) if offs else 0.0
+        for k, e in enumerate(events):
+            if e[0] != "say" or ARABIC.search(e[2]) or e[2].strip() not in tl_clips:
+                continue
+            c = tl_clips[e[2].strip()]; ws = e[2].split(); s0, s1 = c["start"] + off, c["end"] + off
+            if k in by_event and abs(by_event[k][0][1] - s0) < 1.0 and by_event[k][-1][2] < s1 + 1.0:
+                continue   # heard where the timeline says it is: keep Whisper's word times
+            if k in by_event:   # matched to the wrong words (a repeated phrase elsewhere) → the timeline wins
+                print(f"ℹ️ match {by_event[k][0][1]:.1f}s ≠ timeline {s0:.1f}s, timeline used: {e[2][:50]}")
+            else:
+                print(f"ℹ️ timed from the timeline (Whisper missed it): {e[2][:60]}")
+            by_event[k] = [(w, s0 + (s1 - s0) * i / len(ws), s0 + (s1 - s0) * (i + 1) / len(ws)) for i, w in enumerate(ws)]
     # 2. Arabic lines and filmed clips sit in the gaps between narrator lines: split each gap's voiced audio
     y, sr = librosa.load(str(video), sr=16000)
     voiced = [(a_ / sr, b_ / sr) for a_, b_ in librosa.effects.split(y, top_db=32)]
