@@ -95,4 +95,7 @@ Month 2, Day 5 ✅ Early or late? Answer in Arabic: أنام مبكرا or أن�
 
 ## Quality check (Claude)
 
-- (filled after the gate)
+- Gate: **SHIP 7/7** — 035, Sun 29 Nov · 1 Hook ✅ "What if you could tell an Arab when your day really starts, not just say good morning?" + EARLY OR LATE? over Sami's close-up, narrator from 0.0 s · 2 Pair ✅ EARLY OR LATE? + مبكرا on the moon window from the video · 3 Promise ✅ (the question, both answers, Sami's answer at ~79 s) · 4 Length ✅ 2:14.4 · 5 Ending ✅ share hook → teaser → subscribe → goodbye · 6 Distinct ✅ (one either/or question + two whole-life sentences, vs Day 34's 6-word list) · 7 Metadata ✅ (21/21)
+- All Arabic real: your sheet B 14–22 + Koki's «أنا؟ أنام مبكرا!» (29 Nov). Narrator: 9 lines reworded until the audio gate was clean (rushed lines).
+- Conversation in the new cartoon-style shots: wide on the balcony → over Lina's shoulder (Sami) → over Sami's shoulder (Lina); subtitles under the card, off the faces. 4 new pictures checked at full size (coffee redone: the first takes were brass trophy-like mugs).
+- final_check: 2:14.4 ✅, −14.1 LUFS, peak −2.3 dB, 0 overlaps · captions 52, 0 weak · stars 28.4 s / 70.0 s (52 %) / 107.8 s · 13-language subtitles in dubs/035-sleep-early-late.json.
