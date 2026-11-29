@@ -22,7 +22,10 @@
 🔤 **On screen:** Arabic letter 2: Baa
 
 ```say:narrator
-What if you could read the word for door in Arabic, not just look at a row of shapes? This letter makes it easy.
+What if you could read the word for door in Arabic, not just look at a row of shapes?
+```
+```say:narrator
+This letter makes it easy, because it wears one little dot.
 ```
 
 ### 🎬 Scene 2 — Its name
@@ -41,10 +44,13 @@ This is the second letter of the alphabet, so first, listen carefully to its nam
 ### 🎬 Scene 3 — Its sound
 
 🖼️ **Image:** same letter
-🔤 **On screen:** ب · *b* · a b sound, like in book
+🔤 **On screen:** ب · *b* · the b in book
 
 ```say:narrator
-Its sound is the same b sound you hear at the start of the word book, and you can spot it by the one little dot below.
+Its sound is the very same sound you hear at the start of the word book.
+```
+```say:narrator
+And you can always spot it by the one little dot below.
 ```
 ```say:teacher
 ب
@@ -70,7 +76,7 @@ The word for door has this letter twice, once at the start and once at the end.
 🔤 **On screen:** بيت · *bayt* · house
 
 ```say:narrator
-Then the word for house, where the letter holds hands with the letter after it.
+Then comes the word for house, and here, the letter holds hands with the next letter.
 ```
 ```say:teacher
 بيت
@@ -83,7 +89,7 @@ Then the word for house, where the letter holds hands with the letter after it.
 🔤 **On screen:** كتاب · *kitab* · book
 
 ```say:narrator
-And you already know the word for book from letter one, and this letter is the very last one in it.
+You also know the word for book from letter one, and this letter sits at the very end of it.
 ```
 ```say:teacher
 كتاب
@@ -93,7 +99,7 @@ And you already know the word for book from letter one, and this letter is the v
 ### 🎬 Scene 7 — Its four shapes
 
 🖼️ **Image:** ب بـ ـبـ ـب side by side, in red chalk
-🔤 **On screen:** ب بـ ـبـ ـب · *four shapes* · alone, at the start, in the middle, at the end
+🔤 **On screen:** ب  بـ  ـبـ  ـب · *four shapes* · alone, at the start, in the middle, at the end
 
 ```say:narrator
 Unlike the first letter, this one holds hands on both sides, so it has four shapes, but the dot below always stays.
@@ -105,7 +111,7 @@ Unlike the first letter, this one holds hands on both sides, so it has four shap
 🔤 **On screen:** Which word has a baa?
 
 ```say:narrator
-Quick game. Which of these two words has this letter, the word for coffee, or the word for milk?
+Now a quick little game, so which of these two words has this letter, the word for coffee, or the word for milk?
 ```
 ⏸️ **Pause 2s**
 
@@ -115,7 +121,7 @@ Quick game. Which of these two words has this letter, the word for coffee, or th
 🔤 **On screen:** حليب · *halib* · milk
 
 ```say:narrator
-The right answer is milk, and there it is at the very end, with its little dot below.
+The right answer is milk, and you can see the letter there, at the very end of the word.
 ```
 
 ### 🎬 Scene 10 — Outro
@@ -127,7 +133,7 @@ The right answer is milk, and there it is at the very end, with its little dot b
 Send this to someone who wants to read Arabic.
 ```
 ```say:narrator
-Next week, the third letter, which looks like this one but with two dots on top.
+Next week comes the third letter, and it looks just like this one, but with two dots on top.
 ```
 ```say:narrator
 Subscribe so you don't break your streak.

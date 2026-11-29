@@ -33,7 +33,7 @@ What if you could name twenty animals in Arabic, not just point at them and smil
 🔤 **On screen:** قطة · *qita* · cat · 1/20
 
 ```say:narrator
-Let's start with the animal you will see on every street of an Arab city.
+Let's start with the animal that you will see on almost every street in an Arab city.
 ```
 ```say:teacher
 قطة
@@ -56,7 +56,7 @@ Let's start with the animal you will see on every street of an Arab city.
 🔤 **On screen:** سلحفاة · *sulahfa* · turtle · 3/20
 
 ```say:narrator
-Next, the slow little friend from our first story.
+Next comes the slow little friend from our very first story.
 ```
 ```say:teacher
 سلحفاة
@@ -142,7 +142,7 @@ Halfway there, and of course, the camel.
 🔤 **On screen:** أسد · *asad* · lion · 11/20
 
 ```say:narrator
-The lion, and this one is also a popular name for boys.
+Then the lion, and in Arabic, this word is also a popular name for boys.
 ```
 ```say:teacher
 أسد

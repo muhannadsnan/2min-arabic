@@ -21,7 +21,10 @@
 🔤 **On screen:** Top 5 Arabic phrases, ranked
 
 ```say:narrator
-What if you could get through your first day with Arabs using five little phrases, not just a nervous smile? Here they are, ranked, and the one at the top is the phrase you will hear first.
+What if you could get through your first day with Arabs using five little phrases, not just a nervous smile?
+```
+```say:narrator
+Here they are, ranked, and the one at the top is the phrase you will hear first.
 ```
 
 ### 🎬 Scene 2 — #5 please
@@ -113,10 +116,10 @@ Quick test before you go, so how do you say, I don't understand?
 🖼️ **Image:** Sami close-up talks on the café terrace — the narrator speaks from the first frame; no card (owner 29 Nov)
 
 ```say:narrator
-Five more are coming in the top ten, so tell me in the comments which one you will use first.
+Tell me in the comments which one you will use first, and five more are coming soon, in the top ten.
 ```
 ```say:narrator
-And send this to the friend who is flying to an Arab country next.
+And please send this video to the friend who is flying to an Arab country next.
 ```
 ```say:narrator
 Subscribe so you don't break your streak.

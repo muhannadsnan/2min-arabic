@@ -32,41 +32,57 @@ def width(font, s):
 
 
 def word_img(word, mark, size):
+    """The word in white on black (L mask) + a mask of the marked letters. Each marked letter is drawn ALONE in its
+    contextual shape (zero-width joiners on its joined sides) and found inside the word by sliding it along the same
+    baseline — the exact glyph turns red, not a strip of columns (owner 29 Nov: in حليب the strip caught the ي too)."""
     font = ImageFont.truetype(FONT, size)
-    l, t, r, b = font.getbbox(word, direction="rtl")
+    asc, desc = font.getmetrics()
     pad = size // 4
-    im = Image.new("L", (r - l + 2 * pad, b - t + 2 * pad), 0)
-    ImageDraw.Draw(im).text((pad - l, pad - t), word, font=font, fill=255, direction="rtl")
+    ww = width(font, word)
+    im = Image.new("L", (ww + 2 * pad + size, asc + desc + 2 * pad), 0)
+    base = pad + asc
+    ImageDraw.Draw(im).text((pad, base), word, font=font, fill=255, direction="rtl", anchor="ls")
     red = Image.new("L", im.size, 0)
     if mark == "all":
         red = im.copy()
     elif mark is not None:
-        for i in mark:                                                               # one or more letter indexes
-            # a letter that joins its neighbours has a narrower contextual shape (ب: بـ ـبـ ـب) → measure it with
-            # tatweels on the joined sides (owner 29 Nov, Letter 2: baa joins on both sides)
+        for i in mark:
             joined = i > 0 and word[i - 1] not in NON_JOIN                          # joined to the letter before it
             nxt = i < len(word) - 1 and word[i + 1] != " " and word[i] not in NON_JOIN   # joined to the letter after it
+            glyph = (ZWJ if joined else "") + word[i] + (ZWJ if nxt else "")
+            g = Image.new("L", im.size, 0)
+            ImageDraw.Draw(g).text((pad, base), glyph, font=font, fill=255, direction="rtl", anchor="ls")
+            gb = g.getbbox()
+            if not gb:
+                continue
+            g = g.crop((gb[0], 0, gb[2], im.height)); gw = g.width
+            # expected place: the part after the letter sits on its left
             suffix = word[i + 1:]
-            sw = (width(font, "\u0640" + suffix) - width(font, "\u0640")) if (suffix and nxt) else width(font, suffix)
-            x0 = pad + sw if suffix else pad                                         # the suffix sits on the left
-            shape = ("\u0640" if joined else "") + word[i] + ("\u0640" if nxt else "")
-            lw = width(font, shape) - width(font, "\u0640") * (joined + nxt)
-            x1 = x0 + lw                                                             # just this letter's own shape
-            band = Image.new("L", im.size, 0); ImageDraw.Draw(band).rectangle([x0 - 2, 0, x1 + 2, im.height], fill=255)
-            red = ImageChops.lighter(red, ImageChops.multiply(im, band))
-    return im, red
+            sw = (width(font, ZWJ + suffix) if nxt else width(font, suffix)) if suffix else 0
+            exp = pad + sw
+            best, bx = -1, exp
+            for x in range(max(0, exp - gw), min(im.width - gw, exp + gw) + 1):
+                ov = ImageChops.multiply(im.crop((x, 0, x + gw, im.height)), g)
+                sc = sum(ov.histogram()[k] * k for k in range(256))
+                if sc > best:
+                    best, bx = sc, x
+            m = Image.new("L", im.size, 0); m.paste(g, (bx, 0))
+            red = ImageChops.lighter(red, ImageChops.multiply(im, m.filter(ImageFilter.MaxFilter(3))))
+    bb = im.getbbox()                     # trim the spare width (the glyph search needs it, the layout doesn't)
+    box = (max(0, bb[0] - pad // 2), 0, min(im.width, bb[2] + pad // 2), im.height)
+    return im.crop(box), red.crop(box)
 
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("text"); ap.add_argument("--mark", default="")
     ap.add_argument("--size", type=int, default=0)
     ap.add_argument("--board", help="3D chalkboard picture (semi-3D videos, owner 27 Nov): chalk on the board instead of pencil on paper")
-    ap.add_argument("--top", type=int, default=780, help="board mode: the text stays below this y (the card's bottom + air)")
+    ap.add_argument("--top", type=float, default=0.40, help="board mode: the text stays below this fraction of the picture height (the card's bottom + air; pictures are 768×1344, the card ends at ~0.375)")
     a = ap.parse_args()
     words = a.text.split("|"); marks = (a.mark.split(",") + [""] * len(words))[:len(words)]
     size = a.size or (420 if max(len(w) for w in words) <= 2 else 300 if len(words) == 1 else 220)
     imgs = [word_img(w, None if m in ("", "-") else ("all" if m == "all" else [int(v) for v in m.split("+")]), size) for w, m in zip(words, marks)]
-    gap = size // 2
+    gap = size // 4 if len(words) > 2 else size // 3   # tighter: the items carry their own side padding
     tw = sum(i[0].width for i in imgs) + gap * (len(imgs) - 1); th = max(i[0].height for i in imgs)
     ink = Image.new("L", (tw, th), 0); red = Image.new("L", (tw, th), 0); x = tw
     for im, rd in imgs:                       # first word on the right (reading order)
@@ -78,8 +94,10 @@ def main():
         from digits import board_box
         board = Image.open(a.board).convert("RGB")
         bx0, by0, bx1, by1 = board_box(board)
-        ty0, ty1 = max(by0 + 30, a.top), by1 - 40                     # under the card, inside the board
-        s = min((bx1 - bx0) * 0.80 / tw, (ty1 - ty0) * 0.80 / th)
+        bb = ink.getbbox()                                             # fit the ink itself, not the font's line box
+        ink, red = ink.crop(bb), red.crop(bb); tw, th = ink.size
+        ty0, ty1 = max(by0 + 20, int(board.height * a.top)), by1 - 30  # under the card, inside the board
+        s = min((bx1 - bx0) * 0.78 / tw, (ty1 - ty0) * 0.62 / th)
         ink = ink.resize((int(tw * s), int(th * s)), Image.LANCZOS); red = red.resize(ink.size, Image.LANCZOS)
         rnd = random.Random(7)                # chalk grain, like digits.py
         grain = Image.new("L", ink.size); grain.putdata([rnd.randint(150, 255) for _ in range(ink.width * ink.height)])
