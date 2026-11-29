@@ -554,7 +554,7 @@ def main():
         sys.path.insert(0, str(HERE))
         from thumbnail import hook_overlay
         hook_png = out_dir / "cards" / "hook.png"
-        hook_overlay(hook["line1"], hook["line2"], hook.get("arabic", ""), hook_png)
+        hook_overlay(hook["line1"], hook["line2"], hook.get("arabic", ""), hook_png, hook.get("pos", "top"))
         inputs += ["-loop", "1", "-i", str(hook_png)]
         hk_idx = inputs.count("-i") - 1
         hs = float(hook.get("seconds", 1.5))

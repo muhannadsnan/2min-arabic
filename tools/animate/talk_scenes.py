@@ -34,11 +34,12 @@ SETS = ROOT / "library" / "sets" / "v2"
 # over-the-shoulder (owner 2026-11-29: the med34 speakers "look at a third person, not at Lina"): the speaker is the
 # near-camera set (face toward the camera, eyes just past the lens on the partner's side), the partner's back on that side;
 # depth (owner 2026-11-29, Sami's shot: "the far one looks bigger than the close one"): Lina's near back ~1.5x Sami.
-# Lina's shot stays as it is (owner: "lina talking is acceptable")
+# owner (same day, 2nd look): "make Lina's shoulder show up, as if she is more to the right" → her back higher, a bit
+# smaller and pushed 200 px out (dx) so hair + mustard shoulder fill the lower right. Lina's shot stays as it is (owner: "lina talking is acceptable")
 SHOTS = {
     "ots_sami": {"bg_zoom": 1.35, "bg_blur": 3, "bg_cx": 0.3, "layers": [
         {"who": "sami", "set": "sami_near", "x": 0.33, "top": 520, "height": 1500},
-        {"who": "-", "set": "lina_back", "edge": "right", "top": 560, "height": 2300, "blur": 2}]},
+        {"who": "-", "set": "lina_back", "edge": "right", "top": 330, "height": 1900, "dx": 200, "blur": 2}]},
     "ots_lina": {"bg_zoom": 1.35, "bg_blur": 3, "bg_cx": 0.7, "layers": [
         {"who": "lina", "set": "lina_near", "x": 0.62, "top": 330, "height": 2000},
         {"who": "-", "set": "sami_back", "edge": "left", "top": 640, "height": 1700, "blur": 2}]},
@@ -96,7 +97,7 @@ def main():
                 parts = voiced_parts(ROOT / "audio" / a.video / "clips" / c["file"]) or [(0.1, c["end"] - c["start"] - 0.1)]
                 speak += [[round(c["start"] - t0 + p, 2), round(c["start"] - t0 + q, 2)] for p, q in parts]
             lay = {"still": str((SETS / f"{L['set']}.png").relative_to(ROOT)), "x": L.get("x", 0.5)}
-            lay.update({k2: L[k2] for k2 in ("h", "top", "height", "edge", "blur") if k2 in L})
+            lay.update({k2: L[k2] for k2 in ("h", "top", "height", "edge", "blur", "dx") if k2 in L})
             if speak:
                 lay["talk"] = [str((SETS / f"{L['set']}_talk{i}.png").relative_to(ROOT)) for i in range(1, 6)]
                 lay["speak"] = speak

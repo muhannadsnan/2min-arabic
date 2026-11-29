@@ -68,7 +68,7 @@ def place(canvas, im, x, h, bg_mean, drop=0):
     return canvas
 
 
-def place_free(canvas, im, x, top, height, bg_mean, edge=None, blur=0):
+def place_free(canvas, im, x, top, height, bg_mean, edge=None, blur=0, dx=0):
     """close / over-the-shoulder framing: no floor shadow; placed by the figure's own outline"""
     w = int(im.width * height / im.height)
     ch = im.resize((w, int(height)), Image.LANCZOS)
@@ -81,7 +81,7 @@ def place_free(canvas, im, x, top, height, bg_mean, edge=None, blur=0):
     bb = ch.getchannel("A").point(lambda v: 255 if v > 128 else 0).getbbox()
     fx = (bb[0] + bb[2]) / 2 if bb else w / 2
     x0 = 0 if edge == "left" else W - w if edge == "right" else int(W * x - fx)
-    canvas.paste(ch, (x0, int(top)), ch)
+    canvas.paste(ch, (x0 + int(dx), int(top)), ch)   # dx: push an edge figure further out (owner 2026-11-29: Lina's shoulder)
     return canvas
 
 
@@ -130,7 +130,7 @@ def main():
                 for l, k in zip(spec["layers"], keys):
                     if "height" in l:
                         c = place_free(c, keyed(k, l.get("mirror", False)), l.get("x", 0.5), l["top"], l["height"], bg_mean,
-                                       l.get("edge"), l.get("blur", 0))
+                                       l.get("edge"), l.get("blur", 0), l.get("dx", 0))
                     else:
                         c = place(c, keyed(k, l.get("mirror", False)), l["x"], l["h"], bg_mean, l.get("drop", 0))
                 frames_cache[keys] = np.asarray(c, dtype=np.float32)

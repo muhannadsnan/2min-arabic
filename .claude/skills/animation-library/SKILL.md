@@ -127,6 +127,9 @@ video, faces stay pretty, the room doesn't flicker. Owner preferred blends over 
   Lessons from making them (library/work/poses1/): never write "a friend" in a one-person prompt (it draws one —
   write "ALONE, nobody else visible"); Lina in side/profile views needs "a LOOSE roomy cardigan… no visible body shape"
   and a crop below the collar; a back view is cut by its own picture edge → `edge` puts that edge on the frame edge.
+  **The partner's back shows hair AND shoulder (owner 2026-11-29: "make Lina's shoulder show up, as if she is more to the
+  right"):** ots_sami puts lina_back higher (top 330, height 1900) and 200 px further out (`dx`), so the mustard
+  shoulder fills the lower-right corner; its head top stays under the card.
   **Over-the-shoulder = the near set as the speaker (owner 2026-11-29):** with the med34 sets the speaker "looks at a
   third person, not at Lina" (a near-profile looking past the partner's head). The speaker must face the camera almost
   fully, eyes just past the lens on the partner's side, the partner's head at the speaker's eye line → `ots_*` use

@@ -142,6 +142,9 @@ a Real Street Conversation") got 37–57. Shorts thumbnails are shown in a **16:
 - **The first ~1.5 s of a Short looks like the thumbnail** (owner, 2026-10-16): the same big subject words + small
   Arabic word over the moving opener, narrator already speaking from 0.0 s — the first frame doubles as the thumbnail in
   the feed, and the motion behind it still stops the scroll. Then the normal scene-1 card.
+  **The talking person stays visible (owner 2026-11-29: "it leaves a good impression"):** the big words sit on a dark
+  band at the TOP (thumbnail.hook_overlay, default `pos: "top"`), fading out above the head — never over the face.
+  `"hook": {…, "pos": "bottom"}` only for an opener whose person stands high in the frame. Check frame 0.3 s.
 
 **Schedule in Oslo time (2026-10-16):** `fill --publish-at "2026-10-26 17:00"` (no Z) — the tool converts to UTC itself.
 Never type a fixed `T15:00:00Z`: 17:00 Oslo is 15:00Z in summer but 16:00Z from the last Sunday of October (v02 was
