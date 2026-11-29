@@ -47,7 +47,7 @@ Fillers marked (t) are tentative — fixed when that week is planned (words of t
 |---|---|---|---|---|---|---|---|---|
 | **16 Nov** | Story 1: Understand the story | Story 1: Opposites | Story 1: Past | Story 1: Future *(story week: no filler)* | **Jobs: Top 20** (vocab05) | 5 questions Arabs always ask you | **10 English words from Arabic** (extra09) | **sleep01 pilot** — 8 h listening practice, **published Wed 18 Nov 12:00** (owner: asap) |
 | **23 Nov** | Day 31: favourite colour? | Letter 1 | Day 32: favourite food? | "I love…" in Arabic | Day 33: your weekend? | Count to 20 challenge | 10 boys' names | **Episode 2** |
-| **30 Nov** | Day 34: your hobby? | Letter 2 | Day 35: sleep early or late? | **Top 7 phrases you'll use every day, RANKED** (test: #1 last, shown out of order — learning/notes/2026-11-17-sanji-faceless…) | Top 20 animals | Thank you / you're welcome | Hindi & Urdu words from Arabic | **Part 7** (Days 31–35) |
+| **30 Nov** | Day 34: your hobby? | Letter 2 | Day 35: sleep early or late? | **Top 5 phrases you'll use every day, RANKED** (owner 29 Nov: 5, not 7 → later Top 10, then Top 20, same topic) (test: #1 last, shown out of order — learning/notes/2026-11-17-sanji-faceless…) | Top 20 animals | Thank you / you're welcome | Hindi & Urdu words from Arabic | **Part 7** (Days 31–35) |
 | **7 Dec** | Day 36: favourite sport? | Letter 3 | Day 37: where do you live? | "What's your name?" (t) | **Day 38: "It's…" — إنه / إنها** (stating a fact; owner 17 Nov) | You can already say this — Part 7 (t) | 10 girls' names | **Story 2: Sami's lazy weekend** |
 | **14 Dec** | Story 2 Short 1 | Story 2 Short 2 | Story 2 Short 3 | Colours + food: what do you love? (t) | Story 2 Short 4 | Weekend words (t) | Story 2 Short 5 | sleep02 (t) — only if the pilot works |
 | **21 Dec** | Christmas & New Year in Arabic | Letter 4 | Numbers 20–100 | Sport & hobby recap (t) | 21–99 "backwards" | Count by tens (t) | Phone numbers | **Arabic numbers 1 to 100** |
@@ -90,6 +90,8 @@ cover (Claude makes the hooks ahead) + Hindi/Urdu test · YouTube Posts with the
    words (vocab Short) → "I wear / I buy…" sentences (course day) → 3 verbs → a Sami/Lina mini story → a ranked
    Top-7 / quiz filler → a long "Top 50/100" video. Then house, weather, transport, shopping, kitchen (pick by
    suggest.py). Also: **4 dialects #1** (moved from Fri 11 Dec for Day 38).
+   **Ranked ladder (owner 29 Nov):** a ranked topic starts at Top 5, then Top 10, then Top 20 of the same topic
+   (first: everyday phrases — Top 5 Thu 3 Dec → Top 10 → Top 20, each a new video that points back to the last).
    **One verb, all its forms (owner 29 Nov):** أنام تنام تنامين ينام ننام تنامون ينامون — a course day + one Short per
    known verb (docs/17).
 0. The Part / compilation of 8 Feb (moved for Story 4) · Story 5+: more Sami/Lina real-life stories (a story week a month)
