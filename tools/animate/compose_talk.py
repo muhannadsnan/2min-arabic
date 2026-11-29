@@ -10,6 +10,11 @@ scene.json: {"bg": "…png", "seconds": 6.2, "layers": [
      "react": [{"img": "…png", "from": 2.0, "to": 4.0}], # optional expression changes (laugh, smile)
      "mirror": true                                      # optional: flip so the character faces the other way
     }, …]}
+Shot variety (owner 2026-11-28/29, cartoon-style "talk poses"): a layer may give "top" + "height" (px of the picture's
+top edge and height; the figure may run off the bottom) instead of "h", plus "edge": "left"/"right" (a figure cut by
+its own picture edge sits on the frame edge — over-the-shoulder backs) and "blur" (px, a soft foreground). The spec may
+give "bg_zoom" (closer room), "bg_blur" (depth of field) and "bg_cx" (0–1, which part of the room). x then means the
+FIGURE's centre, not the picture's.
 Owner's rules: the character stays still unless speaking; speaking = mostly mouth movement (a new mouth shape ~6×/s,
 switched with a quick 0.07-s blend), steady eyes, no big gestures; two-person scenes: they face each other and each
 moves only during their own line. Green key with strong despill and a 1-px eroded edge (no green rim).
@@ -63,6 +68,23 @@ def place(canvas, im, x, h, bg_mean):
     return canvas
 
 
+def place_free(canvas, im, x, top, height, bg_mean, edge=None, blur=0):
+    """close / over-the-shoulder framing: no floor shadow; placed by the figure's own outline"""
+    w = int(im.width * height / im.height)
+    ch = im.resize((w, int(height)), Image.LANCZOS)
+    arr = np.asarray(ch, dtype=np.float32)
+    m = arr[..., :3][arr[..., 3] > 128].mean(axis=0)
+    arr[..., :3] = np.clip(arr[..., :3] + (bg_mean - m) * 0.10, 0, 255)
+    ch = Image.fromarray(arr.astype(np.uint8), "RGBA")
+    if blur:
+        ch = ch.filter(ImageFilter.GaussianBlur(blur))
+    bb = ch.getchannel("A").point(lambda v: 255 if v > 128 else 0).getbbox()
+    fx = (bb[0] + bb[2]) / 2 if bb else w / 2
+    x0 = 0 if edge == "left" else W - w if edge == "right" else int(W * x - fx)
+    canvas.paste(ch, (x0, int(top)), ch)
+    return canvas
+
+
 def state(layer, t):
     """(image path, key) the layer shows at time t."""
     for r in layer.get("react", []):
@@ -80,9 +102,12 @@ def main():
     spec = json.loads(pathlib.Path(sys.argv[1]).read_text())
     out = sys.argv[2]
     src = Image.open(spec["bg"]).convert("RGB")
-    s = max(W / src.width, H / src.height)
+    s = max(W / src.width, H / src.height) * spec.get("bg_zoom", 1.0)
     src = src.resize((int(src.width * s) + 1, int(src.height * s) + 1), Image.LANCZOS)
-    bg = src.crop(((src.width - W) // 2, (src.height - H) // 2, (src.width - W) // 2 + W, (src.height - H) // 2 + H))
+    x0 = int((src.width - W) * spec.get("bg_cx", 0.5))
+    bg = src.crop((x0, (src.height - H) // 2, x0 + W, (src.height - H) // 2 + H))
+    if spec.get("bg_blur"):
+        bg = bg.filter(ImageFilter.GaussianBlur(spec["bg_blur"]))
     bg_mean = np.asarray(bg, dtype=np.float32).reshape(-1, 3).mean(axis=0)
     n = int(round(spec["seconds"] * FPS))
     frames_cache = {}
@@ -103,7 +128,11 @@ def main():
             if keys not in frames_cache:
                 c = bg.copy()
                 for l, k in zip(spec["layers"], keys):
-                    c = place(c, keyed(k, l.get("mirror", False)), l["x"], l["h"], bg_mean)
+                    if "height" in l:
+                        c = place_free(c, keyed(k, l.get("mirror", False)), l.get("x", 0.5), l["top"], l["height"], bg_mean,
+                                       l.get("edge"), l.get("blur", 0))
+                    else:
+                        c = place(c, keyed(k, l.get("mirror", False)), l["x"], l["h"], bg_mean)
                 frames_cache[keys] = np.asarray(c, dtype=np.float32)
             cur = frames_cache[keys]
             if prev_key is not None and keys != prev_key:

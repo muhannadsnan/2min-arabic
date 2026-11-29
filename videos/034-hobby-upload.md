@@ -99,7 +99,7 @@ Month 2, Day 4 ✅ What's YOUR hobby? Answer in Arabic: هوايتي … (even o
 
 ## Quality check (Claude)
 
-- Gate: **FIX (only Lina's line)** — 034, Fri 27 Nov · 1 Hook ✅ "What if you could tell an Arab what you really love doing…" + YOUR HOBBY? over Sami's close-up, narrator from 0.0 s · 2 Pair ✅ YOUR HOBBY? + هواية, the easel + oud from the video · 3 Promise ✅ (6 hobbies, Sami's strange one at ~85 s) · 4 Length ✅ 2:13.2 · 5 Ending ✅ share hook → teaser → subscribe → goodbye · 6 Distinct ✅ (word list + game, vs Day 33's one rule) · 7 Metadata ✅ (title shortened to 47 chars; checker now accepts "· Month N")
-- **Waiting for:** Koki's «هوايتي الرسم» (scene 15 is a silent stand-in) → merge, make_audio, talk_scenes 15, assemble, final_check, sync_captions → SHIP.
-- First video back in **semi-3D**: Sami presents in close-up (hook + outro), Sami + Lina two-shot at the new size (h 0.66), new backgrounds (hobby corner, living room), 8 new object pictures checked at full size (oud redone, camera writing removed).
-- Audio gate clean after rewording 7 narrator lines (rushed / accent). final_check: 2:13.2 ✅, −14.1 LUFS, peak −2.1 dB, 0 overlaps · captions 73, 0 weak · stars 34.0 s / 97.6 s / 109.8 s.
+- Gate: **SHIP 7/7** — 034, Sun 29 Nov · 1 Hook ✅ "What if you could tell an Arab what you really love doing…" + YOUR HOBBY? over Sami's close-up, narrator from 0.0 s · 2 Pair ✅ YOUR HOBBY? + هواية, the easel + oud from the video · 3 Promise ✅ (6 hobbies, Sami's strange one at ~86 s) · 4 Length ✅ 2:14.4 · 5 Ending ✅ share hook → teaser → subscribe → goodbye · 6 Distinct ✅ (word list + game, vs Day 33's one rule) · 7 Metadata ✅
+- Koki's «هوايتي الرسم» in (29 Nov; re-cut from the raw file — the cleanup gate had muted the soft ه). Woman's question = «ما هوايتكِ؟» (owner 27 Nov), cut from Sami's own line. Star 2 at 62 % (owner 27 Nov).
+- First video with the **cartoon-style shots** (owner approved 29 Nov): scene 14 over Lina's shoulder onto Sami, scene 15 over Sami's shoulder onto Lina; subtitles under the card, off the faces.
+- final_check: 2:14.4 ✅, −14.1 LUFS, peak −2.2 dB, 0 overlaps · audio gate all ✅ (Koki −18.0 LUFS) · captions 73, 0 weak · stars 35.0 s / 83.6 s / 111.0 s.

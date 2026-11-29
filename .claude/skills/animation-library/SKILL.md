@@ -114,6 +114,19 @@ video, faces stay pretty, the room doesn't flicker. Owner preferred blends over 
   **Bigger from 27 Nov (owner: "the background is huge, they look too small"):** multiply those by **1.2** → sami_side_free / lina_side **0.66**,
   omar_side4 ≈0.667, waiter_side3 ≈0.674, x ≈ 0.27 / 0.73 — faces then sit at y ≈ 780–1050, under a short card (≤ y 800) and above the
   subtitles. Under a tall card (3+ lines) drop back to 0.55. Sample: library/work/bg-dec/pair-sizes.png.
+- **Cartoon-style shots (owner approved 2026-11-29, "like cartoon series: the same talking pose at many positions and
+  distances")** — new sets in library/sets/v2 (each with _talk1–5, mouths inpainted with a mask so nothing else moves):
+  `sami_med34` / `lina_med34` (waist-up three-quarter, looking at the partner, not the camera), `sami_prof` / `lina_prof`
+  (profile close-up), `sami_near` / `lina_near` ("next to the viewer": almost facing the camera, eyes just past the
+  lens), `sami_back` / `lina_back` (still only: the back of the head + shoulder for over-the-shoulder foregrounds).
+  In prompts.json a talk spec takes `"shot"`: `ots_sami` / `ots_lina` (over the other one's shoulder, the room closer
+  and softly blurred), `prof_*`, `near_*`, or `"auto"` (the scene's speaker gets the next of ots → near → prof) —
+  presets in tools/animate/talk_scenes.py SHOTS. Shape of a conversation: open WIDE (the two-shot, layers as before),
+  then cut shot / reverse shot per line; Sami stays left facing right, Lina right facing left (180° rule). Head tops
+  sit below y ≈ 890 (under a 4-line card) and these scenes get `"captions": "card"` automatically.
+  Lessons from making them (library/work/poses1/): never write "a friend" in a one-person prompt (it draws one —
+  write "ALONE, nobody else visible"); Lina in side/profile views needs "a LOOSE roomy cardigan… no visible body shape"
+  and a crop below the collar; a back view is cut by its own picture edge → `edge` puts that edge on the frame edge.
 - **One person talking alone → often a close-up** (owner 2026-10-29), not the standing full figure; two people talking
   → the two-shot.
 - **Close-up framing (owner 2026-10-29, Day 27):** the person sits in the **lower half** of the picture (cards, badge and

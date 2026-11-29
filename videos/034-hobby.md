@@ -9,10 +9,10 @@
 | **Re-used (due)** | أحب (I love, Day 32) · the ـكِ ending for a woman (Days 31–33) · Sami's lazy weekend (Day 33 → Story 2) |
 | **Voices** | English narrator = owner's clone (English only) · Arabic = the owner (teacher + Sami) and Koki (Lina) → **AI label: No** |
 | **Shape** | short intro · question (man / woman) · Word 1/6 → 6/6 · "my hobby is…" · two hobbies with I love · Sami's twist · Lina · game (2 rounds) · comment question · stars: word 3 → Lina's answer → the game |
-| **Look** | **semi-3D (owner 27 Nov: back to 3D)** — Sami presents in close-up (hook + outro), one big hobby object per word, Sami and Lina two-shot in the living room (h 0.66) |
+| **Look** | **semi-3D (owner 27 Nov: back to 3D)** — Sami presents in close-up (hook + outro), one big hobby object per word, Sami and Lina in the living room: wide two-shot (h 0.66), then over-the-shoulder shots (scenes 14–15, owner approved 29 Nov) |
 | **YouTube title** | `Your Hobby in Arabic: 6 Hobbies + "My Hobby Is" \| Conversation · Month 2` |
 | **Thumbnail text** | "YOUR HOBBY?" + هواية |
-| **Recording** | owner `_B-combined` 1–13 · Lina `_B-koki` 1 (Koki, coming) |
+| **Recording** | owner `_B-combined` 1–13 · Lina `_lina-koki-8` 1 (Koki, 29 Nov) |
 
 Distinct from Days 31–33: Day 33 was one grammar rule; this is a picture word list with a game, and the first Month 2
 lesson in the 3D look again.
