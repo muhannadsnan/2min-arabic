@@ -155,6 +155,10 @@ def main():
     ap.add_argument("--sub-margin", type=int, default=540, help="subtitle bottom margin in px (lower = nearer the bottom; "
                     "330 when a scene has a seated/low face — 021, x05, 2026-11-30)")
     ap.add_argument("--sub-size", type=int, help="subtitle font size (Urdu default 150 is tall: 2 lines reach faces)")
+    ap.add_argument("--low", default="", help="time ranges 'a-b,c-d' (s) of close-ups: subtitles at the very bottom, smaller "
+                    "(027 waiter close-up, 2026-11-30); scenes marked \"captions\": \"high\" in prompts.json are added by themselves")
+    ap.add_argument("--above", default="", help="'a-b:y' (s, px from the top): subtitles hang from y, smaller — for a close-up whose "
+                    "face fills the lower half while the Subscribe bar takes the bottom (v04 outro, 2026-11-30)")
     ap.add_argument("--variant", default="", help="a second version with a NEW look (e.g. 'fb' for the Facebook Page) → ig-<lang>-<variant>.mp4")
     a = ap.parse_args()
     out_dir = ROOT / "output" / a.stem
@@ -203,19 +207,35 @@ def main():
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, "
         "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
         f"Style: Sub,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,{a.sub_margin},1",
+        f"Style: SubLow,{font},{int(size * 0.85)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,60,60,45,1",
         f"Style: Hook,{HOOK_FONT.get(a.lang, (font, int(size * 1.3)))[0]},{HOOK_FONT.get(a.lang, (font, int(size * 1.3)))[1]},&H0000C8F6,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,10,5,8,70,70,{hook_y},1",
         f"Style: Badge,{font},{int(size * 0.8)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
         f"Dialogue: 1,{ts(0)},{ts(COVER)},Hook,,0,0,0,,{hook}",
         f"Dialogue: 2,{ts(0)},{ts(9999)},Badge,,0,0,0,,{{\\pos({bx:.0f},{by:.0f})}}{badge}",
     ]
-    for s, e, txt in cues:
+    low = [tuple(map(float, r.split("-"))) for r in a.low.split(",") if r]
+    above = [(*map(float, r.split(":")[0].split("-")), int(r.split(":")[1])) for r in a.above.split(",") if r]
+    tl = ROOT / "audio" / a.stem / "timeline.json"; pj = ROOT / "images" / a.stem / "prompts.json"
+    if tl.exists() and pj.exists():   # close-ups the English version already knows (captions above the head there)
+        marks = {p["s"]: p for p in json.loads(pj.read_text(encoding="utf-8")) if isinstance(p, dict) and "s" in p}
+        low += [(sc["start"], sc["end"]) for i, sc in enumerate(json.loads(tl.read_text())["scenes"], 1)
+                if marks.get(i, {}).get("captions") == "high"]
+    for i, (s, e, txt) in enumerate(cues):
         if arabic.search(txt) or sec(s) < COVER:
             continue
+        if i + 1 < len(cues):   # never two cues at once: the hello clip's welcome line ran 0.13 s into the next one and the
+            e = ts(min(sec(e), sec(cues[i + 1][0]) - 0.04)).replace(".", ",")   # two stacked up (021, 2026-11-30)
         line = txt.replace(chr(10), ' ')
+        if a.lang in ("ur", "fa"):   # the channel name in Latin inside Nastaliq came out huge, glued and in the wrong
+            line = line.replace("2 Minute Arabic", BADGE[a.lang])   # place (021, 30 Nov) → the badge's own wording
         if a.lang in ("ur", "fa"):   # right-to-left marks at both ends: "(مع السلامة)" at the end came out as "(… ! (…" (v02, 2026-11-30)
             line = "\u200f" + line + "\u200f"
-        ass.append(f"Dialogue: 0,{ts(sec(s))},{ts(sec(e))},Sub,,0,0,0,,{line}")
+        mid = (sec(s) + sec(e)) / 2
+        style = "SubLow" if any(x <= mid <= y for x, y in low) else "Sub"
+        hang = next((y for x0, x1, y in above if x0 <= mid <= x1), None)
+        pos = f"{{\\an8\\pos(540,{hang})\\fs{int(size * 0.8)}}}" if hang is not None else ""
+        ass.append(f"Dialogue: 0,{ts(sec(s))},{ts(sec(e))},{style},,0,0,0,,{pos}{line}")
     af = out_dir / f"ig-{tag}.ass"; af.write_text("\n".join(ass) + "\n", encoding="utf-8")
     z = look["zoom"]
     vf = (f"[0:v]scale={round(W * z / 2) * 2}:{round(H * z / 2) * 2},crop={W}:{H}:{crop_x(look)}:0,"

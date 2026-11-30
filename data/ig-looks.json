@@ -673,5 +673,185 @@
   "zoom": 1.074,
   "shift": 0.47,
   "hue": 8
+ },
+ {
+  "stem": "026-sami-arabic-test",
+  "lang": "ur",
+  "char": "waiter",
+  "pose": "cA",
+  "bg": "desk",
+  "color": [
+   161,
+   98,
+   7
+  ],
+  "zoom": 1.078,
+  "shift": -0.38,
+  "hue": -4
+ },
+ {
+  "stem": "026-sami-arabic-test",
+  "lang": "tr",
+  "char": "omar",
+  "pose": "cB",
+  "bg": "alley",
+  "color": [
+   21,
+   128,
+   61
+  ],
+  "zoom": 1.086,
+  "shift": 0.19,
+  "hue": -6
+ },
+ {
+  "stem": "027-do-you-speak-arabic",
+  "lang": "ur",
+  "char": "sami",
+  "pose": "cB",
+  "bg": "alley",
+  "color": [
+   13,
+   148,
+   136
+  ],
+  "zoom": 1.081,
+  "shift": 0.3,
+  "hue": 6
+ },
+ {
+  "stem": "027-do-you-speak-arabic",
+  "lang": "tr",
+  "char": "lina",
+  "pose": "close",
+  "bg": "cafe",
+  "color": [
+   14,
+   116,
+   184
+  ],
+  "zoom": 1.098,
+  "shift": -0.45,
+  "hue": -4
+ },
+ {
+  "stem": "022-lifesaver-phrases",
+  "lang": "ur",
+  "char": "lina",
+  "pose": "close",
+  "bg": "cafe",
+  "color": [
+   79,
+   70,
+   229
+  ],
+  "zoom": 1.097,
+  "shift": -0.45,
+  "hue": -4
+ },
+ {
+  "stem": "022-lifesaver-phrases",
+  "lang": "tr",
+  "char": "waiter",
+  "pose": "cA",
+  "bg": "desk",
+  "color": [
+   200,
+   38,
+   38
+  ],
+  "zoom": 1.1,
+  "shift": 0.05,
+  "hue": 6
+ },
+ {
+  "stem": "028-full-conversation-you-are-sami",
+  "lang": "ur",
+  "char": "omar",
+  "pose": "cA",
+  "bg": "desk",
+  "color": [
+   200,
+   38,
+   38
+  ],
+  "zoom": 1.102,
+  "shift": -0.5,
+  "hue": -8
+ },
+ {
+  "stem": "028-full-conversation-you-are-sami",
+  "lang": "tr",
+  "char": "sami",
+  "pose": "cB",
+  "bg": "alley",
+  "color": [
+   13,
+   148,
+   136
+  ],
+  "zoom": 1.086,
+  "shift": -0.12,
+  "hue": 6
+ },
+ {
+  "stem": "v03-colors",
+  "lang": "ur",
+  "char": "waiter",
+  "pose": "cB",
+  "bg": "alley",
+  "color": [
+   109,
+   40,
+   217
+  ],
+  "zoom": 1.076,
+  "shift": -0.24,
+  "hue": -4
+ },
+ {
+  "stem": "v03-colors",
+  "lang": "tr",
+  "char": "omar",
+  "pose": "close",
+  "bg": "cafe",
+  "color": [
+   79,
+   70,
+   229
+  ],
+  "zoom": 1.09,
+  "shift": 0.27,
+  "hue": 8
+ },
+ {
+  "stem": "v04-food-words",
+  "lang": "ur",
+  "char": "sami",
+  "pose": "close",
+  "bg": "cafe",
+  "color": [
+   21,
+   128,
+   61
+  ],
+  "zoom": 1.077,
+  "shift": 0.14,
+  "hue": -6
+ },
+ {
+  "stem": "v04-food-words",
+  "lang": "tr",
+  "char": "lina",
+  "pose": "cA",
+  "bg": "desk",
+  "color": [
+   190,
+   24,
+   93
+  ],
+  "zoom": 1.104,
+  "shift": 0.35,
+  "hue": -6
  }
 ]
