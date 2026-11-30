@@ -30,7 +30,7 @@ Here they are, ranked, and the one at the top is the phrase you will hear first.
 ### 🎬 Scene 2 — #5 please
 
 🖼️ **Image:** Sami at a café counter, one open hand toward a glass of tea
-🔤 **On screen:** من فضلك · *min fadlik* · please · #5
+🔤 **On screen:** من فضلك · *min fadlik* · #5: please
 
 ```say:narrator
 At place five, the little word that makes every request polite, at the café or in a shop.
@@ -43,7 +43,7 @@ At place five, the little word that makes every request polite, at the café or 
 ### 🎬 Scene 3 — #4 I don't understand
 
 🖼️ **Image:** Sami with a puzzled face, a small shrug with both palms up
-🔤 **On screen:** لا أفهم · *la afham* · I don't understand · #4
+🔤 **On screen:** لا أفهم · *la afham* · #4: I don't understand
 
 ```say:narrator
 At place four, the phrase that saves you when someone talks to you much too fast.
@@ -55,8 +55,8 @@ At place four, the phrase that saves you when someone talks to you much too fast
 
 ### 🎬 Scene 4 — #3 inshallah
 
-🖼️ **Image:** Sami at a café table, smiling, one thumbs up
-🔤 **On screen:** إن شاء الله · *inshallah* · if God wills · #3
+🖼️ **Image:** Sami at a café table, smiling hopefully, hands in his hoodie pocket
+🔤 **On screen:** إن شاء الله · *inshallah* · #3: if God wills
 
 ```say:narrator
 At place three, the answer to almost any plan about tomorrow, and it means, if God wills.
@@ -69,7 +69,7 @@ At place three, the answer to almost any plan about tomorrow, and it means, if G
 ### 🎬 Scene 5 — #2 thank you
 
 🖼️ **Image:** Lina smiling, holding a small gift box with both hands
-🔤 **On screen:** شكرا · *shukran* · thank you · #2
+🔤 **On screen:** شكرا · *shukran* · #2: thank you
 
 ```say:narrator
 At place two, the word you will say ten times a day, to every waiter and every driver.
@@ -82,7 +82,7 @@ At place two, the word you will say ten times a day, to every waiter and every d
 ### 🎬 Scene 6 — #1 the greeting
 
 🖼️ **Image:** Sami at an open front door, one hand raised in a hello wave
-🔤 **On screen:** السلام عليكم · *asalamu alaykum* · peace be upon you (hello) · #1
+🔤 **On screen:** السلام عليكم · *asalamu alaykum* · #1: peace be upon you (hello)
 
 ```say:narrator
 And at place one, the greeting you will hear first, the moment you walk into any shop or any home.
