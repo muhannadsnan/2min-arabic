@@ -128,7 +128,7 @@ def carousel(a):
     if not a.dry_run:
         gh("release", "delete-asset", Q, name, "-y")
         (tmp / marker).write_text("1"); gh("release", "upload", Q, str(tmp / marker), "--clobber")
-        for old in (n for n in assets if n.startswith("done-") and n != marker):
+        for old in (n for n in assets if n.startswith("done-") and not n.startswith(f"done-{now:%Y-%m-%d}")):
             gh("release", "delete-asset", Q, old, "-y")
         print(f"{name} posted · {len(names) - 1} carousels left")
 
@@ -142,13 +142,15 @@ def trial(a):
     if pause.exists():   # owner 2026-10-30: the old-style dubs are flagged "looks like something you shared before"
         print(f"Trial Reels paused: {pause.read_text().strip()}"); return
     assets = gh("release", "view", Q, "--json", "assets", "--jq", ".assets[].name").split()
-    # once a day, and only from 17:00 Oslo: a GitHub backup run that starts hours late (00:44 on 3 Nov) must not post
-    # after midnight and use up the next day's slot (owner's rhythm: one trial at 17:37, cron-job.org)
-    marker = f"done-{now:%Y-%m-%d}"
-    if marker in assets and not a.force:
-        print(f"a Trial Reel was already posted today ({marker})"); return
-    if now.hour < 17 and not a.force:
-        print(f"{now:%H:%M} Oslo — trials post from 17:00 (late backup run after midnight?)"); return
+    # two a day (owner 2026-11-30: follows come from trial hits → twice the chances): a morning slot from 11:00 and an
+    # evening slot from 17:00 (cron-job.org 11:37 + 17:37), each once per day (done-YYYY-MM-DD-am|pm marker). Nothing
+    # before 11:00: a GitHub backup run that starts hours late (00:44 on 3 Nov) must not post after midnight.
+    if now.hour < 11 and not a.force:
+        print(f"{now:%H:%M} Oslo — trials post from 11:00 (late backup run after midnight?)"); return
+    slot = "pm" if now.hour >= 17 else "am"
+    marker = f"done-{now:%Y-%m-%d}-{slot}"
+    if (marker in assets or (slot == "pm" and f"done-{now:%Y-%m-%d}" in assets)) and not a.force:
+        print(f"a Trial Reel was already posted in today's {slot} slot ({marker})"); return
     # only the new-style language versions (own subtitles + hook, "-v2"): the old ones (same picture, new voice) are
     # flagged "looks like something you shared before" (owner 2026-10-30)
     names = sorted((n for n in assets if n.startswith("trial-") and n.endswith("-v2.bin")),   # by NUMBER: "--first" makes
@@ -169,7 +171,7 @@ def trial(a):
     if not a.dry_run:
         gh("release", "delete-asset", Q, name, "-y")
         (tmp / marker).write_text("1"); gh("release", "upload", Q, str(tmp / marker), "--clobber")
-        for old in (n for n in assets if n.startswith("done-") and n != marker):
+        for old in (n for n in assets if n.startswith("done-") and not n.startswith(f"done-{now:%Y-%m-%d}")):
             gh("release", "delete-asset", Q, old, "-y")
         print(f"{name} posted as a Trial Reel · {len(names) - 1} left")
 

@@ -65,7 +65,7 @@ def on_instagram(n=3):
                        cwd=ROOT, capture_output=True, text=True)
     waiting = sum(1 for a in r.stdout.split() if a.startswith("reel-"))
     posted = ids[:len(ids) - waiting] if waiting else ids
-    want = posted[-n:][::-1]
+    want = [i for i in posted if not i.startswith("stem:")][-n:][::-1]   # "stem:…" = queued before its YouTube upload
     if not want: return []
     known = {i: html.unescape(t) for i, t in (feed() or [])}
     return [(i, t) for i in want if (t := title(i, known))]
