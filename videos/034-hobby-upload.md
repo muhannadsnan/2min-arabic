@@ -2,6 +2,7 @@
 
 **File to upload:** `output/034-hobby/your-hobby-in-arabic-6-hobbies-my-hobby-is.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `output/034-hobby/your-hobby-in-arabic-6-hobbies-my-hobby-is-thumbnail.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `C_6J-hjkaEA`
 
 ## Fast way (Claude fills everything)
 

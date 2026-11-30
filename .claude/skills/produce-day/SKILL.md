@@ -334,6 +334,12 @@ Remind: record in **iPhone Voice Memos** and send it as a **document** (WhatsApp
 consonants), ~2 s between lines, a repeated line = the last take wins. Files land in
 `footage/recordings/<video>/`.
 
+**Re-record block — every sheet (owner 2026-11-30: "provide all the old recordings in my voice that you might reuse,
+since they are bad audio quality"):** the sheet ends with "Re-record (old takes we will reuse)" — every owner line from
+older sessions (Days 1–30, sheets before A/B) that the videos planned for the next ~4 weeks reuse (no-recording
+Thu/Sat Shorts, ranked ladders, sleep videos, Parts) plus the most-reused old lines. After the session the maps point
+at the NEW takes (newest recording wins).
+
 ## 3. Split the recording
 
 ```

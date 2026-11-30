@@ -2,6 +2,7 @@
 
 **File to upload:** `output/035-sleep-early-late/do-you-sleep-early-or-late-say-it-in-arabic.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `output/035-sleep-early-late/do-you-sleep-early-or-late-say-it-in-arabic-thumbnail.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `xYREk7-rT9Y`
 
 ## Fast way (Claude fills everything)
 
