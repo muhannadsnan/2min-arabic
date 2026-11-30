@@ -27,7 +27,7 @@ def main():
                         "--notes", "Encrypted dubbed Trial Reels, one a day (tools/ig_trial_add.py)."], check=True)
         existing = []
     else:
-        existing = [int(m.group(1)) for m in re.finditer(r"trial-(\d+)-", r.stdout)] if r.returncode == 0 else []
+        existing = [int(m.group(1)) for m in re.finditer(r"trial-(-?\d+)-", r.stdout)] if r.returncode == 0 else []
     n0 = max(existing, default=0); tmp = pathlib.Path(_scratch()); built = []
     if "--first" in sys.argv:   # jump the queue (owner 2026-11-11: "start publishing from today"): numbers before the lowest
         n0 = min(existing, default=1) - len(items) - 1

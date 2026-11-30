@@ -116,10 +116,23 @@ def cover_frames(look, folder):
         pics[mouths[(i * 8 // FPS) % len(mouths)]].save(folder / f"c{i:03d}.png")
 
 
-def frame_overlay(look, path):
+def badge_box(out_dir):
+    """The yellow badge's real box: its width depends on the label ("ARABIC VOCAB" is wider than "DAY 8" — v02's
+    yellow ends stuck out of the plate, 2026-11-30), its height on the progress stars (assemble.py BADGE_Y)."""
+    png = out_dir / "cards" / "badge.png"
+    if not png.exists():
+        return BADGE_BOX
+    bb = Image.open(png).convert("RGBA").split()[3].getbbox()
+    prompts = ROOT / "images" / out_dir.name / "prompts.json"
+    entries = json.loads(prompts.read_text(encoding="utf-8")) if prompts.exists() else []
+    by = 165 if any(isinstance(e, dict) and "stars" in e for e in entries) else 40
+    return (bb[0], by + bb[1], bb[2], by + bb[3])
+
+
+def frame_overlay(look, path, box0=BADGE_BOX):
     """Coloured frame + the badge plate (covers the yellow badge wherever the zoom moved it)."""
     z, ox, oy = look["zoom"], crop_x(look), 0
-    x0, y0, x1, y1 = BADGE_BOX
+    x0, y0, x1, y1 = box0
     box = (x0 * z - ox - 26, y0 * z - oy - 14, x1 * z - ox + 26, y1 * z - oy + 14)
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
@@ -139,6 +152,9 @@ def main():
     ap.add_argument("stem"); ap.add_argument("lang")
     ap.add_argument("--audio"); ap.add_argument("--hook", help="hook line in that language (default: the first sentence)")
     ap.add_argument("--char", help="force the cover character (sami/omar/waiter — the narrator is a man's voice)")
+    ap.add_argument("--sub-margin", type=int, default=540, help="subtitle bottom margin in px (lower = nearer the bottom; "
+                    "330 when a scene has a seated/low face — 021, x05, 2026-11-30)")
+    ap.add_argument("--sub-size", type=int, help="subtitle font size (Urdu default 150 is tall: 2 lines reach faces)")
     ap.add_argument("--variant", default="", help="a second version with a NEW look (e.g. 'fb' for the Facebook Page) → ig-<lang>-<variant>.mp4")
     a = ap.parse_args()
     out_dir = ROOT / "output" / a.stem
@@ -165,25 +181,29 @@ def main():
         hook = re.sub(r'"([^"]*)"', r"«\1»", hook).translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹"))
     look = pick_look(a.stem + (f"#{a.variant}" if a.variant else ""), a.lang)
     if a.char: look = dict(look, char=a.char)
-    font, size = FONT.get(a.lang, "Noto Sans"), SIZE.get(a.lang, 84)
+    font, size = FONT.get(a.lang, "Noto Sans"), a.sub_size or SIZE.get(a.lang, 84)
 
     tag = a.lang + (("-" + a.variant.rstrip("0123456789")) if a.variant else "")   # fb4 → ig-hi-fb.mp4
     work = out_dir / f"ig-{tag}-look"; work.mkdir(exist_ok=True)
     cover_frames(look, work)
-    box = frame_overlay(look, work / "frame.png")
+    box = frame_overlay(look, work / "frame.png", badge_box(out_dir))
     day = re.match(r"(\d{3})-", a.stem)
     num = str(int(day.group(1))) if day else ""
     if a.lang in ("ur", "fa"):   # Latin digits inside right-to-left text came out as "212": use Eastern digits
         num = num.translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹"))
     badge = BADGE[a.lang] + (f" · {DAY[a.lang]} {num}" if day else "")
     bx, by = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
+    # the hook starts under the plate: with progress stars the plate sits ~125 px lower and the hook ran over it (x07, 021)
+    hook_y = max(250, int(box[3]) + 40)
+    if a.lang in ("ur", "fa"):   # right-to-left marks per line: «…» and a trailing "!" came out flipped (x05, 2026-11-30)
+        hook = "\\N".join("\u200f" + part + "\u200f" for part in hook.split("\\N"))
     ass = [
         "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 0", "",
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, "
         "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-        f"Style: Sub,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,540,1",
-        f"Style: Hook,{HOOK_FONT.get(a.lang, (font, int(size * 1.3)))[0]},{HOOK_FONT.get(a.lang, (font, int(size * 1.3)))[1]},&H0000C8F6,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,10,5,8,70,70,250,1",
+        f"Style: Sub,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,{a.sub_margin},1",
+        f"Style: Hook,{HOOK_FONT.get(a.lang, (font, int(size * 1.3)))[0]},{HOOK_FONT.get(a.lang, (font, int(size * 1.3)))[1]},&H0000C8F6,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,10,5,8,70,70,{hook_y},1",
         f"Style: Badge,{font},{int(size * 0.8)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
         f"Dialogue: 1,{ts(0)},{ts(COVER)},Hook,,0,0,0,,{hook}",
@@ -192,7 +212,10 @@ def main():
     for s, e, txt in cues:
         if arabic.search(txt) or sec(s) < COVER:
             continue
-        ass.append(f"Dialogue: 0,{ts(sec(s))},{ts(sec(e))},Sub,,0,0,0,,{txt.replace(chr(10), ' ')}")
+        line = txt.replace(chr(10), ' ')
+        if a.lang in ("ur", "fa"):   # right-to-left marks at both ends: "(مع السلامة)" at the end came out as "(… ! (…" (v02, 2026-11-30)
+            line = "\u200f" + line + "\u200f"
+        ass.append(f"Dialogue: 0,{ts(sec(s))},{ts(sec(e))},Sub,,0,0,0,,{line}")
     af = out_dir / f"ig-{tag}.ass"; af.write_text("\n".join(ass) + "\n", encoding="utf-8")
     z = look["zoom"]
     vf = (f"[0:v]scale={round(W * z / 2) * 2}:{round(H * z / 2) * 2},crop={W}:{H}:{crop_x(look)}:0,"

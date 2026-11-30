@@ -151,7 +151,8 @@ def trial(a):
         print(f"{now:%H:%M} Oslo — trials post from 17:00 (late backup run after midnight?)"); return
     # only the new-style language versions (own subtitles + hook, "-v2"): the old ones (same picture, new voice) are
     # flagged "looks like something you shared before" (owner 2026-10-30)
-    names = sorted(n for n in assets if n.startswith("trial-") and n.endswith("-v2.bin"))
+    names = sorted((n for n in assets if n.startswith("trial-") and n.endswith("-v2.bin")),   # by NUMBER: "--first" makes
+                   key=lambda n: int(__import__("re").match(r"trial-(-?\d+)-", n).group(1)))   # negative ones (30 Nov)
     if not names:
         print("trial queue has no new-style versions — nothing to do"); return
     name = names[0]; tmp = pathlib.Path(_scratch())

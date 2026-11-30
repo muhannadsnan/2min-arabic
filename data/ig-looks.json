@@ -493,5 +493,185 @@
   "zoom": 1.094,
   "shift": 0.43,
   "hue": -8
+ },
+ {
+  "stem": "v02-body-words",
+  "lang": "ur",
+  "char": "lina",
+  "pose": "cA",
+  "bg": "desk",
+  "color": [
+   200,
+   38,
+   38
+  ],
+  "zoom": 1.109,
+  "shift": -0.0,
+  "hue": -6
+ },
+ {
+  "stem": "v02-body-words",
+  "lang": "tr",
+  "char": "waiter",
+  "pose": "cB",
+  "bg": "alley",
+  "color": [
+   14,
+   116,
+   184
+  ],
+  "zoom": 1.094,
+  "shift": 0.44,
+  "hue": -8
+ },
+ {
+  "stem": "x07-inshallah-meaning",
+  "lang": "ur",
+  "char": "omar",
+  "pose": "cB",
+  "bg": "alley",
+  "color": [
+   161,
+   98,
+   7
+  ],
+  "zoom": 1.095,
+  "shift": 0.27,
+  "hue": -8
+ },
+ {
+  "stem": "x07-inshallah-meaning",
+  "lang": "tr",
+  "char": "sami",
+  "pose": "close",
+  "bg": "cafe",
+  "color": [
+   200,
+   38,
+   38
+  ],
+  "zoom": 1.095,
+  "shift": 0.51,
+  "hue": 8
+ },
+ {
+  "stem": "013-story-linas-family",
+  "lang": "ur",
+  "char": "waiter",
+  "pose": "close",
+  "bg": "cafe",
+  "color": [
+   79,
+   70,
+   229
+  ],
+  "zoom": 1.11,
+  "shift": 0.53,
+  "hue": -6
+ },
+ {
+  "stem": "013-story-linas-family",
+  "lang": "tr",
+  "char": "omar",
+  "pose": "cA",
+  "bg": "desk",
+  "color": [
+   234,
+   108,
+   22
+  ],
+  "zoom": 1.071,
+  "shift": -0.47,
+  "hue": 6
+ },
+ {
+  "stem": "021-answer-the-waiter",
+  "lang": "ur",
+  "char": "sami",
+  "pose": "cA",
+  "bg": "desk",
+  "color": [
+   21,
+   128,
+   61
+  ],
+  "zoom": 1.101,
+  "shift": -0.02,
+  "hue": 4
+ },
+ {
+  "stem": "021-answer-the-waiter",
+  "lang": "tr",
+  "char": "lina",
+  "pose": "cB",
+  "bg": "alley",
+  "color": [
+   190,
+   24,
+   93
+  ],
+  "zoom": 1.074,
+  "shift": -0.31,
+  "hue": 4
+ },
+ {
+  "stem": "x05-syrians-say-biddi",
+  "lang": "ur",
+  "char": "lina",
+  "pose": "cB",
+  "bg": "alley",
+  "color": [
+   220,
+   38,
+   38
+  ],
+  "zoom": 1.088,
+  "shift": 0.03,
+  "hue": -6
+ },
+ {
+  "stem": "x05-syrians-say-biddi",
+  "lang": "tr",
+  "char": "waiter",
+  "pose": "close",
+  "bg": "cafe",
+  "color": [
+   13,
+   148,
+   136
+  ],
+  "zoom": 1.099,
+  "shift": -0.14,
+  "hue": -4
+ },
+ {
+  "stem": "x01-10-ways-to-say-hello",
+  "lang": "ur",
+  "char": "omar",
+  "pose": "close",
+  "bg": "cafe",
+  "color": [
+   234,
+   108,
+   22
+  ],
+  "zoom": 1.079,
+  "shift": 0.37,
+  "hue": 6
+ },
+ {
+  "stem": "x01-10-ways-to-say-hello",
+  "lang": "tr",
+  "char": "sami",
+  "pose": "cA",
+  "bg": "desk",
+  "color": [
+   220,
+   38,
+   38
+  ],
+  "zoom": 1.074,
+  "shift": 0.47,
+  "hue": 8
  }
 ]
