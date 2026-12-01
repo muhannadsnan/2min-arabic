@@ -540,7 +540,13 @@ def main():
             if (screens[i - 1] and screens[i - 1] != screens[i - 2]   # the same card again = no swoosh (it stays)
                     and not any(-0.1 < sc["start"] - c < 0.8 for c in chimes)):
                 cues.append(("card", sc["start"], 0.45))
+        quick = stem.startswith("q") and stem[1:3].isdigit()
         for p in tl["pauses"]:
+            if quick:   # short Shorts (owner 2026-12-01: "sound twitching every other second"): pauses are half the
+                # video there, so no clock at all — one soft pop on a "try it" pause (≥ 1.4 s), silence on 1-s repeats
+                if p["end"] - p["start"] >= 1.4:
+                    cues.append(("pop", p["start"], 0.3))
+                continue
             cues.append(("pop", p["start"], 0.4))
             t = p["start"] + 0.25
             # the clock ticks through the whole YOUR TURN (owner 2026-10-28: "2 complete seconds"; pauses are ≥ 2 s)
