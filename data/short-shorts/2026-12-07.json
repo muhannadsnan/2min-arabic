@@ -1,0 +1,2404 @@
+{
+ "week": "2026-12-07",
+ "shorts": [
+  {
+   "stem": "q01b-read-3-words-01-plain",
+   "slot": "2026-12-07 09:00",
+   "existing": true,
+   "format": "reading challenge",
+   "title": "Can You Read These 3 Arabic Words? | Reading Challenge 1",
+   "thumb": [
+    "CAN YOU",
+    "READ THESE?",
+    ""
+   ],
+   "search": "read arabic, read arabic practice, can you read arabic",
+   "desc": "Can you read these 3 Arabic words before you hear them? Each one lights up from right to left, the way Arabic is read.",
+   "items": [
+    [
+     "bab",
+     "door",
+     "باب"
+    ],
+    [
+     "bayt",
+     "house",
+     "بيت"
+    ],
+    [
+     "kitab",
+     "book",
+     "كتاب"
+    ]
+   ],
+   "tags": [
+    "read arabic",
+    "read arabic practice",
+    "how to read arabic",
+    "arabic reading for beginners",
+    "can you read arabic",
+    "arabic words",
+    "bab",
+    "bayt",
+    "kitab",
+    "باب",
+    "بيت",
+    "كتاب",
+    "كتاب meaning",
+    "قراءة العربية للمبتدئين"
+   ],
+   "pinned": "How many could you read: 0, 1, 2 or 3? 👇",
+   "scenes": []
+  },
+  {
+   "stem": "q05-sami-sleep-skit",
+   "slot": "2026-12-07 13:00",
+   "format": "skit (Sami & Lina)",
+   "title": "Early or Late in Arabic? Sami's Honest Answer | Conversation",
+   "thumb": [
+    "EARLY",
+    "OR LATE?",
+    "متأخرا"
+   ],
+   "band": 840,
+   "search": "do you sleep early or late in arabic, arabic conversation for beginners",
+   "desc": "Do you sleep early or late? Sami has a very honest answer, and Lina has the opposite one.",
+   "items": [
+    [
+     "anamu mubakiran",
+     "I sleep early",
+     "أنام مبكرا"
+    ],
+    [
+     "anamu muta'akhiran",
+     "I sleep late",
+     "أنام متأخرا"
+    ]
+   ],
+   "tags": [
+    "sleep early or late in arabic",
+    "arabic conversation for beginners",
+    "early in arabic",
+    "late in arabic",
+    "mubakiran",
+    "muta'akhiran",
+    "مبكرا",
+    "متأخرا",
+    "أنام meaning",
+    "محادثة بالعربية للمبتدئين"
+   ],
+   "pinned": "And you? Answer in Arabic 👇 أنام مبكرا (early) or أنام متأخرا (late)?",
+   "sfx": [
+    [
+     2,
+     "boing"
+    ]
+   ],
+   "scenes": [
+    {
+     "name": "The question",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "هل تنام مبكرا أم متأخرا؟",
+      "hal tanaamu mubakkiran am muta'akhkhiran?",
+      "Do you sleep early or late?"
+     ],
+     "says": [
+      [
+       "narrator",
+       "Sami has a very honest answer to this question."
+      ],
+      [
+       "teacher",
+       "هل تنام مبكرا أم متأخرا؟"
+      ]
+     ],
+     "hook": {
+      "line1": "EARLY",
+      "line2": "OR LATE?",
+      "arabic": "متأخرا"
+     }
+    },
+    {
+     "name": "Sami's answer",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "أنا؟ أنام متأخرا… وأستيقظ متأخرا!",
+      "ana? anaamu muta'akhkhiran… wa astayqiDHu muta'akhkhiran!",
+      "Me? I sleep late… and I wake up late!"
+     ],
+     "says": [
+      [
+       "sami",
+       "أنا؟ أنام متأخرا… وأستيقظ متأخرا!"
+      ]
+     ]
+    },
+    {
+     "name": "Sami asks Lina",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "وأنتِ يا لينا؟",
+      "wa-anti yaa liinaa?",
+      "And you, Lina?"
+     ],
+     "says": [
+      [
+       "sami",
+       "وأنتِ يا لينا؟"
+      ]
+     ]
+    },
+    {
+     "name": "Lina's answer",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "أنا؟ أنام مبكرا!",
+      "ana? anaamu mubakkiran!",
+      "Me? I sleep early!"
+     ],
+     "says": [
+      [
+       "lina",
+       "أنا؟ أنام مبكرا!"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q04-no-word-for-is",
+   "slot": "2026-12-07 17:00",
+   "existing": true,
+   "format": "one rule",
+   "title": "Arabic Has No Word for \"Is\" | Grammar",
+   "thumb": [
+    "NO WORD",
+    "FOR IS",
+    "أنا طبيب"
+   ],
+   "search": "is in arabic, i am in arabic, arabic grammar for beginners",
+   "desc": "Arabic has no word for \"is\" or \"am\": you just put the two words side by side.",
+   "items": [
+    [
+     "ana tabib",
+     "I (am) a doctor",
+     "أنا طبيب"
+    ],
+    [
+     "hiwayati alqira'a",
+     "my hobby (is) reading",
+     "هوايتي القراءة"
+    ]
+   ],
+   "tags": [
+    "is in arabic",
+    "i am in arabic",
+    "arabic grammar for beginners",
+    "verb to be in arabic",
+    "arabic sentence structure",
+    "ana tabib",
+    "أنا طبيب",
+    "هوايتي القراءة",
+    "أنا meaning",
+    "قواعد اللغة العربية للمبتدئين"
+   ],
+   "pinned": "Your turn: how do you say \"I am a student\"? 👇 (hint: student = طالب)",
+   "scenes": []
+  },
+  {
+   "stem": "q02-4-animals-10-seconds",
+   "slot": "2026-12-08 09:00",
+   "existing": true,
+   "format": "4 words in 10 seconds",
+   "title": "4 Animals in Arabic in 10 Seconds | Vocabulary",
+   "thumb": [
+    "4 ANIMALS",
+    "IN 10 SECONDS",
+    "قطة"
+   ],
+   "search": "animals in arabic, arabic animal names, learn arabic words",
+   "desc": "Four animals in Arabic in ten seconds: say each one after me.",
+   "items": [
+    [
+     "qita",
+     "cat",
+     "قطة"
+    ],
+    [
+     "asad",
+     "lion",
+     "أسد"
+    ],
+    [
+     "jamal",
+     "camel",
+     "جمل"
+    ],
+    [
+     "fil",
+     "elephant",
+     "فيل"
+    ]
+   ],
+   "tags": [
+    "animals in arabic",
+    "arabic animal names",
+    "animal names in arabic",
+    "cat in arabic",
+    "lion in arabic",
+    "camel in arabic",
+    "qita",
+    "asad",
+    "jamal",
+    "قطة",
+    "أسد",
+    "جمل",
+    "فيل",
+    "أسد meaning",
+    "أسماء الحيوانات بالعربية"
+   ],
+   "pinned": "Which animal do you like most? Write it in Arabic 👇",
+   "scenes": []
+  },
+  {
+   "stem": "q06-girls-names-01",
+   "slot": "2026-12-08 13:00",
+   "format": "name meanings",
+   "title": "3 Arabic Girls' Names and Their Meanings | Names",
+   "thumb": [
+    "WHAT DOES",
+    "YOUR NAME MEAN?",
+    "نور"
+   ],
+   "search": "arabic girl names with meaning, nour meaning, layla meaning",
+   "desc": "Three beautiful Arabic names for girls, and what they really mean.",
+   "items": [
+    [
+     "nur",
+     "light",
+     "نور"
+    ],
+    [
+     "layla",
+     "night",
+     "ليلى"
+    ],
+    [
+     "amal",
+     "hope",
+     "أمل"
+    ]
+   ],
+   "tags": [
+    "arabic girl names",
+    "arabic girl names with meaning",
+    "nour meaning",
+    "layla meaning",
+    "amal meaning",
+    "muslim girl names",
+    "arabic names",
+    "نور",
+    "ليلى",
+    "أمل",
+    "نور meaning",
+    "أسماء بنات ومعانيها"
+   ],
+   "pinned": "Which name do you like most? 👇",
+   "scenes": [
+    {
+     "name": "Name 1",
+     "img": {
+      "board": "نور"
+     },
+     "says": [
+      [
+       "narrator",
+       "Three Arabic names for girls, and what they really mean."
+      ]
+     ],
+     "hook": {
+      "line1": "WHAT DOES",
+      "line2": "YOUR NAME MEAN?",
+      "arabic": "نور"
+     }
+    },
+    {
+     "name": "Name 1: the meaning",
+     "img": {
+      "sweep": "نور"
+     },
+     "card": [
+      "نور … ضوء",
+      "nuur … Daw'",
+      "Nour = light"
+     ],
+     "says": [
+      [
+       "teacher",
+       "نور … ضوء"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Name 2",
+     "img": {
+      "board": "ليلى"
+     },
+     "pause": 0.8
+    },
+    {
+     "name": "Name 2: the meaning",
+     "img": {
+      "sweep": "ليلى"
+     },
+     "card": [
+      "ليلى … الليل",
+      "laylaa … al-layl",
+      "Layla = night"
+     ],
+     "says": [
+      [
+       "teacher",
+       "ليلى … الليل"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Name 3",
+     "img": {
+      "board": "أمل"
+     },
+     "pause": 0.8
+    },
+    {
+     "name": "Name 3: the meaning",
+     "img": {
+      "sweep": "أمل"
+     },
+     "card": [
+      "أمل … رجاء",
+      "amal … rajaa'",
+      "Amal = hope"
+     ],
+     "says": [
+      [
+       "teacher",
+       "أمل … رجاء"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q07-read-3-words-02",
+   "slot": "2026-12-08 17:00",
+   "format": "reading challenge",
+   "title": "Can You Read These 3 Arabic Words? | Reading Challenge 2",
+   "thumb": [
+    "CAN YOU",
+    "READ THESE?",
+    ""
+   ],
+   "search": "read arabic, read arabic practice, can you read arabic",
+   "desc": "Can you read these 3 Arabic words before you hear them? Each one lights up from right to left, the way Arabic is read.",
+   "items": [
+    [
+     "Taalib",
+     "student",
+     "طالب"
+    ],
+    [
+     "mu'allim",
+     "teacher",
+     "معلم"
+    ],
+    [
+     "Tabiib",
+     "doctor",
+     "طبيب"
+    ]
+   ],
+   "tags": [
+    "read arabic",
+    "read arabic practice",
+    "how to read arabic",
+    "arabic reading for beginners",
+    "can you read arabic",
+    "arabic words",
+    "Taalib",
+    "mu'allim",
+    "Tabiib",
+    "طالب",
+    "معلم",
+    "طبيب",
+    "طالب meaning",
+    "قراءة العربية للمبتدئين"
+   ],
+   "pinned": "How many could you read: 0, 1, 2 or 3? 👇",
+   "sfx": [
+    [
+     6,
+     "sparkle"
+    ]
+   ],
+   "scenes": [
+    {
+     "name": "Word 1: try it",
+     "img": {
+      "board": "طالب"
+     },
+     "pause": 1.5,
+     "says": [
+      [
+       "narrator",
+       "Can you read these three Arabic words?"
+      ]
+     ],
+     "hook": {
+      "line1": "CAN YOU",
+      "line2": "READ THESE?",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "Word 1: the answer",
+     "img": {
+      "sweep": "طالب"
+     },
+     "card": [
+      "طالب",
+      "Taalib",
+      "student · 1/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "طالب"
+      ]
+     ],
+     "pause": 1.0
+    },
+    {
+     "name": "Word 2: try it",
+     "img": {
+      "board": "معلم"
+     },
+     "pause": 1.5
+    },
+    {
+     "name": "Word 2: the answer",
+     "img": {
+      "sweep": "معلم"
+     },
+     "card": [
+      "معلم",
+      "mu'allim",
+      "teacher · 2/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "معلم"
+      ]
+     ],
+     "pause": 1.0
+    },
+    {
+     "name": "Word 3: try it",
+     "img": {
+      "board": "طبيب"
+     },
+     "pause": 1.5
+    },
+    {
+     "name": "Word 3: the answer",
+     "img": {
+      "sweep": "طبيب"
+     },
+     "card": [
+      "طبيب",
+      "Tabiib",
+      "doctor · 3/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "طبيب"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q03-sami-hobby-skit",
+   "slot": "2026-12-09 09:00",
+   "existing": true,
+   "format": "skit (Sami & Lina)",
+   "title": "What's Your Hobby in Arabic? Sami's Answer | Conversation",
+   "thumb": [
+    "YOUR",
+    "HOBBY?",
+    "هواية"
+   ],
+   "search": "what is your hobby in arabic, arabic conversation for beginners",
+   "desc": "Ask Sami about his hobby, and listen to his answer: cooking… and eating the cooking!",
+   "items": [
+    [
+     "ma hiwayatuk?",
+     "what's your hobby?",
+     "ما هوايتك؟"
+    ],
+    [
+     "hiwayati atabkh",
+     "my hobby is cooking",
+     "هوايتي الطبخ"
+    ]
+   ],
+   "tags": [
+    "what is your hobby in arabic",
+    "hobby in arabic",
+    "arabic conversation for beginners",
+    "ma hiwayatuk",
+    "hiwayati",
+    "ما هوايتك",
+    "هوايتي",
+    "هواية meaning",
+    "محادثة بالعربية للمبتدئين"
+   ],
+   "pinned": "And you? ما هوايتك؟ Answer in Arabic 👇 (hiwayati … = my hobby is …)",
+   "scenes": []
+  },
+  {
+   "stem": "q08-urdu-words-01",
+   "slot": "2026-12-09 13:00",
+   "format": "words you already know",
+   "title": "Urdu and Hindi Words That Come From Arabic | Vocabulary",
+   "thumb": [
+    "YOU ALREADY",
+    "KNOW THESE",
+    "قلم"
+   ],
+   "search": "urdu words from arabic",
+   "desc": "If you speak Urdu or Hindi, you already know these three Arabic words. Same word, same meaning.",
+   "items": [
+    [
+     "qalam",
+     "pen",
+     "قلم"
+    ],
+    [
+     "waqt",
+     "time",
+     "وقت"
+    ],
+    [
+     "dunyaa",
+     "world",
+     "دنيا"
+    ]
+   ],
+   "tags": [
+    "urdu words from arabic",
+    "hindi words from arabic",
+    "arabic words in urdu",
+    "learn arabic for urdu speakers",
+    "qalam",
+    "waqt",
+    "dunya",
+    "قلم",
+    "وقت",
+    "دنيا",
+    "قلم meaning",
+    "عربی سیکھیں"
+   ],
+   "pinned": "Which other Urdu or Hindi words do you think come from Arabic? 👇",
+   "scenes": [
+    {
+     "name": "Word 1",
+     "img": {
+      "board": "قلم"
+     },
+     "says": [
+      [
+       "narrator",
+       "If you speak Urdu or Hindi, you already know these Arabic words."
+      ]
+     ],
+     "hook": {
+      "line1": "YOU ALREADY",
+      "line2": "KNOW THESE",
+      "arabic": "قلم"
+     }
+    },
+    {
+     "name": "Word 1: in Arabic",
+     "img": {
+      "sweep": "قلم"
+     },
+     "card": [
+      "قلم",
+      "qalam",
+      "pen · Urdu/Hindi: qalam"
+     ],
+     "says": [
+      [
+       "teacher",
+       "قلم"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Word 2",
+     "img": {
+      "board": "وقت"
+     },
+     "pause": 0.8
+    },
+    {
+     "name": "Word 2: in Arabic",
+     "img": {
+      "sweep": "وقت"
+     },
+     "card": [
+      "وقت",
+      "waqt",
+      "time · Urdu/Hindi: waqt"
+     ],
+     "says": [
+      [
+       "teacher",
+       "وقت"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Word 3",
+     "img": {
+      "board": "دنيا"
+     },
+     "pause": 0.8
+    },
+    {
+     "name": "Word 3: in Arabic",
+     "img": {
+      "sweep": "دنيا"
+     },
+     "card": [
+      "دنيا",
+      "dunyaa",
+      "world · Urdu/Hindi: duniya"
+     ],
+     "says": [
+      [
+       "teacher",
+       "دنيا"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q09-favorite-food-question",
+   "slot": "2026-12-09 17:00",
+   "format": "life question",
+   "title": "What's Your Favorite Food in Arabic? | Conversation",
+   "thumb": [
+    "YOUR FAVORITE",
+    "FOOD?",
+    "طعام"
+   ],
+   "search": "favorite food in arabic, what is your favorite food in arabic",
+   "desc": "What's your favorite food? Learn the question and two answers, then write yours in Arabic in the comments.",
+   "items": [
+    [
+     "ma taamuk almufadal?",
+     "what's your favorite food?",
+     "ما طعامك المفضل؟"
+    ],
+    [
+     "taami almufadal adajaj",
+     "my favorite food is chicken",
+     "طعامي المفضل الدجاج"
+    ]
+   ],
+   "tags": [
+    "favorite food in arabic",
+    "what is your favorite food in arabic",
+    "food in arabic",
+    "chicken in arabic",
+    "rice in arabic",
+    "ma taamuk almufadal",
+    "طعامي المفضل",
+    "ما طعامك المفضل",
+    "الدجاج",
+    "طعام meaning",
+    "محادثة بالعربية للمبتدئين"
+   ],
+   "pinned": "Your favorite food in Arabic? 👇 (طعامي المفضل … = my favorite food is …)",
+   "scenes": [
+    {
+     "name": "The question",
+     "img": {
+      "file": "images/v04-food-words/s05.png"
+     },
+     "card": [
+      "ما طعامك المفضل؟",
+      "maa Ta'aamuk al-mufaddal?",
+      "What's your favorite food?"
+     ],
+     "says": [
+      [
+       "narrator",
+       "Here is a question for you, and your answer goes in the comments."
+      ],
+      [
+       "teacher",
+       "ما طعامك المفضل؟"
+      ]
+     ],
+     "hook": {
+      "line1": "YOUR FAVORITE",
+      "line2": "FOOD?",
+      "arabic": "طعام"
+     }
+    },
+    {
+     "name": "Answer 1",
+     "img": {
+      "same": 1
+     },
+     "card": [
+      "طعامي المفضل الدجاج",
+      "Ta'aami al-mufaddal ad-dajaaj",
+      "My favorite food is chicken."
+     ],
+     "says": [
+      [
+       "teacher",
+       "طعامي المفضل الدجاج."
+      ]
+     ]
+    },
+    {
+     "name": "Answer 2",
+     "img": {
+      "file": "images/v04-food-words/s03.png"
+     },
+     "card": [
+      "أحب الأرز، ولا أحب السمك",
+      "uHibbu l-aruzz, wa-laa uHibbu s-samak",
+      "I love rice, and I don't love fish."
+     ],
+     "says": [
+      [
+       "teacher",
+       "أحب الأرز، ولا أحب السمك."
+      ]
+     ]
+    },
+    {
+     "name": "Your turn",
+     "img": {
+      "same": 1
+     },
+     "card": [
+      "وأنت، ما طعامك المفضل؟",
+      "wa-anta, maa Ta'aamuk al-mufaddal?",
+      "And you? What's your favorite food?"
+     ],
+     "says": [
+      [
+       "teacher",
+       "وأنت، ما طعامك المفضل؟"
+      ]
+     ],
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "stem": "q10-one-letter-feminine",
+   "slot": "2026-12-10 09:00",
+   "format": "one rule",
+   "title": "One Letter Makes It Feminine in Arabic | Grammar",
+   "thumb": [
+    "ONE LETTER",
+    "FOR WOMEN",
+    "طبيبة"
+   ],
+   "search": "feminine in arabic, taa marbuta, arabic grammar for beginners",
+   "desc": "In Arabic, one round letter at the end turns a man's word into a woman's word: tabib → tabiba.",
+   "items": [
+    [
+     "ana tabib",
+     "I'm a doctor (man)",
+     "أنا طبيب"
+    ],
+    [
+     "ana tabiba",
+     "I'm a doctor (woman)",
+     "أنا طبيبة"
+    ],
+    [
+     "ana muhandisa",
+     "I'm an engineer (woman)",
+     "أنا مهندسة"
+    ]
+   ],
+   "tags": [
+    "feminine in arabic",
+    "taa marbuta",
+    "arabic grammar for beginners",
+    "masculine and feminine in arabic",
+    "doctor in arabic",
+    "ana tabiba",
+    "طبيبة",
+    "مهندسة",
+    "تاء مربوطة",
+    "ة meaning",
+    "قواعد اللغة العربية للمبتدئين"
+   ],
+   "pinned": "Your turn: a woman teacher? Write it in Arabic 👇 (teacher = معلم)",
+   "scenes": [
+    {
+     "name": "The rule as a promise",
+     "img": {
+      "board": "طبيب"
+     },
+     "says": [
+      [
+       "narrator",
+       "In Arabic, one small letter turns a man's word into a woman's word."
+      ]
+     ],
+     "hook": {
+      "line1": "ONE LETTER",
+      "line2": "FOR WOMEN",
+      "arabic": "ة"
+     }
+    },
+    {
+     "name": "A man",
+     "img": {
+      "same": 1
+     },
+     "card": [
+      "أنا طبيب",
+      "ana Tabiib",
+      "I'm a doctor. (man)"
+     ],
+     "says": [
+      [
+       "teacher",
+       "أنا طبيب."
+      ]
+     ]
+    },
+    {
+     "name": "A woman",
+     "img": {
+      "mark": [
+       "طبيبة",
+       "4"
+      ]
+     },
+     "card": [
+      "أنا طبيبة",
+      "ana Tabiiba",
+      "I'm a doctor. (woman)"
+     ],
+     "says": [
+      [
+       "teacher",
+       "أنا طبيبة."
+      ],
+      [
+       "narrator",
+       "Just add this round letter at the end, with a soft ah sound."
+      ]
+     ]
+    },
+    {
+     "name": "One more",
+     "img": {
+      "mark": [
+       "مهندسة",
+       "5"
+      ]
+     },
+     "card": [
+      "أنا مهندسة",
+      "ana muhandisa",
+      "I'm an engineer. (woman)"
+     ],
+     "says": [
+      [
+       "teacher",
+       "أنا مهندسة."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q11-6-hobbies-12-seconds",
+   "slot": "2026-12-10 13:00",
+   "format": "words in seconds",
+   "title": "6 Hobbies in Arabic in 12 Seconds | Vocabulary",
+   "thumb": [
+    "6 HOBBIES",
+    "IN 12 SECONDS",
+    "هواية"
+   ],
+   "search": "hobbies in arabic, arabic vocabulary hobbies",
+   "desc": "Six hobbies in Arabic in twelve seconds: reading, drawing, music, cooking, travel and photography.",
+   "items": [
+    [
+     "alqira'a",
+     "reading",
+     "القراءة"
+    ],
+    [
+     "arasm",
+     "drawing",
+     "الرسم"
+    ],
+    [
+     "almusiqa",
+     "music",
+     "الموسيقى"
+    ],
+    [
+     "atabkh",
+     "cooking",
+     "الطبخ"
+    ],
+    [
+     "asafar",
+     "travel",
+     "السفر"
+    ],
+    [
+     "ataswir",
+     "photography",
+     "التصوير"
+    ]
+   ],
+   "tags": [
+    "hobbies in arabic",
+    "arabic vocabulary",
+    "reading in arabic",
+    "music in arabic",
+    "cooking in arabic",
+    "travel in arabic",
+    "alqiraa",
+    "almusiqa",
+    "القراءة",
+    "الرسم",
+    "الموسيقى",
+    "هواية meaning",
+    "هوايات بالعربية"
+   ],
+   "pinned": "Which one is your hobby? Write it in Arabic 👇",
+   "scenes": [
+    {
+     "name": "Reading",
+     "img": {
+      "file": "images/034-hobby/s05.png"
+     },
+     "card": [
+      "القراءة",
+      "al-qiraa'a",
+      "reading · 1/6"
+     ],
+     "says": [
+      [
+       "narrator",
+       "Six hobbies in Arabic, in twelve seconds."
+      ],
+      [
+       "teacher",
+       "القراءة"
+      ]
+     ],
+     "pause": 0.8,
+     "hook": {
+      "line1": "6 HOBBIES",
+      "line2": "IN 12 SECONDS",
+      "arabic": "هواية"
+     }
+    },
+    {
+     "name": "Drawing",
+     "img": {
+      "file": "images/034-hobby/s06.png"
+     },
+     "card": [
+      "الرسم",
+      "ar-rasm",
+      "drawing · 2/6"
+     ],
+     "says": [
+      [
+       "teacher",
+       "الرسم"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Music",
+     "img": {
+      "file": "images/034-hobby/s07.png"
+     },
+     "card": [
+      "الموسيقى",
+      "al-muusiiqaa",
+      "music · 3/6"
+     ],
+     "says": [
+      [
+       "teacher",
+       "الموسيقى"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Cooking",
+     "img": {
+      "file": "images/034-hobby/s08.png"
+     },
+     "card": [
+      "الطبخ",
+      "aT-Tabkh",
+      "cooking · 4/6"
+     ],
+     "says": [
+      [
+       "teacher",
+       "الطبخ"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Travel",
+     "img": {
+      "file": "images/034-hobby/s09.png"
+     },
+     "card": [
+      "السفر",
+      "as-safar",
+      "travel · 5/6"
+     ],
+     "says": [
+      [
+       "teacher",
+       "السفر"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Photography",
+     "img": {
+      "file": "images/034-hobby/s10.png"
+     },
+     "card": [
+      "التصوير",
+      "at-taSwiir",
+      "photography · 6/6"
+     ],
+     "says": [
+      [
+       "teacher",
+       "التصوير"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "stem": "q12-read-3-words-03",
+   "slot": "2026-12-10 17:00",
+   "format": "reading challenge",
+   "title": "Can You Read These 3 Arabic Words? | Reading Challenge 3",
+   "thumb": [
+    "CAN YOU",
+    "READ THESE?",
+    ""
+   ],
+   "search": "read arabic, read arabic practice, can you read arabic",
+   "desc": "Can you read these 3 Arabic words before you hear them? Each one lights up from right to left, the way Arabic is read.",
+   "items": [
+    [
+     "muhandis",
+     "engineer",
+     "مهندس"
+    ],
+    [
+     "Tabbaakh",
+     "cook",
+     "طباخ"
+    ],
+    [
+     "saa'iq",
+     "driver",
+     "سائق"
+    ]
+   ],
+   "tags": [
+    "read arabic",
+    "read arabic practice",
+    "how to read arabic",
+    "arabic reading for beginners",
+    "can you read arabic",
+    "arabic words",
+    "muhandis",
+    "Tabbaakh",
+    "saa'iq",
+    "مهندس",
+    "طباخ",
+    "سائق",
+    "مهندس meaning",
+    "قراءة العربية للمبتدئين"
+   ],
+   "pinned": "How many could you read: 0, 1, 2 or 3? 👇",
+   "sfx": [
+    [
+     6,
+     "sparkle"
+    ]
+   ],
+   "scenes": [
+    {
+     "name": "Word 1: try it",
+     "img": {
+      "board": "مهندس"
+     },
+     "pause": 1.5,
+     "says": [
+      [
+       "narrator",
+       "Can you read these three Arabic words?"
+      ]
+     ],
+     "hook": {
+      "line1": "CAN YOU",
+      "line2": "READ THESE?",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "Word 1: the answer",
+     "img": {
+      "sweep": "مهندس"
+     },
+     "card": [
+      "مهندس",
+      "muhandis",
+      "engineer · 1/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "مهندس"
+      ]
+     ],
+     "pause": 1.0
+    },
+    {
+     "name": "Word 2: try it",
+     "img": {
+      "board": "طباخ"
+     },
+     "pause": 1.5
+    },
+    {
+     "name": "Word 2: the answer",
+     "img": {
+      "sweep": "طباخ"
+     },
+     "card": [
+      "طباخ",
+      "Tabbaakh",
+      "cook · 2/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "طباخ"
+      ]
+     ],
+     "pause": 1.0
+    },
+    {
+     "name": "Word 3: try it",
+     "img": {
+      "board": "سائق"
+     },
+     "pause": 1.5
+    },
+    {
+     "name": "Word 3: the answer",
+     "img": {
+      "sweep": "سائق"
+     },
+     "card": [
+      "سائق",
+      "saa'iq",
+      "driver · 3/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "سائق"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q13-sami-sport-skit",
+   "slot": "2026-12-11 09:00",
+   "format": "skit (Sami & Lina)",
+   "title": "Your Favorite Sport in Arabic? Sami's Answer | Conversation",
+   "thumb": [
+    "YOUR FAVORITE",
+    "SPORT?",
+    "رياضة"
+   ],
+   "band": 840,
+   "search": "favorite sport in arabic, football in arabic",
+   "desc": "Ask Sami about his favorite sport. He loves football… in his own special way.",
+   "items": [
+    [
+     "ma riyadatuk almufadala?",
+     "what's your favorite sport?",
+     "ما رياضتك المفضلة؟"
+    ],
+    [
+     "kurat alqadam",
+     "football",
+     "كرة القدم"
+    ]
+   ],
+   "tags": [
+    "favorite sport in arabic",
+    "football in arabic",
+    "sports in arabic",
+    "arabic conversation for beginners",
+    "kurat alqadam",
+    "ما رياضتك المفضلة",
+    "كرة القدم",
+    "رياضة meaning",
+    "محادثة بالعربية للمبتدئين"
+   ],
+   "pinned": "And yours? Answer in Arabic 👇 (رياضتي المفضلة … = my favorite sport is …)",
+   "sfx": [
+    [
+     2,
+     "boing"
+    ]
+   ],
+   "scenes": [
+    {
+     "name": "The question",
+     "img": {
+      "talk": "cafe-terrace"
+     },
+     "card": [
+      "ما رياضتك المفضلة؟",
+      "maa riyaaDatuk al-mufaDDala?",
+      "What's your favorite sport?"
+     ],
+     "says": [
+      [
+       "narrator",
+       "Sami loves sports, in his own special way."
+      ],
+      [
+       "teacher",
+       "ما رياضتك المفضلة؟"
+      ]
+     ],
+     "hook": {
+      "line1": "YOUR FAVORITE",
+      "line2": "SPORT?",
+      "arabic": "رياضة"
+     }
+    },
+    {
+     "name": "Sami's answer",
+     "img": {
+      "talk": "cafe-terrace"
+     },
+     "card": [
+      "رياضتي المفضلة؟ مشاهدة كرة القدم… على التلفاز!",
+      "riyaaDatii al-mufaDDala? mushaahadat kurat al-qadam… 'alaa t-tilfaaz!",
+      "My favorite sport? Watching football… on TV!"
+     ],
+     "says": [
+      [
+       "sami",
+       "رياضتي المفضلة؟ مشاهدة كرة القدم… على التلفاز!"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q14-secretly-arabic-01",
+   "slot": "2026-12-11 13:00",
+   "format": "words you already know",
+   "title": "English Words That Are Secretly Arabic | Vocabulary",
+   "thumb": [
+    "SECRETLY",
+    "ARABIC?",
+    "سكر"
+   ],
+   "search": "english words from arabic",
+   "desc": "You use these three Arabic words in English every day without knowing it.",
+   "items": [
+    [
+     "sukkar",
+     "sugar",
+     "سكر"
+    ],
+    [
+     "qahwa",
+     "coffee",
+     "قهوة"
+    ],
+    [
+     "laymuun",
+     "lemon",
+     "ليمون"
+    ]
+   ],
+   "tags": [
+    "english words from arabic",
+    "arabic words in english",
+    "words that come from arabic",
+    "sugar in arabic",
+    "coffee in arabic",
+    "lemon in arabic",
+    "sukkar",
+    "qahwa",
+    "سكر",
+    "قهوة",
+    "ليمون",
+    "قهوة meaning",
+    "كلمات إنجليزية أصلها عربي"
+   ],
+   "pinned": "Which one surprised you most? 👇",
+   "scenes": [
+    {
+     "name": "Word 1",
+     "img": {
+      "board": "سكر"
+     },
+     "says": [
+      [
+       "narrator",
+       "These everyday English words are secretly Arabic."
+      ]
+     ],
+     "hook": {
+      "line1": "SECRETLY",
+      "line2": "ARABIC?",
+      "arabic": "سكر"
+     }
+    },
+    {
+     "name": "Word 1: in Arabic",
+     "img": {
+      "sweep": "سكر"
+     },
+     "card": [
+      "سكر",
+      "sukkar",
+      "sugar"
+     ],
+     "says": [
+      [
+       "teacher",
+       "سكر"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Word 2",
+     "img": {
+      "board": "قهوة"
+     },
+     "pause": 0.8
+    },
+    {
+     "name": "Word 2: in Arabic",
+     "img": {
+      "sweep": "قهوة"
+     },
+     "card": [
+      "قهوة",
+      "qahwa",
+      "coffee"
+     ],
+     "says": [
+      [
+       "teacher",
+       "قهوة"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Word 3",
+     "img": {
+      "board": "ليمون"
+     },
+     "pause": 0.8
+    },
+    {
+     "name": "Word 3: in Arabic",
+     "img": {
+      "sweep": "ليمون"
+     },
+     "card": [
+      "ليمون",
+      "laymuun",
+      "lemon"
+     ],
+     "says": [
+      [
+       "teacher",
+       "ليمون"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q15-boys-names-01",
+   "slot": "2026-12-11 17:00",
+   "format": "name meanings",
+   "title": "3 Arabic Boys' Names and Their Meanings | Names",
+   "thumb": [
+    "WHAT DOES",
+    "YOUR NAME MEAN?",
+    "علي"
+   ],
+   "search": "arabic boy names with meaning, muhammad meaning, ali meaning",
+   "desc": "Three Arabic names for boys, and what they really mean.",
+   "items": [
+    [
+     "muhamad",
+     "praised",
+     "محمد"
+    ],
+    [
+     "ali",
+     "high",
+     "علي"
+    ],
+    [
+     "karim",
+     "generous",
+     "كريم"
+    ]
+   ],
+   "tags": [
+    "arabic boy names",
+    "arabic boy names with meaning",
+    "muhammad meaning",
+    "ali meaning",
+    "karim meaning",
+    "muslim boy names",
+    "arabic names",
+    "محمد",
+    "علي",
+    "كريم",
+    "علي meaning",
+    "أسماء أولاد ومعانيها"
+   ],
+   "pinned": "What's your name? Write it in Arabic 👇",
+   "scenes": [
+    {
+     "name": "Name 1",
+     "img": {
+      "board": "محمد"
+     },
+     "says": [
+      [
+       "narrator",
+       "Three Arabic names for boys, and what they really mean."
+      ]
+     ],
+     "hook": {
+      "line1": "WHAT DOES",
+      "line2": "YOUR NAME MEAN?",
+      "arabic": "علي"
+     }
+    },
+    {
+     "name": "Name 1: the meaning",
+     "img": {
+      "sweep": "محمد"
+     },
+     "card": [
+      "محمد … محمود",
+      "muHammad … maHmuud",
+      "Muhammad = praised"
+     ],
+     "says": [
+      [
+       "teacher",
+       "محمد … محمود"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Name 2",
+     "img": {
+      "board": "علي"
+     },
+     "pause": 0.8
+    },
+    {
+     "name": "Name 2: the meaning",
+     "img": {
+      "sweep": "علي"
+     },
+     "card": [
+      "علي … عال",
+      "'alii … 'aalin",
+      "Ali = high"
+     ],
+     "says": [
+      [
+       "teacher",
+       "علي … عالٍ"
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "Name 3",
+     "img": {
+      "board": "كريم"
+     },
+     "pause": 0.8
+    },
+    {
+     "name": "Name 3: the meaning",
+     "img": {
+      "sweep": "كريم"
+     },
+     "card": [
+      "كريم … كرم",
+      "kariim … karam",
+      "Karim = generous"
+     ],
+     "says": [
+      [
+       "teacher",
+       "كريم … كرم"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q16-asking-a-woman",
+   "slot": "2026-12-12 09:00",
+   "format": "one rule",
+   "title": "Asking a Woman in Arabic? Change Only the Ending | Grammar",
+   "thumb": [
+    "ASKING",
+    "A WOMAN?",
+    "تسكنين"
+   ],
+   "search": "where do you live in arabic, arabic for women, arabic grammar for beginners",
+   "desc": "Asking a woman a question in Arabic? Keep the question, and change only the ending.",
+   "items": [
+    [
+     "ayna taskun?",
+     "where do you live? (to a man)",
+     "أين تسكن؟"
+    ],
+    [
+     "ayna taskunin?",
+     "where do you live? (to a woman)",
+     "أين تسكنين؟"
+    ]
+   ],
+   "tags": [
+    "where do you live in arabic",
+    "arabic for women",
+    "arabic grammar for beginners",
+    "masculine and feminine in arabic",
+    "ayna taskun",
+    "أين تسكن",
+    "أين تسكنين",
+    "تسكن meaning",
+    "قواعد اللغة العربية للمبتدئين"
+   ],
+   "pinned": "Your turn: ask a woman \"what's your name?\" in Arabic 👇 (to a man: ما اسمك؟)",
+   "scenes": [
+    {
+     "name": "The rule",
+     "img": {
+      "board": "أين تسكن؟"
+     },
+     "says": [
+      [
+       "narrator",
+       "Asking a woman a question in Arabic? You only change the ending."
+      ]
+     ],
+     "hook": {
+      "line1": "ASKING",
+      "line2": "A WOMAN?",
+      "arabic": "تسكنين"
+     }
+    },
+    {
+     "name": "To a man",
+     "img": {
+      "same": 1
+     },
+     "card": [
+      "أين تسكن؟",
+      "ayna taskun?",
+      "Where do you live? (to a man)"
+     ],
+     "says": [
+      [
+       "teacher",
+       "أين تسكن؟"
+      ]
+     ]
+    },
+    {
+     "name": "To a woman",
+     "img": {
+      "mark": [
+       "أين تسكنين؟",
+       "8+9"
+      ]
+     },
+     "card": [
+      "أين تسكنين؟",
+      "ayna taskuniin?",
+      "Where do you live? (to a woman)"
+     ],
+     "says": [
+      [
+       "teacher",
+       "أين تسكنين؟"
+      ]
+     ]
+    },
+    {
+     "name": "Same question",
+     "img": {
+      "same": 3
+     },
+     "says": [
+      [
+       "narrator",
+       "The same question, with a different ending for a woman."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q17-4-opposites",
+   "slot": "2026-12-12 13:00",
+   "format": "opposites",
+   "title": "4 Arabic Opposites in 10 Seconds | Vocabulary",
+   "thumb": [
+    "4 OPPOSITES",
+    "IN 10 SECONDS",
+    "صباح"
+   ],
+   "search": "opposites in arabic, arabic opposite words",
+   "desc": "Four Arabic opposites in ten seconds. Pairs are easier to remember than single words.",
+   "items": [
+    [
+     "yanam … yastayqidh",
+     "sleeps … wakes up",
+     "ينام … يستيقظ"
+    ],
+    [
+     "sabah … masa'",
+     "morning … evening",
+     "صباح … مساء"
+    ],
+    [
+     "qabl … baad",
+     "before … after",
+     "قبل … بعد"
+    ],
+    [
+     "yadhab … yarjia",
+     "goes … comes back",
+     "يذهب … يرجع"
+    ]
+   ],
+   "tags": [
+    "opposites in arabic",
+    "arabic opposite words",
+    "arabic vocabulary",
+    "morning in arabic",
+    "before and after in arabic",
+    "sabah",
+    "masa",
+    "صباح",
+    "مساء",
+    "قبل",
+    "بعد",
+    "صباح meaning",
+    "الأضداد بالعربية"
+   ],
+   "pinned": "Which pair will you remember? 👇",
+   "scenes": [
+    {
+     "name": "sleeps … wakes up",
+     "img": {
+      "pair": "ينام|يستيقظ"
+     },
+     "card": [
+      "ينام … يستيقظ",
+      "yanaam … yastayqiDH",
+      "sleeps … wakes up · 1/4"
+     ],
+     "says": [
+      [
+       "narrator",
+       "Four Arabic opposites, in just ten seconds."
+      ],
+      [
+       "teacher",
+       "ينام … يستيقظ."
+      ]
+     ],
+     "pause": 0.8,
+     "hook": {
+      "line1": "4 OPPOSITES",
+      "line2": "IN 10 SECONDS",
+      "arabic": "صباح"
+     }
+    },
+    {
+     "name": "morning … evening",
+     "img": {
+      "pair": "صباح|مساء"
+     },
+     "card": [
+      "صباح … مساء",
+      "SabaaH … masaa'",
+      "morning … evening · 2/4"
+     ],
+     "says": [
+      [
+       "teacher",
+       "صباح … مساء."
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "before … after",
+     "img": {
+      "pair": "قبل|بعد"
+     },
+     "card": [
+      "قبل … بعد",
+      "qabl … ba'd",
+      "before … after · 3/4"
+     ],
+     "says": [
+      [
+       "teacher",
+       "قبل … بعد."
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "name": "goes … comes back",
+     "img": {
+      "pair": "يذهب|يرجع"
+     },
+     "card": [
+      "يذهب … يرجع",
+      "yadh-hab … yarji'",
+      "goes … comes back · 4/4"
+     ],
+     "says": [
+      [
+       "teacher",
+       "يذهب … يرجع."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "stem": "q18-read-3-words-04",
+   "slot": "2026-12-12 17:00",
+   "format": "reading challenge",
+   "title": "Can You Read These 3 Arabic Words? | Reading Challenge 4",
+   "thumb": [
+    "CAN YOU",
+    "READ THESE?",
+    ""
+   ],
+   "search": "read arabic, read arabic practice, can you read arabic",
+   "desc": "Can you read these 3 Arabic words before you hear them? Each one lights up from right to left, the way Arabic is read.",
+   "items": [
+    [
+     "madiina",
+     "city",
+     "مدينة"
+    ],
+    [
+     "qarya",
+     "village",
+     "قرية"
+    ],
+    [
+     "shaqqa",
+     "flat",
+     "شقة"
+    ]
+   ],
+   "tags": [
+    "read arabic",
+    "read arabic practice",
+    "how to read arabic",
+    "arabic reading for beginners",
+    "can you read arabic",
+    "arabic words",
+    "madiina",
+    "qarya",
+    "shaqqa",
+    "مدينة",
+    "قرية",
+    "شقة",
+    "مدينة meaning",
+    "قراءة العربية للمبتدئين"
+   ],
+   "pinned": "How many could you read: 0, 1, 2 or 3? 👇",
+   "sfx": [
+    [
+     6,
+     "sparkle"
+    ]
+   ],
+   "scenes": [
+    {
+     "name": "Word 1: try it",
+     "img": {
+      "board": "مدينة"
+     },
+     "pause": 1.5,
+     "says": [
+      [
+       "narrator",
+       "Can you read these three Arabic words?"
+      ]
+     ],
+     "hook": {
+      "line1": "CAN YOU",
+      "line2": "READ THESE?",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "Word 1: the answer",
+     "img": {
+      "sweep": "مدينة"
+     },
+     "card": [
+      "مدينة",
+      "madiina",
+      "city · 1/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "مدينة"
+      ]
+     ],
+     "pause": 1.0
+    },
+    {
+     "name": "Word 2: try it",
+     "img": {
+      "board": "قرية"
+     },
+     "pause": 1.5
+    },
+    {
+     "name": "Word 2: the answer",
+     "img": {
+      "sweep": "قرية"
+     },
+     "card": [
+      "قرية",
+      "qarya",
+      "village · 2/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "قرية"
+      ]
+     ],
+     "pause": 1.0
+    },
+    {
+     "name": "Word 3: try it",
+     "img": {
+      "board": "شقة"
+     },
+     "pause": 1.5
+    },
+    {
+     "name": "Word 3: the answer",
+     "img": {
+      "sweep": "شقة"
+     },
+     "card": [
+      "شقة",
+      "shaqqa",
+      "flat · 3/3"
+     ],
+     "says": [
+      [
+       "teacher",
+       "شقة"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q19-sami-color-skit",
+   "slot": "2026-12-13 09:00",
+   "format": "skit (Sami & Lina)",
+   "title": "Favorite Color in Arabic? Sami's Answer | Conversation",
+   "thumb": [
+    "GUESS",
+    "HIS COLOR",
+    "لون"
+   ],
+   "band": 840,
+   "search": "favorite color in arabic, colors in arabic",
+   "desc": "Guess Sami's favorite color before he says it. Then Lina tells you hers.",
+   "items": [
+    [
+     "ma lawnuk almufadal?",
+     "what's your favorite color?",
+     "ما لونك المفضل؟"
+    ],
+    [
+     "alahmar",
+     "red",
+     "الأحمر"
+    ],
+    [
+     "alakhdar",
+     "green",
+     "الأخضر"
+    ]
+   ],
+   "tags": [
+    "favorite color in arabic",
+    "colors in arabic",
+    "red in arabic",
+    "green in arabic",
+    "arabic conversation for beginners",
+    "ma lawnuk almufadal",
+    "ما لونك المفضل",
+    "الأحمر",
+    "الأخضر",
+    "لون meaning",
+    "الألوان بالعربية"
+   ],
+   "pinned": "Your favorite color in Arabic? 👇 (لوني المفضل … = my favorite color is …)",
+   "sfx": [
+    [
+     2,
+     "boing"
+    ]
+   ],
+   "scenes": [
+    {
+     "name": "The question",
+     "img": {
+      "talk": "rooftop"
+     },
+     "card": [
+      "ما لونك المفضل؟",
+      "maa lawnuk al-mufaddal?",
+      "What's your favorite color?"
+     ],
+     "says": [
+      [
+       "narrator",
+       "Guess Sami's favorite color before he says it."
+      ],
+      [
+       "teacher",
+       "ما لونك المفضل؟"
+      ]
+     ],
+     "hook": {
+      "line1": "GUESS",
+      "line2": "HIS COLOR",
+      "arabic": "لون"
+     }
+    },
+    {
+     "name": "Sami's answer",
+     "img": {
+      "talk": "rooftop"
+     },
+     "card": [
+      "لوني المفضل؟ الأحمر… طبعا!",
+      "lawni al-mufaddal? al-aHmar… Tab'an!",
+      "My favorite color? Red… of course!"
+     ],
+     "says": [
+      [
+       "sami",
+       "لوني المفضل؟ الأحمر… طبعا!"
+      ]
+     ]
+    },
+    {
+     "name": "Sami asks Lina",
+     "img": {
+      "talk": "rooftop"
+     },
+     "card": [
+      "وأنتِ يا لينا، ما لونكِ المفضل؟",
+      "wa-anti yaa liinaa, maa lawnuki al-mufaddal?",
+      "And you, Lina? What's your favorite color?"
+     ],
+     "says": [
+      [
+       "sami",
+       "وأنتِ يا لينا، ما لونكِ المفضل؟"
+      ]
+     ]
+    },
+    {
+     "name": "Lina's answer",
+     "img": {
+      "talk": "rooftop"
+     },
+     "card": [
+      "لوني المفضل الأخضر، مثل الشجرة",
+      "lawni al-mufaddal al-akhDar, mithl ash-shajara",
+      "My favorite color is green, like a tree."
+     ],
+     "says": [
+      [
+       "lina",
+       "لَوْنِي الْمُفَضَّلُ الْأَخْضَرُ، مِثْلَ الشَّجَرَةِ."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q20-favorite-animal-question",
+   "slot": "2026-12-13 13:00",
+   "format": "life question",
+   "title": "What's Your Favorite Animal in Arabic? | Vocabulary",
+   "thumb": [
+    "YOUR FAVORITE",
+    "ANIMAL?",
+    "حصان"
+   ],
+   "search": "animals in arabic, favorite animal in arabic",
+   "desc": "Four more animals in Arabic, then the question: what's your favorite animal? Answer in Arabic in the comments.",
+   "items": [
+    [
+     "hisan",
+     "horse",
+     "حصان"
+    ],
+    [
+     "nimr",
+     "tiger",
+     "نمر"
+    ],
+    [
+     "ghazal",
+     "gazelle",
+     "غزال"
+    ],
+    [
+     "bata",
+     "duck",
+     "بطة"
+    ]
+   ],
+   "tags": [
+    "animals in arabic",
+    "favorite animal in arabic",
+    "arabic animal names",
+    "horse in arabic",
+    "tiger in arabic",
+    "hisan",
+    "nimr",
+    "حصان",
+    "نمر",
+    "غزال",
+    "بطة",
+    "حصان meaning",
+    "أسماء الحيوانات بالعربية"
+   ],
+   "pinned": "Your favorite animal in Arabic? 👇",
+   "scenes": [
+    {
+     "name": "Horse",
+     "img": {
+      "file": "images/v06-animals/s03.png",
+      "shift": 0.167
+     },
+     "card": [
+      "حصان",
+      "HiSaan",
+      "horse · 1/4"
+     ],
+     "says": [
+      [
+       "narrator",
+       "Pick your favorite animal, and answer in Arabic."
+      ],
+      [
+       "teacher",
+       "حصان"
+      ]
+     ],
+     "pause": 0.6,
+     "hook": {
+      "line1": "YOUR FAVORITE",
+      "line2": "ANIMAL?",
+      "arabic": "حصان"
+     }
+    },
+    {
+     "name": "Tiger",
+     "img": {
+      "file": "images/v06-animals/s19.png",
+      "shift": 0.04
+     },
+     "card": [
+      "نمر",
+      "nimr",
+      "tiger · 2/4"
+     ],
+     "says": [
+      [
+       "teacher",
+       "نمر"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "name": "Gazelle",
+     "img": {
+      "file": "images/v06-animals/s21.png",
+      "shift": 0.197
+     },
+     "card": [
+      "غزال",
+      "ghazaal",
+      "gazelle · 3/4"
+     ],
+     "says": [
+      [
+       "teacher",
+       "غزال"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "name": "Duck",
+     "img": {
+      "file": "images/v06-animals/s10.png",
+      "shift": 0.087
+     },
+     "card": [
+      "بطة",
+      "baTTa",
+      "duck · 4/4"
+     ],
+     "says": [
+      [
+       "teacher",
+       "بطة"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "name": "Your turn",
+     "img": {
+      "same": 1
+     },
+     "card": [
+      "وأنت، ما حيوانك المفضل؟",
+      "wa-anta, maa Hayawaanuk al-mufaddal?",
+      "And you? What's your favorite animal?"
+     ],
+     "says": [
+      [
+       "teacher",
+       "وأنت، ما حيوانك المفضل؟"
+      ]
+     ],
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "stem": "q21-innahu-innaha",
+   "slot": "2026-12-13 17:00",
+   "format": "one rule",
+   "title": "How to Say \"It's\" in Arabic: He or She Words | Grammar",
+   "thumb": [
+    "IT'S…",
+    "HE OR SHE?",
+    "إنه"
+   ],
+   "search": "it is in arabic, innahu innaha, arabic grammar for beginners",
+   "desc": "Arabic has two ways to say \"it's\": one for \"he\" words and one for \"she\" words. Words ending in a round letter are \"she\" words.",
+   "items": [
+    [
+     "ma hadha? … inahu kitab",
+     "what's this? … it's a book",
+     "ما هذا؟ … إنه كتاب"
+    ],
+    [
+     "ma hadhihi? … inaha qahwa",
+     "what's this? … it's coffee",
+     "ما هذه؟ … إنها قهوة"
+    ]
+   ],
+   "tags": [
+    "it is in arabic",
+    "innahu",
+    "innaha",
+    "arabic grammar for beginners",
+    "this in arabic",
+    "what is this in arabic",
+    "إنه",
+    "إنها",
+    "ما هذا",
+    "ما هذه",
+    "إنه meaning",
+    "قواعد اللغة العربية للمبتدئين"
+   ],
+   "pinned": "Your turn: \"it's a car\" — car = سيارة. إنه or إنها? 👇",
+   "scenes": [
+    {
+     "name": "The rule as a promise",
+     "img": {
+      "file": "images/034-hobby/s05.png"
+     },
+     "says": [
+      [
+       "narrator",
+       "Arabic has two ways to say it's, one for he words and one for she words."
+      ]
+     ],
+     "hook": {
+      "line1": "IT'S…",
+      "line2": "HE OR SHE?",
+      "arabic": "إنه"
+     }
+    },
+    {
+     "name": "A he word",
+     "img": {
+      "same": 1
+     },
+     "card": [
+      "ما هذا؟ … إنه كتاب",
+      "maa haadhaa? … innahu kitaab",
+      "What's this? … It's a book."
+     ],
+     "says": [
+      [
+       "teacher",
+       "ما هذا؟ … إنه كتاب."
+      ]
+     ]
+    },
+    {
+     "name": "A she word",
+     "img": {
+      "file": "images/016-ordering-at-the-cafe/s06.png"
+     },
+     "card": [
+      "ما هذه؟ … إنها قهوة",
+      "maa haadhihi? … innahaa qahwa",
+      "What's this? … It's coffee."
+     ],
+     "says": [
+      [
+       "teacher",
+       "ما هذه؟ … إنها قهوة."
+      ],
+      [
+       "narrator",
+       "Coffee ends with a round letter, so it is a she word."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
