@@ -5,6 +5,42 @@ Built from: the priorities of 10 Nov (Part 6 ✅, Story 1 Shorts ✅, jobs v05, 
 and what our numbers say (life questions + word lists + stories win on YouTube; surprise hooks + Hindi/Urdu/Turkish on
 Instagram). The ideas cover more than 3 months — what doesn't fit is the **backlog** at the end, in order.
 
+## ⚠️ SWITCH (owner 2026-12-01) — replaces the week table below from Mon 7 Dec
+
+Why (docs/12, 1 Dec review): we keep the people we reach (1.3 % of viewers subscribe) but reach almost no one —
+59 Shorts, median 100 views at 105 s; the young Arabic channels that took off post 10–20 s one-idea Shorts, 1–4 a day.
+Monetization needs long-form watch hours (8,000 h from 1 Feb 2027), which "100 X you must know" and sleep videos earn.
+
+**Stopped:** new 2-minute lesson Shorts (Month 2 days, Extras, Vocab, fillers) · Parts/Episodes · Story 2 as a long video
+(its recorded lines become skit Shorts) · Facebook groups · YouTube Posts · Instagram carousels · per-video approvals
+(the owner approves each format once). Already made and scheduled: Day 35 (Wed 2 Dec), Top 5 (Thu 3), Animals (Fri 4).
+
+**New weekly shape (from Mon 7 Dec):**
+
+| Every day 12:00 Oslo | Every day 17:00 Oslo | Saturday 12:00 (long, 16:9) |
+|---|---|---|
+| short Short (10–20 s) | short Short (10–20 s) | "100 X" search video · its sleep version · the owner-filmed "Easy Arabic" video |
+
+Short-Short formats (all from existing recordings, rotating): ① "Can you read these 3 Arabic words?" (chalkboard, the word
+lights up right → left, the owner reads it — a numbered series) · ② "4 words in 10 seconds" (pictures + the owner's voice) ·
+③ 10-s skit with Sami & Lina (one funny twist) · ④ one rule in 15 s ("Arabic has no word for 'is'"). No intro, no outro,
+the end loops into the start. Related video = Full Course from Zero (IA1Pz7onW8g). Facebook gets the same Reels by itself;
+Instagram after the 7 Dec follow check. The owner uploads the week's files once a week; Claude fills + schedules.
+
+| When | What |
+|---|---|
+| Wed 2 – Thu 3 Dec | one sample per format → owner approves each once · recording sheet C ready |
+| Sat 5 / Sun 6 Dec | no new videos (the fillers and Part 7 are dropped) |
+| Mon 7 – Sun 20 Dec | test: 2 short Shorts a day · **Sun 20 Dec verdict**: keep the formats ≥ 3× the old median (100 views at 7 days) |
+| Sat 12 Dec | first "100": **100 Arabic words for beginners** (newer recordings only) |
+| Sat 19 Dec | its sleep version, or the filmed "Easy Arabic" pilot if it is filmed by then |
+| Sat 26 Dec | **Arabic numbers 1 to 100** (numbers 11–100 from session C) |
+| Sat 2 Jan | **100 most common Arabic verbs** (from session C) |
+| late Dec – Feb | seasonal short Shorts (New Year, Ramadan ≈ 8 Feb, Eid ≈ 10 Mar) · one long video per Saturday · one filmed video a month |
+
+The week table below stays as the **idea bank** for short-Short topics (letters → reading challenges, life questions →
+skits, numbers → challenges, places → word lists). Memory: 2min-strategy-review-dec1, 2min-filmed-ci-pilot.
+
 ## Month 2 = the owner's life questions + "Arabic by place" (owner 2026-11-05, confirmed 2026-11-12)
 
 The course keeps its "Day N" numbers (Day 31 onward = Month 2). Its topics are the owner's ideas: **questions every person
