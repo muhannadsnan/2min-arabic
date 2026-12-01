@@ -316,9 +316,11 @@ def render(script: pathlib.Path, out_root: pathlib.Path, takes: int, redo=(), al
     timeline = ["| Starts at | What |", "|---|---|"]
     data = {"scenes": [], "clips": [], "pauses": [], "videos": []}
     t, n, pending_gap, spoken = 0.0, 0, 0.0, False
+    pause_pending, carry_ok = False, False   # see the pause branch (pause-only scene after a pause, 2026-12-01)
     for event in events:
         if event[0] == "scene":
             spoken = False   # a pause in a scene with no speech = the viewer's turn (x11 speed challenge, 2026-11-23)
+            carry_ok = pause_pending   # this scene opens while the previous scene's pause is still running
             start = t + ((pending_gap or gap_default) if t > 0 else 0)
             timeline.append(f"| **{timestamp(start)}** | **🎬 {event[1]}** |")
             data["scenes"].append({"name": event[1], "start": round(start, 3)})
@@ -328,7 +330,7 @@ def render(script: pathlib.Path, out_root: pathlib.Path, takes: int, redo=(), al
                 gap = pending_gap or gap_default
                 segments.append(("silence", gap))
                 t += gap
-            pending_gap = after_filmed   # a breath after the owner's filmed clip before the narrator speaks
+            pending_gap, pause_pending = after_filmed, False   # a breath after the owner's filmed clip before the narrator speaks
             length = duration(CLIPS_DIR / f"{name}.mp4")
             segments.append(("silence", length))
             timeline.append(f"| {timestamp(t)} | 🎥 filmed clip `{name}` ({length:.1f}s) {caption} |")
@@ -342,9 +344,13 @@ def render(script: pathlib.Path, out_root: pathlib.Path, takes: int, redo=(), al
             if short and not event[2]:   # after the narrator's question = the viewer answers; after an Arabic line = repeat it
                 turn = not spoken or (last_speaker and last_speaker.startswith("narrator"))
                 secs = min(secs, SHORT_TURN_PAUSE if turn else SHORT_REPEAT_PAUSE)
-            pending_gap = secs
-            timeline.append(f"| {timestamp(t)} | ⏸️ pause {secs:g}s |")
-            data["pauses"].append({"start": round(t, 3), "end": round(t + secs, 3)})
+            # A pause-only scene right after a pause (q01 reading challenge, 2026-12-01: "the 2nd word shows for 0.5 s"):
+            # its pause starts when ITS scene starts, after the previous pause — not on top of it (pending_gap used to be
+            # replaced, so the two pauses overlapped and the scene lasted only the difference).
+            carried = (data["scenes"][-1]["start"] - t) if (carry_ok and not spoken and data["scenes"]) else 0.0
+            pending_gap, pause_pending, carry_ok = carried + secs, True, False
+            timeline.append(f"| {timestamp(t + carried)} | ⏸️ pause {secs:g}s |")
+            data["pauses"].append({"start": round(t + carried, 3), "end": round(t + carried + secs, 3)})
         else:
             _, speaker, text = event
             cached = cache_path(speaker, text)
@@ -357,7 +363,7 @@ def render(script: pathlib.Path, out_root: pathlib.Path, takes: int, redo=(), al
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(cached), "-af",
                             f"silenceremove=stop_periods=-1:stop_duration={cap}:"
                             f"stop_threshold={thr}dB:detection=peak", str(clip)], check=True)
-            last_speaker = speaker; spoken = True
+            last_speaker = speaker; spoken = True; pause_pending = False
             info = json.loads(cached.with_suffix(".json").read_text(encoding="utf-8"))
             if t > 0:
                 gap = pending_gap or gap_default

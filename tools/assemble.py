@@ -472,7 +472,10 @@ def main():
     else:
         sub_mov = HERE.parent / "assets" / "subscribe.mov"
         from make_subscribe import CLICK_TIMES, DING_TIME, DUR
-    if sub_mov.exists() and click.exists() and ding.exists():
+    # short Shorts (q stems, owner 1 Dec 2026): no LIKE+SUBSCRIBE animation — in a 10–12 s loop it covered ~40 % of the
+    # video and its clicks landed on the Arabic words; the top channels don't use one. {"subscribe": true} brings it back.
+    no_sub = stem.startswith("q") and not any(isinstance(e, dict) and e.get("subscribe") for e in entries)
+    if sub_mov.exists() and click.exists() and ding.exists() and not no_sub:
         ask = next((c for c in tl["clips"] if c["speaker"].startswith("narrator") and "subscribe" in c["text"].lower()),
                    None)
         start = max(ask["start"] - 0.5, 0.0) if ask else max(tl["duration"] - DUR, 0.0)
@@ -558,7 +561,7 @@ def main():
         sys.path.insert(0, str(HERE))
         from thumbnail import hook_overlay
         hook_png = out_dir / "cards" / "hook.png"
-        hook_overlay(hook["line1"], hook["line2"], hook.get("arabic", ""), hook_png, hook.get("pos", "top"))
+        hook_overlay(hook["line1"], hook["line2"], hook.get("arabic", ""), hook_png, hook.get("pos", "top"), hook.get("band", 980))
         inputs += ["-loop", "1", "-i", str(hook_png)]
         hk_idx = inputs.count("-i") - 1
         hs = float(hook.get("seconds", 1.5))
@@ -574,6 +577,24 @@ def main():
     run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", vchain + ";" + achain,
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(final)])
+
+    # 3b. the finished mix must reach the -14 LUFS target: a 10-s Short with many pauses, ticks and pops measured -15.2
+    #     (q01, 2026-12-01) — lift the whole mix, but never past a -1.2 dB true peak
+    try:
+        summ = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(final), "-af", "ebur128=peak=true", "-f", "null",
+                               "-"], capture_output=True, text=True).stderr
+        summ = summ[summ.rfind("Summary:"):]
+        integ = float(re.search(r"I:\s+(-?[\d.]+) LUFS", summ).group(1))
+        tpeak = float(re.search(r"Peak:\s+(-?[\d.]+) dBFS", summ).group(1))
+        lift = min(-14.0 - integ, -1.2 - tpeak)
+        if integ < -14.5 and lift > 0.2:
+            tmp = final.with_name(final.stem + "-lift.mp4")
+            run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-c:v", "copy", "-af", f"volume={lift:.2f}dB", "-c:a", "aac",
+                 "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(tmp)])
+            tmp.replace(final)
+            print(f"loudness {integ:.1f} LUFS → lifted {lift:+.1f} dB")
+    except (AttributeError, ValueError):
+        pass
 
     # 4. contact sheet: middle frame of each scene
     thumbs = []

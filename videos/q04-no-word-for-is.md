@@ -6,7 +6,7 @@
 | **Target length** | ~13 s |
 | **Words** | أنا طبيب (vocab05) · هوايتي القراءة (Day 34) — fresh recordings |
 | **Voices** | narrator = owner's clone · Arabic = the owner → **AI label: No** |
-| **Look** | semi-3D: vocab05's doctor, Day 34's open book |
+| **Look** | semi-3D: a new doctor picture, Day 34's open book |
 | **Real search** | "is in arabic", "arabic grammar for beginners", "i am in arabic" |
 | **YouTube title** | `Arabic Has No Word for "Is" \| Grammar` |
 | **Thumbnail text** | "NO WORD" / "FOR IS" + أنا طبيب |
@@ -17,7 +17,7 @@
 
 ### 🎬 Scene 1 — The rule as a question
 
-🖼️ **Image:** a doctor (vocab05 scene 5)
+🖼️ **Image:** a semi-3D doctor (new, 1 Dec)
 
 ```say:narrator
 Arabic has no word for "is", so how do you say "I am a doctor"?

@@ -84,7 +84,7 @@ def vertical(a):
     return im
 
 
-def hook_overlay(line1, line2, arabic, out, pos="top"):
+def hook_overlay(line1, line2, arabic, out, pos="top", band_end=980):
     """The first ~1.5 s of a Short (owner, 2026-10-16): the thumbnail's big subject words + small Arabic word, laid over
     the moving opener (and over the burned-in caption) by assemble.py.
     Owner 2026-11-29: the opener shows the person TALKING, never blocked by the bold words ("it leaves a good
@@ -94,7 +94,8 @@ def hook_overlay(line1, line2, arabic, out, pos="top"):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     band = Image.new("L", (1, H))
     for y in range(H):
-        f = (y - H * 0.48) / (H * 0.14) if pos == "bottom" else (980 - y) / 130   # top: solid to 850 (hides the first caption fully), gone at 980 (above the head)
+        f = (y - H * 0.48) / (H * 0.14) if pos == "bottom" else (band_end - y) / 130   # top: solid to band_end-130 (hides the first caption fully), gone at band_end (980 = above the head;
+        # q03 two-shot 2026-12-01: heads start at ~860 → band_end 840)
         band.putpixel((0, y), int(min(1, max(0, f)) * (238 if pos == "bottom" else 255)))   # top: fully dark, no ghost caption
     im.paste(Image.new("RGBA", (W, H), (15, 15, 25, 255)), (0, 0), band.resize((W, H)))
     d = ImageDraw.Draw(im)
