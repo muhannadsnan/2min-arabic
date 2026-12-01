@@ -29,7 +29,14 @@ def main():
         for s in json.loads(f.read_text(encoding="utf-8"))["shorts"]:
             shorts[s["stem"].split("-")[0]] = s
     done, failed = [], []
-    for v in my_videos(yt("arabic")):
+    try:
+        videos = my_videos(yt("arabic"))
+    except Exception as e:   # the day's API quota is used up: a pause, not a failure (no failure e-mails)
+        if "quotaExceeded" in str(e):
+            print("::warning::YouTube API quota used up for today — the next run after the 09:00 reset fills the drafts")
+            return
+        raise
+    for v in videos:
         st = v["status"]
         if st["privacyStatus"] != "private" or st.get("publishAt"):
             continue                                   # only unscheduled drafts
