@@ -1,5 +1,17 @@
 # 12 — Channel reviews (newest on top)
 
+## 2026-12-01 — big-picture review (owner: "what haven't we done… busy from January")
+
+**Lifetime (9 weeks):** 98 subs · 7,559 views (~750–1,000 a week, flat since mid-Oct) · long-form **35 h** (YPP from
+1 Feb 2027: 8,000 h or 20M Shorts views/90 days). 59 Shorts: median **100 views**, **105 s** long, 54 s watched (50 %).
+Long videos turn **3.6 %** of views into subs (Shorts 0.8 %); best = Full Course from Zero 28 min (171 views, 11 subs).
+Instagram 2,203 followers · Facebook ~200 plays a Reel, 2–4 s watched; rule Reels 700–1,000 plays.
+**Benchmark (YouTube search, insight only — no other channels' data kept, per the quota-form promise):** the young
+Arabic-learning channels that took off in Jul–Nov 2026 post **10–30 s one-idea Shorts**, 1–4 a day, with median views in
+the thousands. Their subs per view are 10–50× below ours. The niche's long-form winners are "100 <X> you must know"
+(40–60 min) and sleep compilations. **Verdict: we keep the people we reach, but we reach almost no one.**
+Proposals to the owner: see memory 2min-strategy-review-dec1 / the reply of 1 Dec.
+
 ## 2026-11-29 (YouTube API to 26 Nov · Instagram + Facebook API to 28 Nov · data API quota used up today → audit tomorrow)
 
 **Week 20–26 Nov: 982 views (+12 % on 880), 6 new subs (19).** By source (20–28 Nov): Shorts feed 321 · **search 295
