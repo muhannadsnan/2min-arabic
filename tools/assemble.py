@@ -181,6 +181,8 @@ def clip_fit(src: str, shift, out: str) -> str:
 
 def render_badge(day: str, path: pathlib.Path):
     img = Image.new("RGBA", (W, 130), (0, 0, 0, 0))
+    if not day:   # short Shorts: an empty (transparent) badge keeps the overlay chain unchanged
+        img.save(path); return
     d = ImageDraw.Draw(img)
     font = ImageFont.truetype(str(LATIN_BOLD), 46)
     label = f"2 MINUTE ARABIC  ·  {day}"
@@ -225,6 +227,8 @@ def main():
         badge_label = f"LETTER {int(stem[1:3])}"
     elif stem.startswith("v"):   # vocabulary Shorts: v01-cafe, v02-street … (owner, 2026-10-05)
         badge_label = "ARABIC VOCAB"
+    elif stem.startswith("q") and stem[1:3].isdigit():   # short Shorts q01-… (owner 2026-12-01: 10–20 s, no intro/outro):
+        badge_label = ""                                  # no badge — the hook and the title carry the series
     else:   # part compilations: w01 = Part 1 (Days 1-5), w02 = Part 2 (Days 6-10) …
         k = int(stem[1:3])
         badge_label = f"PART {k} · DAYS {5 * k - 4}–{5 * k}"
