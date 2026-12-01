@@ -4,7 +4,7 @@
 |---|---|
 | **Format** | Short Short — name meanings (owner 1 Dec 2026: 10–20 s, no intro, no outro, it loops) |
 | **Target length** | ~12 s |
-| **Words** | محمد · علي · كريم |
+| **Words** | خالد · علي · كريم |
 | **Voices** | narrator = owner's clone (English only) · Arabic = the owner (and Koki as Lina) → **AI label: No** |
 | **Look** | semi-3D (pictures from earlier videos, the reading-series chalkboard, or Sami & Lina two-shots) |
 | **Real search** | arabic boy names with meaning, muhammad meaning, ali meaning |
@@ -17,7 +17,7 @@
 
 ### 🎬 Scene 1 — Name 1
 
-🖼️ **Image:** محمد
+🖼️ **Image:** خالد
 
 ```say:narrator
 Three Arabic names for boys, and what they really mean.
@@ -25,11 +25,11 @@ Three Arabic names for boys, and what they really mean.
 
 ### 🎬 Scene 2 — Name 1: the meaning
 
-🖼️ **Image:** محمد
-🔤 **On screen:** محمد … محمود · *muhamad … mahmud* · Muhammad = praised
+🖼️ **Image:** خالد
+🔤 **On screen:** خالد … دائم · *khalid … da'im* · Khalid = eternal
 
 ```say:teacher
-محمد … محمود
+خالد … دائم
 ```
 ⏸️ **Pause 0.8s** · keep
 

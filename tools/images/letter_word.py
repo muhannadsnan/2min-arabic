@@ -48,7 +48,8 @@ def word_img(word, mark, size):
     elif mark is not None:
         for i in mark:
             joined = i > 0 and word[i - 1] not in NON_JOIN                          # joined to the letter before it
-            nxt = i < len(word) - 1 and word[i + 1] != " " and word[i] not in NON_JOIN   # joined to the letter after it
+            nxt = i < len(word) - 1 and word[i + 1] not in " ؟?!.،,…" and word[i] not in NON_JOIN   # joined to the letter after it
+            # (owner 2026-12-01: the final ن of "تسكنين؟" stayed white — a question mark doesn't join, so it is a final form)
             glyph = (ZWJ if joined else "") + word[i] + (ZWJ if nxt else "")
             g = Image.new("L", im.size, 0)
             ImageDraw.Draw(g).text((pad, base), glyph, font=font, fill=255, direction="rtl", anchor="ls")

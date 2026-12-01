@@ -18,9 +18,9 @@
 ## Description
 
 ```
-Three Arabic names for boys, and what they really mean.
+Three Arabic names for boys, and what they really mean: Khalid, Ali and Karim.
 
-muhamad — praised — ⁧محمد⁩
+khalid — eternal — ⁧خالد⁩
 ali — high — ⁧علي⁩
 karim — generous — ⁧كريم⁩
 
@@ -32,7 +32,7 @@ Full course from zero: see the related video 👆
 ## Tags
 
 ```
-arabic boy names, arabic boy names with meaning, muhammad meaning, ali meaning, karim meaning, muslim boy names, arabic names, تعليم اللغة العربية لغير الناطقين بها, learn arabic, arabic for beginners
+arabic boy names, arabic boy names with meaning, khalid meaning, ali meaning, karim meaning, muslim boy names, arabic names, تعليم اللغة العربية لغير الناطقين بها, learn arabic, arabic for beginners
 ```
 
 ## Settings

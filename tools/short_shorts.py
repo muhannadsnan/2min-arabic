@@ -72,8 +72,8 @@ def build_scene_images(stem, scenes, img_dir):
         elif "talk" in img:
             e.update({"clip": f"sets/scenes/{pre}-s{k:02d}", "clip_mode": "loop", "shift": 0, "noshift": True,
                       "talk": {"bg": f"library/backgrounds/{img['talk']}.png", "layers": TWO_SHOT}})
-        elif "same" in img:
-            e.update({"same": img["same"], "shift": 0, "noshift": True})
+        elif "same" in img:   # inherit the repeated scene's shift (assemble merges its options) — q20's horse jumped
+            e.update({"same": img["same"]})
         e["captions"] = sc.get("captions") or ("card" if sc.get("card") else "top")
         if sc.get("hook"):
             e["hook"] = {**sc["hook"], "seconds": 1.5}

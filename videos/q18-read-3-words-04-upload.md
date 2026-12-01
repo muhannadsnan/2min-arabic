@@ -22,7 +22,7 @@ Can you read these 3 Arabic words before you hear them? Each one lights up from 
 
 madiina — city — ⁧مدينة⁩
 qarya — village — ⁧قرية⁩
-shaqqa — flat — ⁧شقة⁩
+shaqqa — apartment — ⁧شقة⁩
 
 Full course from zero: see the related video 👆
 

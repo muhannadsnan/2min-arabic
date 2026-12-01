@@ -1333,12 +1333,12 @@
     "علي"
    ],
    "search": "arabic boy names with meaning, muhammad meaning, ali meaning",
-   "desc": "Three Arabic names for boys, and what they really mean.",
+   "desc": "Three Arabic names for boys, and what they really mean: Khalid, Ali and Karim.",
    "items": [
     [
-     "muhamad",
-     "praised",
-     "محمد"
+     "khalid",
+     "eternal",
+     "خالد"
     ],
     [
      "ali",
@@ -1354,12 +1354,12 @@
    "tags": [
     "arabic boy names",
     "arabic boy names with meaning",
-    "muhammad meaning",
+    "khalid meaning",
     "ali meaning",
     "karim meaning",
     "muslim boy names",
     "arabic names",
-    "محمد",
+    "خالد",
     "علي",
     "كريم",
     "علي meaning",
@@ -1370,7 +1370,7 @@
     {
      "name": "Name 1",
      "img": {
-      "board": "محمد"
+      "board": "خالد"
      },
      "says": [
       [
@@ -1387,17 +1387,17 @@
     {
      "name": "Name 1: the meaning",
      "img": {
-      "sweep": "محمد"
+      "sweep": "خالد"
      },
      "card": [
-      "محمد … محمود",
-      "muHammad … maHmuud",
-      "Muhammad = praised"
+      "خالد … دائم",
+      "khaalid … daa'im",
+      "Khalid = eternal"
      ],
      "says": [
       [
        "teacher",
-       "محمد … محمود"
+       "خالد … دائم"
       ]
      ],
      "pause": 0.8
@@ -1899,7 +1899,7 @@
     ],
     [
      "shaqqa",
-     "flat",
+     "apartment",
      "شقة"
     ]
    ],
@@ -2003,7 +2003,7 @@
      "card": [
       "شقة",
       "shaqqa",
-      "flat · 3/3"
+      "apartment · 3/3"
      ],
      "says": [
       [
@@ -2350,7 +2350,7 @@
      "says": [
       [
        "narrator",
-       "Arabic has two ways to say it's, one for he words and one for she words."
+       "In Arabic, you say it is in two ways, one for he words and one for she words."
       ]
      ],
      "hook": {

@@ -59,7 +59,7 @@ Can you read these three Arabic words?
 ### 🎬 Scene 6 — Word 3: the answer
 
 🖼️ **Image:** شقة
-🔤 **On screen:** شقة · *shaqa* · flat · 3/3
+🔤 **On screen:** شقة · *shaqa* · apartment · 3/3
 
 ```say:teacher
 شقة

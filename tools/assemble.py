@@ -349,7 +349,7 @@ def main():
             slide = None
             # a card slides only when it gets the swoosh (owner 2026-11-20: "without the sound no transition, they stay
             # together") — the swoosh is left out right after a star chime (sound effects below use the same test)
-            swoosh = not any(-0.1 < scene["start"] - c < 0.8 for c in chime_times)
+            swoosh = not any(-0.1 < scene["start"] - c < 0.8 for c in chime_times) and not (stem.startswith("q") and stem[1:3].isdigit())
             if i > 1 and swoosh and not LONG_VIDEO.match(stem) and screens[i - 1] != screens[i - 2]:
                 slide = CARD_PATTERN[n_cards % len(CARD_PATTERN)]
                 n_cards += 1
@@ -537,6 +537,8 @@ def main():
         hook1 = opts.get(1, {}).get("hook")
         cues = [("whoosh", float(hook1.get("seconds", 1.5)) - 0.2, 0.55)] if hook1 else []
         for i, sc in enumerate(tl["scenes"][1:], 2):
+            if stem.startswith("q") and stem[1:3].isdigit():
+                break   # short Shorts (owner 2026-12-01: "sound ugliness"): a swoosh on every card covered half of each 0.6-s word
             if (screens[i - 1] and screens[i - 1] != screens[i - 2]   # the same card again = no swoosh (it stays)
                     and not any(-0.1 < sc["start"] - c < 0.8 for c in chimes)):
                 cues.append(("card", sc["start"], 0.45))

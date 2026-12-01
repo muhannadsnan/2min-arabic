@@ -20,7 +20,7 @@
 🖼️ **Image:** images/034-hobby/s05.png
 
 ```say:narrator
-Arabic has two ways to say it's, one for he words and one for she words.
+In Arabic, you say it is in two ways, one for he words and one for she words.
 ```
 
 ### 🎬 Scene 2 — A he word
