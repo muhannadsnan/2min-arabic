@@ -200,7 +200,11 @@ def main():
             print(f"{s['stem']}: {last.split(' → ')[0]}")
         slug = title_slug(script) or s["stem"]
         md, desc = sheet_text(s, slug)
-        (ROOT / "videos" / f"{s['stem']}-upload.md").write_text(md, encoding="utf-8")
+        sheet = ROOT / "videos" / f"{s['stem']}-upload.md"
+        done = [l for l in (sheet.read_text(encoding="utf-8").splitlines() if sheet.exists() else []) if "Uploaded + filled by Claude" in l]
+        if done:   # never lose the fill mark (ig_refill.py finds Shorts by it)
+            md = md.replace("-thumbnail.jpg`\n", "-thumbnail.jpg`\n" + done[0] + "\n", 1)
+        sheet.write_text(md, encoding="utf-8")
         (ROOT / "videos" / f"{s['stem']}-description.txt").write_text(desc + "\n", encoding="utf-8")
 
 

@@ -1,9 +1,9 @@
 {
- "week": "2026-12-07",
+ "week": "2026-12-01 → 2026-12-09 (owner 1 Dec: start now, 3 a day; old 2-min videos keep Wed–Fri 17:00)",
  "shorts": [
   {
    "stem": "q01b-read-3-words-01-plain",
-   "slot": "2026-12-07 09:00",
+   "slot": "2026-12-01 20:50",
    "existing": true,
    "format": "reading challenge",
    "title": "Can You Read These 3 Arabic Words? | Reading Challenge 1",
@@ -51,133 +51,8 @@
    "scenes": []
   },
   {
-   "stem": "q05-sami-sleep-skit",
-   "slot": "2026-12-07 13:00",
-   "format": "skit (Sami & Lina)",
-   "title": "Early or Late in Arabic? Sami's Honest Answer | Conversation",
-   "thumb": [
-    "EARLY",
-    "OR LATE?",
-    "متأخرا"
-   ],
-   "band": 840,
-   "search": "do you sleep early or late in arabic, arabic conversation for beginners",
-   "desc": "Do you sleep early or late? Sami has a very honest answer, and Lina has the opposite one.",
-   "items": [
-    [
-     "anamu mubakiran",
-     "I sleep early",
-     "أنام مبكرا"
-    ],
-    [
-     "anamu muta'akhiran",
-     "I sleep late",
-     "أنام متأخرا"
-    ]
-   ],
-   "tags": [
-    "sleep early or late in arabic",
-    "arabic conversation for beginners",
-    "early in arabic",
-    "late in arabic",
-    "mubakiran",
-    "muta'akhiran",
-    "مبكرا",
-    "متأخرا",
-    "أنام meaning",
-    "محادثة بالعربية للمبتدئين"
-   ],
-   "pinned": "And you? Answer in Arabic 👇 أنام مبكرا (early) or أنام متأخرا (late)?",
-   "sfx": [
-    [
-     2,
-     "boing"
-    ]
-   ],
-   "scenes": [
-    {
-     "name": "The question",
-     "img": {
-      "talk": "home-living"
-     },
-     "card": [
-      "هل تنام مبكرا أم متأخرا؟",
-      "hal tanaamu mubakkiran am muta'akhkhiran?",
-      "Do you sleep early or late?"
-     ],
-     "says": [
-      [
-       "narrator",
-       "Sami has a very honest answer to this question."
-      ],
-      [
-       "teacher",
-       "هل تنام مبكرا أم متأخرا؟"
-      ]
-     ],
-     "hook": {
-      "line1": "EARLY",
-      "line2": "OR LATE?",
-      "arabic": "متأخرا"
-     }
-    },
-    {
-     "name": "Sami's answer",
-     "img": {
-      "talk": "home-living"
-     },
-     "card": [
-      "أنا؟ أنام متأخرا… وأستيقظ متأخرا!",
-      "ana? anaamu muta'akhkhiran… wa astayqiDHu muta'akhkhiran!",
-      "Me? I sleep late… and I wake up late!"
-     ],
-     "says": [
-      [
-       "sami",
-       "أنا؟ أنام متأخرا… وأستيقظ متأخرا!"
-      ]
-     ]
-    },
-    {
-     "name": "Sami asks Lina",
-     "img": {
-      "talk": "home-living"
-     },
-     "card": [
-      "وأنتِ يا لينا؟",
-      "wa-anti yaa liinaa?",
-      "And you, Lina?"
-     ],
-     "says": [
-      [
-       "sami",
-       "وأنتِ يا لينا؟"
-      ]
-     ]
-    },
-    {
-     "name": "Lina's answer",
-     "img": {
-      "talk": "home-living"
-     },
-     "card": [
-      "أنا؟ أنام مبكرا!",
-      "ana? anaamu mubakkiran!",
-      "Me? I sleep early!"
-     ],
-     "says": [
-      [
-       "lina",
-       "أنا؟ أنام مبكرا!"
-      ]
-     ],
-     "pause": 1.0
-    }
-   ]
-  },
-  {
    "stem": "q04-no-word-for-is",
-   "slot": "2026-12-07 17:00",
+   "slot": "2026-12-02 13:00",
    "existing": true,
    "format": "one rule",
    "title": "Arabic Has No Word for \"Is\" | Grammar",
@@ -216,63 +91,8 @@
    "scenes": []
   },
   {
-   "stem": "q02-4-animals-10-seconds",
-   "slot": "2026-12-08 09:00",
-   "existing": true,
-   "format": "4 words in 10 seconds",
-   "title": "4 Animals in Arabic in 10 Seconds | Vocabulary",
-   "thumb": [
-    "4 ANIMALS",
-    "IN 10 SECONDS",
-    "قطة"
-   ],
-   "search": "animals in arabic, arabic animal names, learn arabic words",
-   "desc": "Four animals in Arabic in ten seconds: say each one after me.",
-   "items": [
-    [
-     "qita",
-     "cat",
-     "قطة"
-    ],
-    [
-     "asad",
-     "lion",
-     "أسد"
-    ],
-    [
-     "jamal",
-     "camel",
-     "جمل"
-    ],
-    [
-     "fil",
-     "elephant",
-     "فيل"
-    ]
-   ],
-   "tags": [
-    "animals in arabic",
-    "arabic animal names",
-    "animal names in arabic",
-    "cat in arabic",
-    "lion in arabic",
-    "camel in arabic",
-    "qita",
-    "asad",
-    "jamal",
-    "قطة",
-    "أسد",
-    "جمل",
-    "فيل",
-    "أسد meaning",
-    "أسماء الحيوانات بالعربية"
-   ],
-   "pinned": "Which animal do you like most? Write it in Arabic 👇",
-   "scenes": []
-  },
-  {
    "stem": "q06-girls-names-01",
-   "slot": "2026-12-08 13:00",
+   "slot": "2026-12-02 15:00",
    "format": "name meanings",
    "title": "3 Arabic Girls' Names and Their Meanings | Names",
    "thumb": [
@@ -404,7 +224,7 @@
   },
   {
    "stem": "q07-read-3-words-02",
-   "slot": "2026-12-08 17:00",
+   "slot": "2026-12-03 09:00",
    "format": "reading challenge",
    "title": "Can You Read These 3 Arabic Words? | Reading Challenge 2",
    "thumb": [
@@ -545,7 +365,7 @@
   },
   {
    "stem": "q03-sami-hobby-skit",
-   "slot": "2026-12-09 09:00",
+   "slot": "2026-12-03 13:00",
    "existing": true,
    "format": "skit (Sami & Lina)",
    "title": "What's Your Hobby in Arabic? Sami's Answer | Conversation",
@@ -584,7 +404,7 @@
   },
   {
    "stem": "q08-urdu-words-01",
-   "slot": "2026-12-09 13:00",
+   "slot": "2026-12-04 09:00",
    "format": "words you already know",
    "title": "Urdu and Hindi Words That Come From Arabic | Vocabulary",
    "thumb": [
@@ -716,7 +536,7 @@
   },
   {
    "stem": "q09-favorite-food-question",
-   "slot": "2026-12-09 17:00",
+   "slot": "2026-12-04 13:00",
    "format": "life question",
    "title": "What's Your Favorite Food in Arabic? | Conversation",
    "thumb": [
@@ -835,7 +655,7 @@
   },
   {
    "stem": "q10-one-letter-feminine",
-   "slot": "2026-12-10 09:00",
+   "slot": "2026-12-05 09:00",
    "format": "one rule",
    "title": "One Letter Makes It Feminine in Arabic | Grammar",
    "thumb": [
@@ -960,7 +780,7 @@
   },
   {
    "stem": "q11-6-hobbies-12-seconds",
-   "slot": "2026-12-10 13:00",
+   "slot": "2026-12-05 13:00",
    "format": "words in seconds",
    "title": "6 Hobbies in Arabic in 12 Seconds | Vocabulary",
    "thumb": [
@@ -1140,7 +960,7 @@
   },
   {
    "stem": "q12-read-3-words-03",
-   "slot": "2026-12-10 17:00",
+   "slot": "2026-12-05 17:00",
    "format": "reading challenge",
    "title": "Can You Read These 3 Arabic Words? | Reading Challenge 3",
    "thumb": [
@@ -1281,7 +1101,7 @@
   },
   {
    "stem": "q13-sami-sport-skit",
-   "slot": "2026-12-11 09:00",
+   "slot": "2026-12-06 09:00",
    "format": "skit (Sami & Lina)",
    "title": "Your Favorite Sport in Arabic? Sami's Answer | Conversation",
    "thumb": [
@@ -1371,7 +1191,7 @@
   },
   {
    "stem": "q14-secretly-arabic-01",
-   "slot": "2026-12-11 13:00",
+   "slot": "2026-12-06 13:00",
    "format": "words you already know",
    "title": "English Words That Are Secretly Arabic | Vocabulary",
    "thumb": [
@@ -1504,7 +1324,7 @@
   },
   {
    "stem": "q15-boys-names-01",
-   "slot": "2026-12-11 17:00",
+   "slot": "2026-12-06 17:00",
    "format": "name meanings",
    "title": "3 Arabic Boys' Names and Their Meanings | Names",
    "thumb": [
@@ -1635,8 +1455,188 @@
    ]
   },
   {
+   "stem": "q05-sami-sleep-skit",
+   "slot": "2026-12-07 09:00",
+   "format": "skit (Sami & Lina)",
+   "title": "Early or Late in Arabic? Sami's Honest Answer | Conversation",
+   "thumb": [
+    "EARLY",
+    "OR LATE?",
+    "متأخرا"
+   ],
+   "band": 840,
+   "search": "do you sleep early or late in arabic, arabic conversation for beginners",
+   "desc": "Do you sleep early or late? Sami has a very honest answer, and Lina has the opposite one.",
+   "items": [
+    [
+     "anamu mubakiran",
+     "I sleep early",
+     "أنام مبكرا"
+    ],
+    [
+     "anamu muta'akhiran",
+     "I sleep late",
+     "أنام متأخرا"
+    ]
+   ],
+   "tags": [
+    "sleep early or late in arabic",
+    "arabic conversation for beginners",
+    "early in arabic",
+    "late in arabic",
+    "mubakiran",
+    "muta'akhiran",
+    "مبكرا",
+    "متأخرا",
+    "أنام meaning",
+    "محادثة بالعربية للمبتدئين"
+   ],
+   "pinned": "And you? Answer in Arabic 👇 أنام مبكرا (early) or أنام متأخرا (late)?",
+   "sfx": [
+    [
+     2,
+     "boing"
+    ]
+   ],
+   "scenes": [
+    {
+     "name": "The question",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "هل تنام مبكرا أم متأخرا؟",
+      "hal tanaamu mubakkiran am muta'akhkhiran?",
+      "Do you sleep early or late?"
+     ],
+     "says": [
+      [
+       "narrator",
+       "Sami has a very honest answer to this question."
+      ],
+      [
+       "teacher",
+       "هل تنام مبكرا أم متأخرا؟"
+      ]
+     ],
+     "hook": {
+      "line1": "EARLY",
+      "line2": "OR LATE?",
+      "arabic": "متأخرا"
+     }
+    },
+    {
+     "name": "Sami's answer",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "أنا؟ أنام متأخرا… وأستيقظ متأخرا!",
+      "ana? anaamu muta'akhkhiran… wa astayqiDHu muta'akhkhiran!",
+      "Me? I sleep late… and I wake up late!"
+     ],
+     "says": [
+      [
+       "sami",
+       "أنا؟ أنام متأخرا… وأستيقظ متأخرا!"
+      ]
+     ]
+    },
+    {
+     "name": "Sami asks Lina",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "وأنتِ يا لينا؟",
+      "wa-anti yaa liinaa?",
+      "And you, Lina?"
+     ],
+     "says": [
+      [
+       "sami",
+       "وأنتِ يا لينا؟"
+      ]
+     ]
+    },
+    {
+     "name": "Lina's answer",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "أنا؟ أنام مبكرا!",
+      "ana? anaamu mubakkiran!",
+      "Me? I sleep early!"
+     ],
+     "says": [
+      [
+       "lina",
+       "أنا؟ أنام مبكرا!"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "stem": "q02-4-animals-10-seconds",
+   "slot": "2026-12-07 13:00",
+   "existing": true,
+   "format": "4 words in 10 seconds",
+   "title": "4 Animals in Arabic in 10 Seconds | Vocabulary",
+   "thumb": [
+    "4 ANIMALS",
+    "IN 10 SECONDS",
+    "قطة"
+   ],
+   "search": "animals in arabic, arabic animal names, learn arabic words",
+   "desc": "Four animals in Arabic in ten seconds: say each one after me.",
+   "items": [
+    [
+     "qita",
+     "cat",
+     "قطة"
+    ],
+    [
+     "asad",
+     "lion",
+     "أسد"
+    ],
+    [
+     "jamal",
+     "camel",
+     "جمل"
+    ],
+    [
+     "fil",
+     "elephant",
+     "فيل"
+    ]
+   ],
+   "tags": [
+    "animals in arabic",
+    "arabic animal names",
+    "animal names in arabic",
+    "cat in arabic",
+    "lion in arabic",
+    "camel in arabic",
+    "qita",
+    "asad",
+    "jamal",
+    "قطة",
+    "أسد",
+    "جمل",
+    "فيل",
+    "أسد meaning",
+    "أسماء الحيوانات بالعربية"
+   ],
+   "pinned": "Which animal do you like most? Write it in Arabic 👇",
+   "scenes": []
+  },
+  {
    "stem": "q16-asking-a-woman",
-   "slot": "2026-12-12 09:00",
+   "slot": "2026-12-07 17:00",
    "format": "one rule",
    "title": "Asking a Woman in Arabic? Change Only the Ending | Grammar",
    "thumb": [
@@ -1742,7 +1742,7 @@
   },
   {
    "stem": "q17-4-opposites",
-   "slot": "2026-12-12 13:00",
+   "slot": "2026-12-08 09:00",
    "format": "opposites",
    "title": "4 Arabic Opposites in 10 Seconds | Vocabulary",
    "thumb": [
@@ -1876,7 +1876,7 @@
   },
   {
    "stem": "q18-read-3-words-04",
-   "slot": "2026-12-12 17:00",
+   "slot": "2026-12-08 13:00",
    "format": "reading challenge",
    "title": "Can You Read These 3 Arabic Words? | Reading Challenge 4",
    "thumb": [
@@ -2017,7 +2017,7 @@
   },
   {
    "stem": "q19-sami-color-skit",
-   "slot": "2026-12-13 09:00",
+   "slot": "2026-12-08 17:00",
    "format": "skit (Sami & Lina)",
    "title": "Favorite Color in Arabic? Sami's Answer | Conversation",
    "thumb": [
@@ -2148,7 +2148,7 @@
   },
   {
    "stem": "q20-favorite-animal-question",
-   "slot": "2026-12-13 13:00",
+   "slot": "2026-12-09 09:00",
    "format": "life question",
    "title": "What's Your Favorite Animal in Arabic? | Vocabulary",
    "thumb": [
@@ -2304,7 +2304,7 @@
   },
   {
    "stem": "q21-innahu-innaha",
-   "slot": "2026-12-13 17:00",
+   "slot": "2026-12-09 13:00",
    "format": "one rule",
    "title": "How to Say \"It's\" in Arabic: He or She Words | Grammar",
    "thumb": [
