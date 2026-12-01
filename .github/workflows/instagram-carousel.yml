@@ -1,10 +1,13 @@
 # Instagram carousel once a week (owner 2026-11-26: Sunday only; Wed + Sun from 2026-10-30): Sun 19:00 Oslo (18:00 UTC in winter), from the encrypted
 # `ig-carousel` release (tools/ig_carousel_add.py). Once a day (marker asset). Timing isn't
 # critical, so GitHub's own schedule is enough here.
-name: Instagram carousel (Sundays)
+# STOPPED 2026-12-01 (owner: stop carousels, YouTube Posts and Facebook groups — the strategy switch to short Shorts +
+# long videos). The run step exits at once, so the cron-job.org trigger still succeeds (no failure e-mails). To restart:
+# set CAROUSELS_STOPPED to "" and put the schedule back.
+name: Instagram carousel (stopped 1 Dec 2026)
 on:
-  schedule:
-    - cron: "15,45 18,19,20 * * 0"   # backups — MAIN trigger: cron-job.org at the exact time (owner's account); many chances; once a day via the done-<date> marker
+  # schedule:
+  #   - cron: "15,45 18,19,20 * * 0"   # backups — MAIN trigger: cron-job.org at the exact time (owner's account); many chances; once a day via the done-<date> marker
   workflow_dispatch:
     inputs:
       dry_run:
@@ -28,7 +31,9 @@ jobs:
           IG_QUEUE_KEY: ${{ secrets.IG_QUEUE_KEY }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          CAROUSELS_STOPPED: "2026-12-01"
         run: |
+          if [ -n "$CAROUSELS_STOPPED" ]; then echo "Carousels stopped since $CAROUSELS_STOPPED (owner) — nothing to post."; exit 0; fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
             python3 tools/ig_cloud_post.py --carousel --dry-run --force
           else

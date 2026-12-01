@@ -79,6 +79,7 @@ built from recordings we already have (no new recording). `OFF_DAYS` in tools/yo
 
 - Run the **pre-upload-gate** skill first: hand over only on SHIP (fix every FIX first; never hand over a KILL).
 - **Don't hand the sheet to the owner** (owner 2026-11-20: "i don't need the upload .md file anymore as long as you are doing the refill yourself, just the related video always"). Write it anyway — `fill` reads it — but the hand-over in chat is only: the video file (opened) + **Related video: <exact title>** per video, always one that is already public so he can pick it while uploading.
+- **Related video of EVERY new Short = the Full Course (owner 2026-12-01, strategy switch):** `Learn Arabic for Beginners: Full Course from Zero (28 Minutes) | Episode 1` (IA1Pz7onW8g) — our best subscriber converter (long videos 3.6 % views→subs vs Shorts 0.8 %); every Short funnels there. Write it in the sheet's Related video line too (the hourly job's "is live" notice reads it). Only a better long "start here" video may replace it later.
 - **API fill (connected 2026-09-30):** the owner only drops the file in Studio and saves it as a draft/private. Then
   find its id (`$Y tools/youtube_api.py videos`) and run `fill <stem> <id> --publish-at next` — dry run first, then
   `--apply`. It sets title, description, tags, category, language, not-for-kids, AI label, thumbnail, captions and

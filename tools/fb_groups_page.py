@@ -31,8 +31,11 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LIVE = "2026-10-30T13:00:00+0000"   # Meta app switched to Live: Reels before this were visible to app roles only
-TEMPLATE_VERSION = "2026-11-27a"   # bump when the page layout/script changes, so the next run republishes
+TEMPLATE_VERSION = "2026-12-01a"   # bump when the page layout/script changes, so the next run republishes
 START = "2026-11-01"                # day 0 of the rotation
+# owner 2026-12-01 (strategy switch): Facebook groups, YouTube Posts and Instagram carousels STOPPED — the page then
+# shows no group cards and no Post card, only the Instagram queue line. Set to "" to bring the groups back.
+STOPPED = "2026-12-01"
 # 2026-11-09 (owner 2026-11-08: "more groups so the circle gets bigger" — admins approve slowly, a post every 4 days was
 # too often): 23 → 47 groups, still 6 a day ≈ 8 days a round. Days before EPOCH keep the old rotation of the first
 # OLD_N groups (ticks + history stay right); from EPOCH a new rotation of all groups, and each old group continues
@@ -152,9 +155,11 @@ def queues():
                                            cwd=ROOT, capture_output=True, text=True, timeout=60).stdout.split()
         oslo = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=1)
         t = [n for n in names("ig-trial") if n.startswith("trial-") and n.endswith("-v2.bin")]
-        last = oslo.date() + datetime.timedelta(days=len(t) - (0 if oslo.hour >= 18 else 1))
+        today_left = 2 if oslo.hour < 12 else 1 if oslo.hour < 18 else 0   # two trials a day from 2026-12-01 (am + pm)
+        last = oslo.date() + datetime.timedelta(days=-(-max(0, len(t) - today_left) // 2))
         out["trial"] = {"left": len(t), "last": last.isoformat() if t else ""}
-        out["carousel"] = {"left": len([n for n in names("ig-carousel") if n.startswith("carousel-")])}
+        if not STOPPED:
+            out["carousel"] = {"left": len([n for n in names("ig-carousel") if n.startswith("carousel-")])}
     except Exception:
         pass
     return out
@@ -182,7 +187,7 @@ def content():
         # Day 12 post was still pending) — data/fb-group-files.json: {lang: [round 0, round 1, …]}, the last one repeats
         "files": {l: [{"file": f["file"], "title": f["video"], "text": paste_text(f["caption"], l)} for f in fs] for l, fs in files.items()},
         # the YouTube Post that goes with each carousel (tools/yt_post.py; owner 2026-11-04) — shown on its day
-        "yt": json.loads((ROOT / "data" / "yt-posts.json").read_text(encoding="utf-8")) if (ROOT / "data" / "yt-posts.json").exists() else [],
+        "yt": [] if STOPPED else json.loads((ROOT / "data" / "yt-posts.json").read_text(encoding="utf-8")) if (ROOT / "data" / "yt-posts.json").exists() else [],
         "q": queues(),
     }
 
@@ -190,7 +195,7 @@ def content():
 def page(groups, rotation, data):
     assert EPOCHS[-1][1] == len(GROUPS), "new groups: add an EPOCHS entry (from tomorrow) with the new count"
     plain = json.dumps({"groups": groups, "order": rotation, "order_old": order(GROUPS[:OLD_N]), "start": START,
-                        "epochs": [{"date": d, "order": order(GROUPS[:n])} for d, n in EPOCHS], **data}, ensure_ascii=False)
+                        "epochs": [{"date": d, "order": order(GROUPS[:n])} for d, n in EPOCHS], "stopped": STOPPED, **data}, ensure_ascii=False)
     blob = seal(plain)
     fp = hashlib.sha256((plain + TEMPLATE_VERSION).encode()).hexdigest()[:16]   # content fingerprint: the ciphertext changes every run
     built = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -470,7 +475,15 @@ function igSection() {{
   if (low.length) box.innerHTML = `<div class="card">${{low.join("")}}</div>`;
   else box.innerHTML = `<p class="none">Nothing to do — posting by itself.${{t ? " Trials: " + t.left + " queued (to " + day(t.last) + ")." : ""}}${{c ? " Carousels: " + c.left + " queued." : ""}}</p>`;
 }}
-function render() {{ todoCard(); if (document.getElementById("all").innerHTML) allTable(); today(); ytSection(); igSection(); }}
+// owner 2026-12-01: groups + YouTube Posts + carousels stopped — no cards, just say so (D.stopped = the date)
+function stoppedView() {{
+  document.getElementById("todo").innerHTML = `<p class="none">Facebook groups: stopped on 1 Dec 2026 — nothing to do by hand. The Page posts by itself.</p>`;
+  const td = document.getElementById("today"); td.innerHTML = ""; if (td.previousElementSibling) td.previousElementSibling.hidden = true;
+  const al = document.getElementById("all"); if (al && al.closest("details")) al.closest("details").hidden = true;
+  const tp = document.querySelector(".tips"); if (tp) tp.style.display = "none";   // the .tips flex rule beats [hidden]
+  document.getElementById("yt").innerHTML = `<p class="none">YouTube Posts: stopped on 1 Dec 2026 — nothing to do.</p>`;
+}}
+function render() {{ if (D.stopped) {{ stoppedView(); igSection(); return; }} todoCard(); if (document.getElementById("all").innerHTML) allTable(); today(); ytSection(); igSection(); }}
 // footer: last update + countdown to the next one (site-latest.yml runs hourly at :25, 05–20 UTC)
 const UPD = Array.from({{length: 16}}, (_, k) => 5 + k).map(h => h);  // checks at :05 (laptop) and :25 (GitHub)
 function footer() {{
