@@ -18,4 +18,6 @@ done < "$Q.work"
 rm -f "$Q.work"
 fi
 # translated subtitles (owner 2026-10-18: every video, 13 languages): runs 20:30, last of the day, so it simply uses whatever is left (stops by itself when the quota is used up), most-viewed first
-~/.local/share/2min-yt/venv/bin/python tools/youtube_api.py subtitle-backlog --max 25 </dev/null >> "$LOG" 2>&1
+# owner 2026-12-01: keep a reserve (~1,500–2,000 units) for evening fills and pinned comments — the short Shorts need
+# ~200 units each; 25 tracks (~10,000 units) emptied the quota every night (a fill at 20:47 failed on 1 Dec)
+~/.local/share/2min-yt/venv/bin/python tools/youtube_api.py subtitle-backlog --max 15 </dev/null >> "$LOG" 2>&1
