@@ -5,7 +5,7 @@
 
 ## Fast way (Claude fills everything)
 
-1. Studio → **Create → Upload** → the week's files (all at once is fine) → in each: **Related video = Learn Arabic for Beginners: Full Course from Zero (28 Minutes) | Episode 1** → close (stays private/draft).
+1. Studio → **Create → Upload** → the week's files (all at once is fine) → in each: **Related video = Learn Arabic for Beginners: Full Course from Zero (28 Minutes) | Episode 1** → close (stays private/draft). Nothing else (owner 1 Dec: light fill — no Education settings).
 2. Tell Claude "uploaded". Claude fills everything and schedules it (**2026-12-12 09:00 Oslo**).
 3. After it's live (desktop notification): pin the comment.
 
@@ -23,23 +23,7 @@ Asking a woman a question in Arabic? Keep the question, and change only the endi
 ayna taskun? — where do you live? (to a man) — ⁧أين تسكن؟⁩
 ayna taskunin? — where do you live? (to a woman) — ⁧أين تسكنين؟⁩
 
-▶️ Learn Arabic from zero — the full course in 28 minutes: https://youtu.be/IA1Pz7onW8g
-📄 Free PDFs: https://muhannadsnan.github.io/2min-arabic/free/
-🔔 Subscribe for short Arabic lessons every day.
-
-🌍 Learn Arabic in your language too:
-Hindi / Urdu: Arabi seekhein, roz sirf 2 minute · ⁧عربی سیکھیں، روزانہ صرف ۲ منٹ⁩
-Indonesia: Belajar bahasa Arab dari nol, 2 menit sehari
-বাংলা: প্রতিদিন ২ মিনিটে আরবি শিখুন
-Türkçe: Günde 2 dakikada sıfırdan Arapça öğren
-Farsi: ⁧یادگیری زبان عربی از صفر، روزی ۲ دقیقه⁩
-Melayu: Belajar bahasa Arab, 2 minit sehari
-Français : Apprendre l'arabe en 2 minutes par jour
-Русский: Арабский язык с нуля, 2 минуты в день
-Deutsch: Arabisch lernen, 2 Minuten am Tag
-Soomaali: Baro Af-Carabi, 2 daqiiqo maalintii
-Kiswahili: Jifunze Kiarabu, dakika 2 kwa siku
-Español: Aprende árabe en 2 minutos al día
+Full course from zero: see the related video 👆
 
 #learnarabic #arabicforbeginners #2minutearabic
 ```
@@ -47,7 +31,7 @@ Español: Aprende árabe en 2 minutos al día
 ## Tags
 
 ```
-where do you live in arabic, arabic for women, arabic grammar for beginners, masculine and feminine in arabic, ayna taskun, أين تسكن, أين تسكنين, تسكن meaning, قواعد اللغة العربية للمبتدئين, تعليم اللغة العربية لغير الناطقين بها, تعليم عربي للاجانب, learn arabic, arabic for beginners, arabic shorts, shorts
+where do you live in arabic, arabic for women, arabic grammar for beginners, masculine and feminine in arabic, ayna taskun, أين تسكن, أين تسكنين, تعليم اللغة العربية لغير الناطقين بها, learn arabic, arabic for beginners
 ```
 
 ## Settings
@@ -59,17 +43,13 @@ where do you live in arabic, arabic for women, arabic grammar for beginners, mas
 | **AI use** | **No — your own recorded Arabic (and Koki's), your own cloned English voice, and illustrations.** |
 | Paid promotion | No |
 | Related video | Learn Arabic for Beginners: Full Course from Zero (28 Minutes) | Episode 1 |
-| Category / Type | Education / Concept overview · Level Beginner |
+| Category | Education |
 | Video + title/description language | English |
 | License, embedding, notify subscribers | Standard / ✅ / ✅ |
 | Shorts remixing | Allow video and audio remixing |
 | Visibility | Schedule: 2026-12-12 09:00 Oslo |
 
-Automatic dubbing stays **OFF** (channel setting). Short Shorts get English captions only (owner 1 Dec plan: no 13-language tracks).
-
-## Subtitles
-
-Claude uploads `output/q16-asking-a-woman/captions-upload.srt` (English) with the fill.
+Automatic dubbing stays **OFF** (channel setting). Light fill (owner 1 Dec): no caption tracks — the captions are burned in.
 
 ## Pinned comment (after it's live)
 

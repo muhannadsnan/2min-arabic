@@ -112,15 +112,11 @@ def script_text(s):
 
 
 def sheet_text(s, slug):
-    lang = json.loads((ROOT / "tools/description_languages.json").read_text(encoding="utf-8"))["block"]
-    lang = lang.replace("\n(Subtitles in your language: ⚙️ → Subtitles)", "")
+    # light fill (owner 2026-12-01: "do we really need all the long setup?"): a Short's description is barely seen and
+    # its links aren't clickable → hook + the words + 3 hashtags; ~10 tags; no caption file (burned in)
     items = "\n".join(f"{t} — {m} — {LRI}{a}{PDI}" for t, m, a in s["items"])
-    desc = (f"{s['desc']}\n\n{items}\n\n▶️ Learn Arabic from zero — the full course in 28 minutes: {FULL_COURSE_URL}\n"
-            f"📄 Free PDFs: https://muhannadsnan.github.io/2min-arabic/free/\n🔔 Subscribe for short Arabic lessons every day.\n\n"
-            f"{lang}\n\n#learnarabic #arabicforbeginners #2minutearabic")
-    tags = s["tags"] + [t for t in LEARNER_AR + NICHE if t not in s["tags"]]
-    while len(", ".join(tags)) > 480:
-        tags.pop(-2)
+    desc = f"{s['desc']}\n\n{items}\n\nFull course from zero: see the related video 👆\n\n#learnarabic #arabicforbeginners #2minutearabic"
+    tags = (s["tags"][:7] + [LEARNER_AR[0], "learn arabic", "arabic for beginners"])[:10]
     day = s["slot"]
     md = f"""# Short Short · Upload sheet — {s['stem']}
 
@@ -129,7 +125,7 @@ def sheet_text(s, slug):
 
 ## Fast way (Claude fills everything)
 
-1. Studio → **Create → Upload** → the week's files (all at once is fine) → in each: **Related video = {FULL_COURSE}** → close (stays private/draft).
+1. Studio → **Create → Upload** → the week's files (all at once is fine) → in each: **Related video = {FULL_COURSE}** → close (stays private/draft). Nothing else (owner 1 Dec: light fill — no Education settings).
 2. Tell Claude "uploaded". Claude fills everything and schedules it (**{day} Oslo**).
 3. After it's live (desktop notification): pin the comment.
 
@@ -160,17 +156,13 @@ def sheet_text(s, slug):
 | **AI use** | **No — your own recorded Arabic (and Koki's), your own cloned English voice, and illustrations.** |
 | Paid promotion | No |
 | Related video | {FULL_COURSE} |
-| Category / Type | Education / Concept overview · Level Beginner |
+| Category | Education |
 | Video + title/description language | English |
 | License, embedding, notify subscribers | Standard / ✅ / ✅ |
 | Shorts remixing | Allow video and audio remixing |
 | Visibility | Schedule: {day} Oslo |
 
-Automatic dubbing stays **OFF** (channel setting). Short Shorts get English captions only (owner 1 Dec plan: no 13-language tracks).
-
-## Subtitles
-
-Claude uploads `output/{s['stem']}/captions-upload.srt` (English) with the fill.
+Automatic dubbing stays **OFF** (channel setting). Light fill (owner 1 Dec): no caption tracks — the captions are burned in.
 
 ## Pinned comment (after it's live)
 

@@ -681,6 +681,8 @@ def fill(a):
             print("  ✅ English captions")
         else:
             print("  = English captions already there")
+    elif "Short Short · Upload sheet" in sheet:   # owner 2026-12-01: short Shorts = light fill, captions are burned in
+        print("  – no caption track (short Short: burned-in captions; saves 450 quota units)")
     else:   # 2026-11-17 (x10): the sheet's srt didn't exist and the fill skipped the captions without a word
         print(f"  ⚠️ NO English captions uploaded: {srt or 'no srt in the sheet'} not found — run tools/upload_captions.py first")
     # several playlists: "30 Days to Your First Arabic Conversation + Full Arabic Lessons for Beginners" (owner 2026-11-15:
