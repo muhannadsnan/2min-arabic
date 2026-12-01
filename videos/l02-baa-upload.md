@@ -2,6 +2,7 @@
 
 **File to upload:** `output/l02-baa/arabic-letter-baa-sound-shapes-and-words.mp4` (vertical, 1:13 → **Short**)
 **Thumbnail:** Upload file → `output/l02-baa/arabic-letter-baa-sound-shapes-and-words-thumbnail.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `w0g8foXm4oU`
 
 ## Fast way (Claude fills everything)
 

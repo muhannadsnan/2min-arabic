@@ -2,6 +2,7 @@
 
 **File to upload:** `output/v06-animals/20-animals-in-arabic-cat-horse-camel-lion.mp4` (vertical, 1:19 → **Short**)
 **Thumbnail:** Upload file → `output/v06-animals/20-animals-in-arabic-cat-horse-camel-lion-thumbnail.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `0RbnFVgMFrk`
 
 ## Fast way (Claude fills everything)
 

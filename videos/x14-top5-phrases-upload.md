@@ -2,6 +2,7 @@
 
 **File to upload:** `output/x14-top5-phrases/top-5-arabic-phrases-you-ll-use-every-day-ranked.mp4` (vertical, 1:09 → **Short**)
 **Thumbnail:** Upload file → `output/x14-top5-phrases/top-5-arabic-phrases-you-ll-use-every-day-ranked-thumbnail.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `n0PJfF2qtzk`
 
 ## Fast way (Claude fills everything)
 
