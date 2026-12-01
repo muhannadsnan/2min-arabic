@@ -1330,10 +1330,10 @@
    "thumb": [
     "WHAT DOES",
     "YOUR NAME MEAN?",
-    "علي"
+    "سامي"
    ],
    "search": "arabic boy names with meaning, muhammad meaning, ali meaning",
-   "desc": "Three Arabic names for boys, and what they really mean: Khalid, Ali and Karim.",
+   "desc": "Three Arabic names for boys, and what they really mean: Khalid, Sami and Amir.",
    "items": [
     [
      "khalid",
@@ -1341,28 +1341,28 @@
      "خالد"
     ],
     [
-     "ali",
-     "high",
-     "علي"
+     "sami",
+     "high, exalted",
+     "سامي"
     ],
     [
-     "karim",
-     "generous",
-     "كريم"
+     "amir",
+     "leader",
+     "أمير"
     ]
    ],
    "tags": [
     "arabic boy names",
     "arabic boy names with meaning",
     "khalid meaning",
-    "ali meaning",
-    "karim meaning",
+    "sami meaning",
+    "amir meaning",
     "muslim boy names",
     "arabic names",
     "خالد",
-    "علي",
-    "كريم",
-    "علي meaning",
+    "سامي",
+    "أمير",
+    "سامي meaning",
     "أسماء أولاد ومعانيها"
    ],
    "pinned": "What's your name? Write it in Arabic 👇",
@@ -1381,7 +1381,7 @@
      "hook": {
       "line1": "WHAT DOES",
       "line2": "YOUR NAME MEAN?",
-      "arabic": "علي"
+      "arabic": "سامي"
      }
     },
     {
@@ -1405,24 +1405,24 @@
     {
      "name": "Name 2",
      "img": {
-      "board": "علي"
+      "board": "سامي"
      },
      "pause": 0.8
     },
     {
      "name": "Name 2: the meaning",
      "img": {
-      "sweep": "علي"
+      "sweep": "سامي"
      },
      "card": [
-      "علي … عال",
-      "'alii … 'aalin",
-      "Ali = high"
+      "سامي … عال ورفيع",
+      "saamii … 'aalin wa-rafii'",
+      "Sami = high, exalted"
      ],
      "says": [
       [
        "teacher",
-       "علي … عالٍ"
+       "سامي … عالٍ ورفيع"
       ]
      ],
      "pause": 0.8
@@ -1430,24 +1430,24 @@
     {
      "name": "Name 3",
      "img": {
-      "board": "كريم"
+      "board": "أمير"
      },
      "pause": 0.8
     },
     {
      "name": "Name 3: the meaning",
      "img": {
-      "sweep": "كريم"
+      "sweep": "أمير"
      },
      "card": [
-      "كريم … كرم",
-      "kariim … karam",
-      "Karim = generous"
+      "أمير … قائد",
+      "amiir … qaa'id",
+      "Amir = leader"
      ],
      "says": [
       [
        "teacher",
-       "كريم … كرم"
+       "أمير … قائد"
       ]
      ],
      "pause": 1.0
@@ -1679,7 +1679,7 @@
      "says": [
       [
        "narrator",
-       "Asking a woman a question in Arabic? You only change the ending."
+       "When you ask a woman a question in Arabic, only the ending changes."
       ]
      ],
      "hook": {
@@ -1733,7 +1733,7 @@
      "says": [
       [
        "narrator",
-       "The same question, with a different ending for a woman."
+       "The question stays the same, only the ending is new for a woman."
       ]
      ],
      "pause": 1.0

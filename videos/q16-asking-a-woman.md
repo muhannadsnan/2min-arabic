@@ -20,7 +20,7 @@
 🖼️ **Image:** أين تسكن؟
 
 ```say:narrator
-Asking a woman a question in Arabic? You only change the ending.
+When you ask a woman a question in Arabic, only the ending changes.
 ```
 
 ### 🎬 Scene 2 — To a man
@@ -46,6 +46,6 @@ Asking a woman a question in Arabic? You only change the ending.
 🖼️ **Image:** same as scene 3
 
 ```say:narrator
-The same question, with a different ending for a woman.
+The question stays the same, only the ending is new for a woman.
 ```
 ⏸️ **Pause 1.0s** · keep
