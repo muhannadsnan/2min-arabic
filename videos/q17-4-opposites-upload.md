@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q17-4-opposites
 
 **File to upload:** `output/q17-4-opposites/4-arabic-opposites-in-10-seconds.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q17-4-opposites/4-arabic-opposites-in-10-seconds-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q17-4-opposites.jpg`
 
 ## Fast way (Claude fills everything)
 

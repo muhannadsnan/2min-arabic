@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q01b-read-3-words-01-plain
 
 **File to upload:** `output/q01b-read-3-words-01-plain/can-you-read-these-3-arabic-words.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q01b-read-3-words-01-plain/can-you-read-these-3-arabic-words-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q01b-read-3-words-01-plain.jpg`
 > ✅ **Uploaded + filled by Claude** — video id `1f2-HEMnbYE` (published 1 Dec 2026 ~20:50 Oslo; rest of the fill queued for 09:15)
 
 ## Fast way (Claude fills everything)

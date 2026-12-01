@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q16-asking-a-woman
 
 **File to upload:** `output/q16-asking-a-woman/asking-a-woman-in-arabic-change-only-the-ending.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q16-asking-a-woman/asking-a-woman-in-arabic-change-only-the-ending-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q16-asking-a-woman.jpg`
 
 ## Fast way (Claude fills everything)
 

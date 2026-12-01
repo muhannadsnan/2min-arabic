@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q11-6-hobbies-12-seconds
 
 **File to upload:** `output/q11-6-hobbies-12-seconds/6-hobbies-in-arabic-in-12-seconds.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q11-6-hobbies-12-seconds/6-hobbies-in-arabic-in-12-seconds-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q11-6-hobbies-12-seconds.jpg`
 
 ## Fast way (Claude fills everything)
 

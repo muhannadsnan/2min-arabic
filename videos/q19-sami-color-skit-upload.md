@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q19-sami-color-skit
 
 **File to upload:** `output/q19-sami-color-skit/favorite-color-in-arabic-sami-s-answer.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q19-sami-color-skit/favorite-color-in-arabic-sami-s-answer-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q19-sami-color-skit.jpg`
 
 ## Fast way (Claude fills everything)
 

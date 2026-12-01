@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q12-read-3-words-03
 
 **File to upload:** `output/q12-read-3-words-03/can-you-read-these-3-arabic-words.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q12-read-3-words-03/can-you-read-these-3-arabic-words-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q12-read-3-words-03.jpg`
 
 ## Fast way (Claude fills everything)
 

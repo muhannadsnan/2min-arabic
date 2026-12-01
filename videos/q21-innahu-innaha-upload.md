@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q21-innahu-innaha
 
 **File to upload:** `output/q21-innahu-innaha/how-to-say-it-s-in-arabic-he-or-she-words.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q21-innahu-innaha/how-to-say-it-s-in-arabic-he-or-she-words-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q21-innahu-innaha.jpg`
 
 ## Fast way (Claude fills everything)
 

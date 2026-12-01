@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q14-secretly-arabic-01
 
 **File to upload:** `output/q14-secretly-arabic-01/english-words-that-are-secretly-arabic.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q14-secretly-arabic-01/english-words-that-are-secretly-arabic-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q14-secretly-arabic-01.jpg`
 
 ## Fast way (Claude fills everything)
 

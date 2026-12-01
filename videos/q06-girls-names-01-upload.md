@@ -1,12 +1,12 @@
 # Short Short · Upload sheet — q06-girls-names-01
 
 **File to upload:** `output/q06-girls-names-01/3-arabic-girls-names-and-their-meanings.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q06-girls-names-01/3-arabic-girls-names-and-their-meanings-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q06-girls-names-01.jpg`
 
 ## Fast way (Claude fills everything)
 
 1. Studio → **Create → Upload** → the week's files (all at once is fine) → in each: **Related video = Learn Arabic for Beginners: Full Course from Zero (28 Minutes) | Episode 1** → close (stays private/draft). Nothing else (owner 1 Dec: light fill — no Education settings).
-2. Tell Claude "uploaded". Claude fills everything and schedules it (**2026-12-02 15:00 Oslo**).
+2. Tell Claude "uploaded". Claude fills everything and schedules it (**2026-12-02 13:00 Oslo**).
 3. After it's live (desktop notification): pin the comment.
 
 ## Title
@@ -48,7 +48,7 @@ arabic girl names, arabic girl names with meaning, nour meaning, layla meaning, 
 | Video + title/description language | English |
 | License, embedding, notify subscribers | Standard / ✅ / ✅ |
 | Shorts remixing | Allow video and audio remixing |
-| Visibility | Schedule: 2026-12-02 15:00 Oslo |
+| Visibility | Schedule: 2026-12-02 13:00 Oslo |
 
 Automatic dubbing stays **OFF** (channel setting). Light fill (owner 1 Dec): no caption tracks — the captions are burned in.
 

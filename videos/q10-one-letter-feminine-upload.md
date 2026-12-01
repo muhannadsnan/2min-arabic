@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q10-one-letter-feminine
 
 **File to upload:** `output/q10-one-letter-feminine/one-letter-makes-it-feminine-in-arabic.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q10-one-letter-feminine/one-letter-makes-it-feminine-in-arabic-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q10-one-letter-feminine.jpg`
 
 ## Fast way (Claude fills everything)
 

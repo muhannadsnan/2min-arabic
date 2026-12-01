@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q15-boys-names-01
 
 **File to upload:** `output/q15-boys-names-01/3-arabic-boys-names-and-their-meanings.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q15-boys-names-01/3-arabic-boys-names-and-their-meanings-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q15-boys-names-01.jpg`
 
 ## Fast way (Claude fills everything)
 

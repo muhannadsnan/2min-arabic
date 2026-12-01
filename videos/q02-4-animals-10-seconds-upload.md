@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q02-4-animals-10-seconds
 
 **File to upload:** `output/q02-4-animals-10-seconds/4-animals-in-arabic-in-10-seconds.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q02-4-animals-10-seconds/4-animals-in-arabic-in-10-seconds-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q02-4-animals-10-seconds.jpg`
 
 ## Fast way (Claude fills everything)
 

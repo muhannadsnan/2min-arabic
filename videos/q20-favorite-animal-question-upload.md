@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q20-favorite-animal-question
 
 **File to upload:** `output/q20-favorite-animal-question/what-s-your-favorite-animal-in-arabic.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q20-favorite-animal-question/what-s-your-favorite-animal-in-arabic-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q20-favorite-animal-question.jpg`
 
 ## Fast way (Claude fills everything)
 

@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q13-sami-sport-skit
 
 **File to upload:** `output/q13-sami-sport-skit/your-favorite-sport-in-arabic-sami-s-answer.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q13-sami-sport-skit/your-favorite-sport-in-arabic-sami-s-answer-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q13-sami-sport-skit.jpg`
 
 ## Fast way (Claude fills everything)
 

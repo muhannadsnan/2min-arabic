@@ -30,7 +30,7 @@ Sami loves sports, in his own special way.
 ### 🎬 Scene 2 — Sami's answer
 
 🖼️ **Image:** Sami and Lina, cafe-terrace
-🔤 **On screen:** رياضتي المفضلة؟ مشاهدة كرة القدم… على التلفاز! · *riyadati almufadala? mushahadat kurat alqadam… aalaa atilfaz!* · My favorite sport? Watching football… on TV!
+🔤 **On screen:** رياضتي المفضلة؟ مشاهدة كرة القدم… على التلفاز! · *riyadati almufadala? mushahadat kurat alqadam… aala atilfaz!* · My favorite sport? Watching football… on TV!
 
 ```say:sami
 رياضتي المفضلة؟ مشاهدة كرة القدم… على التلفاز!

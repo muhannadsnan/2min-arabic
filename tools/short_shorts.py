@@ -121,7 +121,7 @@ def sheet_text(s, slug):
     md = f"""# Short Short · Upload sheet — {s['stem']}
 
 **File to upload:** `output/{s['stem']}/{slug}.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/{s['stem']}/{slug}-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/{s['stem']}.jpg`
 
 ## Fast way (Claude fills everything)
 
@@ -203,7 +203,7 @@ def main():
         sheet = ROOT / "videos" / f"{s['stem']}-upload.md"
         done = [l for l in (sheet.read_text(encoding="utf-8").splitlines() if sheet.exists() else []) if "Uploaded + filled by Claude" in l]
         if done:   # never lose the fill mark (ig_refill.py finds Shorts by it)
-            md = md.replace("-thumbnail.jpg`\n", "-thumbnail.jpg`\n" + done[0] + "\n", 1)
+            md = md.replace(".jpg`\n", ".jpg`\n" + done[0] + "\n", 1)
         sheet.write_text(md, encoding="utf-8")
         (ROOT / "videos" / f"{s['stem']}-description.txt").write_text(desc + "\n", encoding="utf-8")
 

@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q09-favorite-food-question
 
 **File to upload:** `output/q09-favorite-food-question/what-s-your-favorite-food-in-arabic.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q09-favorite-food-question/what-s-your-favorite-food-in-arabic-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q09-favorite-food-question.jpg`
 
 ## Fast way (Claude fills everything)
 

@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q08-urdu-words-01
 
 **File to upload:** `output/q08-urdu-words-01/urdu-and-hindi-words-that-come-from-arabic.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q08-urdu-words-01/urdu-and-hindi-words-that-come-from-arabic-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q08-urdu-words-01.jpg`
 
 ## Fast way (Claude fills everything)
 

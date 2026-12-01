@@ -1,0 +1,45 @@
+# Short Shorts (owner 2026-12-01: "why not a GitHub job? why should this depend on my PC?"): fill + schedule the drafts
+# the owner uploaded (file names carry the q-number, e.g. "01 Wed 02 09-00 q04 sh-12 …") — right after the YouTube API
+# quota reset (09:00 Oslo = 08:00 UTC in winter) and a few times during the day, without the laptop.
+# tools/short_shorts_fill.py: only unscheduled private drafts with a known q-number; a passed slot is published at once;
+# filled sheets get the "Uploaded + filled by Claude" line (committed back here — tools/ig_refill.py reads it).
+name: Short Shorts fill
+on:
+  schedule:
+    - cron: "2,20,40 8 * * *"    # 09:02 / 09:20 / 09:40 Oslo — GitHub sometimes starts late, so three chances after the reset
+    - cron: "0 11,15,18 * * *"   # 12:00 / 16:00 / 19:00 Oslo (before the 20:30 subtitle job uses the rest of the quota)
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Write to YouTube (false = dry run: list what would be filled)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: shorts-fill
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the YouTube API client
+        run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: Fill the uploaded drafts
+        env:
+          YT_TOKEN_ARABIC: ${{ secrets.YT_TOKEN_ARABIC }}
+        run: |
+          mkdir -p ~/.config/2min-youtube
+          printf '%s' "$YT_TOKEN_ARABIC" > ~/.config/2min-youtube/token-arabic.json
+          chmod 600 ~/.config/2min-youtube/token-arabic.json
+          A="--apply"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.apply }}" != "true" ]; then A=""; fi
+          python3 tools/short_shorts_fill.py $A
+      - name: Save the sheet marks
+        run: |
+          git config user.name "2min-arabic bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add videos/*-upload.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Short Shorts filled (auto)"
+          for i in 1 2 3 4; do git push -q && break; sleep $((5 * i)); git pull -q --rebase; done

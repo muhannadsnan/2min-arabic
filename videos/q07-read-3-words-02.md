@@ -43,7 +43,7 @@ Can you read these three Arabic words?
 ### 🎬 Scene 4 — Word 2: the answer
 
 🖼️ **Image:** معلم
-🔤 **On screen:** معلم · *muuallim* · teacher · 2/3
+🔤 **On screen:** معلم · *muualim* · teacher · 2/3
 
 ```say:teacher
 معلم

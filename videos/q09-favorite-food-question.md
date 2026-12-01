@@ -18,7 +18,7 @@
 ### 🎬 Scene 1 — The question
 
 🖼️ **Image:** images/v04-food-words/s05.png
-🔤 **On screen:** ما طعامك المفضل؟ · *ma taaaamuk almufadal?* · What's your favorite food?
+🔤 **On screen:** ما طعامك المفضل؟ · *ma taaamuk almufadal?* · What's your favorite food?
 
 ```say:narrator
 Here is a question for you, and your answer goes in the comments.
@@ -30,7 +30,7 @@ Here is a question for you, and your answer goes in the comments.
 ### 🎬 Scene 2 — Answer 1
 
 🖼️ **Image:** same as scene 1
-🔤 **On screen:** طعامي المفضل الدجاج · *taaaami almufadal adajaj* · My favorite food is chicken.
+🔤 **On screen:** طعامي المفضل الدجاج · *taaami almufadal adajaj* · My favorite food is chicken.
 
 ```say:teacher
 طعامي المفضل الدجاج.
@@ -48,7 +48,7 @@ Here is a question for you, and your answer goes in the comments.
 ### 🎬 Scene 4 — Your turn
 
 🖼️ **Image:** same as scene 1
-🔤 **On screen:** وأنت، ما طعامك المفضل؟ · *wa anta, ma taaaamuk almufadal?* · And you? What's your favorite food?
+🔤 **On screen:** وأنت، ما طعامك المفضل؟ · *wa anta, ma taaamuk almufadal?* · And you? What's your favorite food?
 
 ```say:teacher
 وأنت، ما طعامك المفضل؟

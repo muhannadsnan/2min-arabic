@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q05-sami-sleep-skit
 
 **File to upload:** `output/q05-sami-sleep-skit/early-or-late-in-arabic-sami-s-honest-answer.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q05-sami-sleep-skit/early-or-late-in-arabic-sami-s-honest-answer-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q05-sami-sleep-skit.jpg`
 
 ## Fast way (Claude fills everything)
 

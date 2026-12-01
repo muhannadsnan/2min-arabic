@@ -52,7 +52,7 @@
   },
   {
    "stem": "q04-no-word-for-is",
-   "slot": "2026-12-02 13:00",
+   "slot": "2026-12-02 09:00",
    "existing": true,
    "format": "one rule",
    "title": "Arabic Has No Word for \"Is\" | Grammar",
@@ -92,7 +92,7 @@
   },
   {
    "stem": "q06-girls-names-01",
-   "slot": "2026-12-02 15:00",
+   "slot": "2026-12-02 13:00",
    "format": "name meanings",
    "title": "3 Arabic Girls' Names and Their Meanings | Names",
    "thumb": [
@@ -325,7 +325,7 @@
      },
      "card": [
       "معلم",
-      "mu'allim",
+      "mu'alim",
       "teacher · 2/3"
      ],
      "says": [
@@ -580,7 +580,7 @@
      },
      "card": [
       "ما طعامك المفضل؟",
-      "maa Ta'aamuk al-mufaddal?",
+      "ma Ta'amuk al-mufadal?",
       "What's your favorite food?"
      ],
      "says": [
@@ -606,7 +606,7 @@
      },
      "card": [
       "طعامي المفضل الدجاج",
-      "Ta'aami al-mufaddal ad-dajaaj",
+      "Ta'ami al-mufadal ad-dajaj",
       "My favorite food is chicken."
      ],
      "says": [
@@ -640,7 +640,7 @@
      },
      "card": [
       "وأنت، ما طعامك المفضل؟",
-      "wa-anta, maa Ta'aamuk al-mufaddal?",
+      "wa-anta, ma Ta'amuk al-mufadal?",
       "And you? What's your favorite food?"
      ],
      "says": [
@@ -1176,7 +1176,7 @@
      },
      "card": [
       "رياضتي المفضلة؟ مشاهدة كرة القدم… على التلفاز!",
-      "riyaaDatii al-mufaDDala? mushaahadat kurat al-qadam… 'alaa t-tilfaaz!",
+      "riyaaDatii al-mufaDDala? mushaahadat kurat al-qadam… 'ala t-tilfaz!",
       "My favorite sport? Watching football… on TV!"
      ],
      "says": [

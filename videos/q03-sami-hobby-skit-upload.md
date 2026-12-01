@@ -1,7 +1,7 @@
 # Short Short · Upload sheet — q03-sami-hobby-skit
 
 **File to upload:** `output/q03-sami-hobby-skit/what-s-your-hobby-in-arabic-sami-s-answer.mp4` (vertical → **Short**)
-**Thumbnail:** Upload file → `output/q03-sami-hobby-skit/what-s-your-hobby-in-arabic-sami-s-answer-thumbnail.jpg`
+**Thumbnail:** Upload file → `data/short-shorts/thumbs/q03-sami-hobby-skit.jpg`
 
 ## Fast way (Claude fills everything)
 
