@@ -53,6 +53,14 @@ def main():
         print(f"== {m.group(1)} {v['id']} → {s['slot']}\n{r.stdout[-700:]}{r.stderr[-500:]}")
         if r.returncode != 0:
             failed.append(m.group(1)); continue
+        if apply:   # read back: on 2 Dec the tags of one fresh upload didn't stick (0 tags) — re-apply them once
+            yy = yt("arabic")
+            got = yy.videos().list(part="snippet", id=v["id"]).execute()["items"][0]["snippet"]
+            want = [t.strip() for t in re.search(r"## Tags\n\n```\n(.+?)\n```", sheet.read_text(encoding="utf-8"), re.S).group(1).split(",")]
+            if not got.get("tags") and want:
+                got["tags"] = want; got.pop("thumbnails", None); got.pop("localized", None)
+                yy.videos().update(part="snippet", body={"id": v["id"], "snippet": got}).execute()
+                print(f"  tags were missing — re-applied {len(want)}")
         if apply:
             text = sheet.read_text(encoding="utf-8")
             text = re.sub(r"(\*\*Thumbnail:\*\*[^\n]*\n)", lambda mm: mm.group(1) + f"> ✅ **Uploaded + filled by Claude** — video id `{v['id']}` "

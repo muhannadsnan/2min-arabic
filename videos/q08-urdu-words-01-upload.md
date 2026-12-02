@@ -2,6 +2,8 @@
 
 **File to upload:** `output/q08-urdu-words-01/urdu-and-hindi-words-that-come-from-arabic.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q08-urdu-words-01.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `b4PRmlANe1E` (auto-fill, scheduled 2026-12-04 09:00 Oslo)
+> ✅ **Uploaded + filled by Claude** — video id `b4PRmlANe1E`
 
 ## Fast way (Claude fills everything)
 
