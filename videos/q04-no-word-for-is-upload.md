@@ -2,6 +2,7 @@
 
 **File to upload:** `output/q04-no-word-for-is/arabic-has-no-word-for-is.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q04-no-word-for-is.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `BfZgpmZO238`
 
 ## Fast way (Claude fills everything)
 
