@@ -2,6 +2,8 @@
 
 **File to upload:** `output/q06-girls-names-01/3-arabic-girls-names-and-their-meanings.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q06-girls-names-01.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `0mf_fALUg00` (auto-fill, scheduled 2026-12-02 13:00 Oslo)
+> ✅ **Uploaded + filled by Claude** — video id `0mf_fALUg00`
 
 ## Fast way (Claude fills everything)
 

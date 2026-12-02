@@ -2,6 +2,8 @@
 
 **File to upload:** `output/q07-read-3-words-02/can-you-read-these-3-arabic-words.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q07-read-3-words-02.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `hWD97jBgk9w` (auto-fill, scheduled 2026-12-03 09:00 Oslo)
+> ✅ **Uploaded + filled by Claude** — video id `hWD97jBgk9w`
 
 ## Fast way (Claude fills everything)
 
