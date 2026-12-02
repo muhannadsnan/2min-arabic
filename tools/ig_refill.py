@@ -65,8 +65,10 @@ def caption(desc):
     paras = [p.strip() for p in desc.read_text(encoding="utf-8").split("\n\n") if p.strip()]
     body = []
     for p in paras:
-        if p.startswith(("▶️", "🔔", "🌍", "⏱️")):
-            break
+        if p.startswith(("▶️", "🔔", "🌍", "⏱️", "Full course from zero: see the related video")):
+            break   # short Shorts' light description (2 Dec): the "related video" pointer is YouTube-only
+        if p.startswith("#"):
+            continue   # the description's own hashtags — the footer brings Instagram's
         if not p.startswith("Two minutes a day."):
             body.append(p)
     kind = desc.name[0] if desc.name[0] in "xv" else ""
