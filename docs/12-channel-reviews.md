@@ -1,5 +1,23 @@
 # 12 — Channel reviews (newest on top)
 
+## 2026-12-03 — 48 h after the switch to short Shorts (Data API counts, Thu 14:12; Analytics lags ~2 days)
+
+| Video (published, Oslo) | Kind · length | Live | Views | Likes |
+|---|---|---|---|---|
+| Reading Challenge 2 (Thu 3 Dec 09:00) | reading · 13 s | 5 h | **630** (~120/h — fastest start ever) | 16 |
+| Reading Challenge 1 (Tue 1 Dec 20:48) | reading · 13 s | 41 h | **1,032** | 14 |
+| Girls' names (Wed 2 Dec 15:21) | names · 15 s | 23 h | **967** (926 after ~6 h) | 25 |
+| "Arabic has no word for 'is'" (Wed 2 Dec 10:15 — made public from the phone BEFORE the fill) | rule · 13 s | 28 h | **8** | 3 |
+| Hobby skit (Thu 3 Dec 13:00) | skit · 10 s | 1 h | 0 | 0 |
+| Old 2-min Shorts: Letter Baa (Tue 1 Dec) · Sleep early/late (Wed 2 Dec) | lessons · 74 s / 135 s | 45 h / 21 h | 41 / 24 | 2 / 4 |
+
+Read: 3 of 4 short Shorts got 15–40× the old Shorts of the same days and passed the 20 Dec bar (100 at 7 days) within
+hours. **Reading challenge 2/2.** Each Short stalls near 1,000 within ~6 h (the feed test; none pushed further yet) →
+volume (3/day) + getting one past the test. Subs 98 → 103 (~2.5/day vs ~0.9/day before); Full Course 171 → 177 — the
+Related-video link turns ~0.2 % of Short views into Full Course views (links in Shorts descriptions/comments aren't
+clickable). "Is" = hardly shown at all (below even the old Shorts' subscriber views) → 48-h rule Fri 4 Dec morning:
+re-upload once with a new title, filled before it goes public.
+
 ## 2026-12-01 — big-picture review (owner: "what haven't we done… busy from January")
 
 **Lifetime (9 weeks):** 98 subs · 7,559 views (~750–1,000 a week, flat since mid-Oct) · long-form **35 h** (YPP from
