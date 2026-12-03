@@ -3,7 +3,6 @@
 **File to upload:** `output/q11-6-hobbies-12-seconds/6-hobbies-in-arabic-in-12-seconds.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q11-6-hobbies-12-seconds.jpg`
 > ✅ **Uploaded + filled by Claude** — video id `yUat09ALgXY` (auto-fill, scheduled 2026-12-05 13:00 Oslo)
-> ✅ **Uploaded + filled by Claude** — video id `yUat09ALgXY`
 
 ## Fast way (Claude fills everything)
 

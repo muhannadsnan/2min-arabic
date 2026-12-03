@@ -20,9 +20,9 @@ English Words That Are Secretly Arabic | Vocabulary
 ```
 You use these three Arabic words in English every day without knowing it.
 
-sukkar — sugar — ⁧سكر⁩
+sukar — sugar — ⁧سكر⁩
 qahwa — coffee — ⁧قهوة⁩
-laymuun — lemon — ⁧ليمون⁩
+laymun — lemon — ⁧ليمون⁩
 
 Full course from zero: see the related video 👆
 

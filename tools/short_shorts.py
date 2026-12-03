@@ -114,7 +114,7 @@ def script_text(s):
 def sheet_text(s, slug):
     # light fill (owner 2026-12-01: "do we really need all the long setup?"): a Short's description is barely seen and
     # its links aren't clickable → hook + the words + 3 hashtags; ~10 tags; no caption file (burned in)
-    items = "\n".join(f"{t} — {m} — {LRI}{a}{PDI}" for t, m, a in s["items"])
+    items = "\n".join(f"{tr(a, t)} — {m} — {LRI}{a}{PDI}" for t, m, a in s["items"])   # same simple spelling as the cards (owner 29 Nov)
     desc = f"{s['desc']}\n\n{items}\n\nFull course from zero: see the related video 👆\n\n#learnarabic #arabicforbeginners #2minutearabic"
     tags = (s["tags"][:7] + [LEARNER_AR[0], "learn arabic", "arabic for beginners"])[:10]
     day = s["slot"]

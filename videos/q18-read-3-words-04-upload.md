@@ -20,9 +20,9 @@ Can You Read These 3 Arabic Words? | Reading Challenge 4
 ```
 Can you read these 3 Arabic words before you hear them? Each one lights up from right to left, the way Arabic is read.
 
-madiina — city — ⁧مدينة⁩
+madina — city — ⁧مدينة⁩
 qarya — village — ⁧قرية⁩
-shaqqa — apartment — ⁧شقة⁩
+shaqa — apartment — ⁧شقة⁩
 
 Full course from zero: see the related video 👆
 

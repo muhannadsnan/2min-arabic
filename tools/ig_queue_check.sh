@@ -12,7 +12,7 @@ note(){ echo "[$(date '+%F %T')] $1" >> "$LOG"; }
 if left=$(gh release view ig-queue -R muhannadsnan/2min-arabic --json assets --jq '[.assets[].name | select(startswith("reel-"))] | length' 2>/dev/null); then
   note "queue check: $left Reels left (GitHub queue)"
   if [ "$left" -le 3 ]; then
-  out=$($PY tools/ig_refill.py --apply 2>&1); note "refill: $(echo "$out" | tail -1)"
+  out=$($PY tools/ig_refill.py --apply --max 4 2>&1)   # 4 at a time: each refill takes the CURRENT best short Shorts (3 Dec); note "refill: $(echo "$out" | tail -1)"
   if echo "$out" | grep -q "^REFILLED"; then
     notify-send "2 Minute Arabic" "Instagram queue refilled by itself: $(echo "$out" | tail -1 | sed 's/^REFILLED //')"
   elif echo "$out" | grep -q "NOTHING_TO_REFILL"; then

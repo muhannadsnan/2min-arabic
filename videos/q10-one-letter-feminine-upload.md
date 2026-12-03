@@ -3,7 +3,6 @@
 **File to upload:** `output/q10-one-letter-feminine/one-letter-makes-it-feminine-in-arabic.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q10-one-letter-feminine.jpg`
 > ✅ **Uploaded + filled by Claude** — video id `ZnMKHQlVOSg` (auto-fill, scheduled 2026-12-05 09:00 Oslo)
-> ✅ **Uploaded + filled by Claude** — video id `ZnMKHQlVOSg`
 
 ## Fast way (Claude fills everything)
 

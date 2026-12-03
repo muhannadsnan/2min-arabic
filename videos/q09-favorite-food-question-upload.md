@@ -3,7 +3,6 @@
 **File to upload:** `output/q09-favorite-food-question/what-s-your-favorite-food-in-arabic.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q09-favorite-food-question.jpg`
 > ✅ **Uploaded + filled by Claude** — video id `yw_F2DW_nRM` (auto-fill, scheduled 2026-12-04 13:00 Oslo)
-> ✅ **Uploaded + filled by Claude** — video id `yw_F2DW_nRM`
 
 ## Fast way (Claude fills everything)
 

@@ -3,7 +3,6 @@
 **File to upload:** `output/q03-sami-hobby-skit/what-s-your-hobby-in-arabic-sami-s-answer.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q03-sami-hobby-skit.jpg`
 > ✅ **Uploaded + filled by Claude** — video id `oAY9lA7GGGA` (auto-fill, scheduled 2026-12-03 13:00 Oslo)
-> ✅ **Uploaded + filled by Claude** — video id `oAY9lA7GGGA`
 
 ## Fast way (Claude fills everything)
 

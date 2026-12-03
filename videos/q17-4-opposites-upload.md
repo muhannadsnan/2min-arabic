@@ -22,7 +22,7 @@ Four Arabic opposites in ten seconds. Pairs are easier to remember than single w
 
 yanam … yastayqidh — sleeps … wakes up — ⁧ينام … يستيقظ⁩
 sabah … masa' — morning … evening — ⁧صباح … مساء⁩
-qabl … baad — before … after — ⁧قبل … بعد⁩
+qabl … bad — before … after — ⁧قبل … بعد⁩
 yadhab … yarjia — goes … comes back — ⁧يذهب … يرجع⁩
 
 Full course from zero: see the related video 👆

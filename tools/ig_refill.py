@@ -87,10 +87,26 @@ def public_shorts_in_order(ids):
     return [v["id"] for v in sorted(items, key=lambda v: v["snippet"]["publishedAt"])]
 
 
+def best_short_shorts(ids, min_age_h=48):
+    """Short Shorts only (owner 2026-12-03: "why not start the new vids on Instagram right away?"): YouTube posts 3 a
+    day, Instagram 1 — so Instagram gets the best ones, with YouTube as the free test: public there for >= 2 days,
+    most viewed first."""
+    import datetime as dt
+    import youtube_api as yt
+    y = yt.yt("arabic")
+    now = dt.datetime.now(dt.timezone.utc)
+    items = []
+    for i in range(0, len(ids), 50):
+        r = y.videos().list(part="status,snippet,statistics", id=",".join(ids[i:i + 50])).execute(num_retries=3)
+        items += [v for v in r["items"] if v["status"]["privacyStatus"] == "public" and (now - dt.datetime.fromisoformat(
+            v["snippet"]["publishedAt"].replace("Z", "+00:00"))).total_seconds() >= min_age_h * 3600]
+    return [v["id"] for v in sorted(items, key=lambda v: -int(v["statistics"].get("viewCount", 0)))]
+
+
 def queued_numbers():
     r = subprocess.run(["gh", "release", "view", QUEUE, "-R", REPO, "--json", "assets", "--jq", ".assets[].name"],
                        capture_output=True, text=True)
-    return [int(m.group(1)) for m in re.finditer(r"reel-(\d+)\.bin", r.stdout)] if r.returncode == 0 else None
+    return [int(m.group(1)) for m in re.finditer(r"^reel-(\d+)\.bin$", r.stdout, re.M)] if r.returncode == 0 else None
 
 
 def main():
@@ -112,7 +128,9 @@ def main():
             sys.exit(f"no Short sheet with a video file for: {missing}")
         todo = [by_stem[s] for s in a.stem if not queued(by_stem[s])]
     else:
-        todo = [v for v in public_shorts_in_order([v for v in sh if not v.startswith("stem:")]) if not queued(v)][:a.max]
+        short = [v for v, (s, *_) in sh.items() if not v.startswith("stem:")
+                 and s.read_text(encoding="utf-8").startswith("# Short Short · Upload sheet")]   # no 2-minute Shorts any more
+        todo = [v for v in best_short_shorts(short) if not queued(v)][:a.max]
     if not todo:
         print("NOTHING_TO_REFILL — no public Short that Instagram hasn't had yet")
         return
