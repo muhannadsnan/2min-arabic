@@ -5,14 +5,14 @@
    "stem": "q22-coffee-from-arabic",
    "slot": "2026-12-06 09:00",
    "format": "words from Arabic (7-language table)",
-   "title": "Coffee Comes From Arabic: 1 Word in 7 Languages | Vocabulary",
+   "title": "Coffee Comes From Arabic: 1 Word in 8 Languages | Vocabulary",
    "thumb": [
     "COFFEE",
     "FROM ARABIC",
     ""
    ],
    "search": "words from arabic",
-   "desc": "Coffee started as an Arabic word: qahwa. Seven languages took it, from Turkish kahve to Spanish café.",
+   "desc": "Coffee started as an Arabic word: qahwa. Eight languages took it, from Farsi qahve and Turkish kahve to Spanish café.",
    "items": [
     [
      "qahwa",
@@ -42,12 +42,12 @@
      "says": [
       [
        "narrator",
-       "Seven languages took this one word from Arabic."
+       "This little Arabic word has traveled all over the world."
       ]
      ],
      "hook": {
       "line1": "1 ARABIC WORD",
-      "line2": "7 LANGUAGES",
+      "line2": "8 LANGUAGES",
       "arabic": ""
      }
     },
@@ -69,6 +69,12 @@
          "Urdu",
          "کافی",
          "kafi",
+         true
+        ],
+        [
+         "Farsi",
+         "قهوه",
+         "qahve",
          true
         ],
         [
@@ -130,14 +136,14 @@
    "stem": "q25-water-in-8-languages",
    "slot": "2026-12-07 09:00",
    "format": "Arabic in 8 languages (7-language table)",
-   "title": "Water in Arabic and 8 Other Languages | Vocabulary",
+   "title": "Water in Arabic and 9 Other Languages | Vocabulary",
    "thumb": [
     "WATER",
-    "IN 9 LANGUAGES",
+    "IN 10 LANGUAGES",
     ""
    ],
    "search": "water in arabic",
-   "desc": "Water in Arabic is ma'. Here it is in eight more languages: English, Hindi, Urdu, Turkish, Spanish, French, Indonesian and Malay.",
+   "desc": "Water in Arabic is ma'. Here it is in nine more languages: English, Hindi, Urdu, Farsi, Turkish, Spanish, French, Indonesian and Malay.",
    "items": [
     [
      "ma'",
@@ -167,12 +173,12 @@
      "says": [
       [
        "narrator",
-       "Every language has a word for it, so let's compare nine of them."
+       "Let's see how ten different languages say this one simple word."
       ]
      ],
      "hook": {
       "line1": "WATER",
-      "line2": "IN 9 LANGUAGES",
+      "line2": "IN 10 LANGUAGES",
       "arabic": ""
      }
     },
@@ -194,6 +200,12 @@
          "Urdu",
          "پانی",
          "paani",
+         false
+        ],
+        [
+         "Farsi",
+         "آب",
+         "ab",
          false
         ],
         [
@@ -255,14 +267,14 @@
    "stem": "q23-apa-kabar-from-arabic",
    "slot": "2026-12-08 17:00",
    "format": "words from Arabic (7-language table)",
-   "title": "Apa Kabar Comes From Arabic: News in 7 Languages | Vocabulary",
+   "title": "Apa Kabar Comes From Arabic: News in 8 Languages | Vocabulary",
    "thumb": [
     "APA KABAR?",
     "IT'S ARABIC",
     ""
    ],
    "search": "apa kabar meaning",
-   "desc": "Khabar means news in Arabic, and five languages took it. In Malay and Indonesian, apa kabar? literally asks: what's the news?",
+   "desc": "Khabar means news in Arabic, and six languages took it. In Malay and Indonesian, apa kabar? literally asks: what's the news?",
    "items": [
     [
      "khabar",
@@ -292,7 +304,7 @@
      "says": [
       [
        "narrator",
-       "Five languages took this little word from Arabic."
+       "Six languages took this little word from Arabic."
       ]
      ],
      "hook": {
@@ -317,6 +329,12 @@
         ],
         [
          "Urdu",
+         "خبر",
+         "khabar",
+         true
+        ],
+        [
+         "Farsi",
          "خبر",
          "khabar",
          true
@@ -457,6 +475,12 @@
          true
         ],
         [
+         "Farsi",
+         "کتاب",
+         "ketab",
+         true
+        ],
+        [
          "Turkish",
          "kitap",
          "",
@@ -516,6 +540,12 @@
          "کرسی",
          "kursi",
          true
+        ],
+        [
+         "Farsi",
+         "صندلی",
+         "sandali",
+         false
         ],
         [
          "Turkish",
@@ -579,6 +609,12 @@
          false
         ],
         [
+         "Farsi",
+         "شکر",
+         "shekar",
+         false
+        ],
+        [
          "Turkish",
          "şeker",
          "",
@@ -625,14 +661,14 @@
    "stem": "q26-thank-you-in-8-languages",
    "slot": "2026-12-10 09:00",
    "format": "Arabic in 8 languages (7-language table)",
-   "title": "Thank You in Arabic and 8 Languages (Shukriya!) | Phrases",
+   "title": "Thank You in Arabic and 9 Languages (Shukriya!) | Phrases",
    "thumb": [
     "THANK YOU",
-    "IN 9 LANGUAGES",
+    "IN 10 LANGUAGES",
     ""
    ],
    "search": "thank you in arabic",
-   "desc": "Thank you in Arabic is shukran. Hindi and Urdu say shukriya and Turkish says teşekkürler: all from the same Arabic root.",
+   "desc": "Thank you in Arabic is shukran. Hindi and Urdu say shukriya, Farsi says motashakeram and Turkish says teşekkürler: all from the same Arabic root.",
    "items": [
     [
      "shukran",
@@ -662,12 +698,12 @@
      "says": [
       [
        "narrator",
-       "In three other languages, people say thank you the Arabic way."
+       "In four other languages, people say thank you the Arabic way."
       ]
      ],
      "hook": {
       "line1": "THANK YOU",
-      "line2": "IN 9 LANGUAGES",
+      "line2": "IN 10 LANGUAGES",
       "arabic": ""
      }
     },
@@ -689,6 +725,12 @@
          "Urdu",
          "شکریہ",
          "shukriya",
+         true
+        ],
+        [
+         "Farsi",
+         "متشکرم",
+         "motashakeram",
          true
         ],
         [
@@ -740,7 +782,7 @@
      "says": [
       [
        "narrator",
-       "Hindi, Urdu and Turkish all took it from Arabic."
+       "Hindi, Urdu, Farsi and Turkish all took it from Arabic."
       ]
      ]
     }
@@ -750,14 +792,14 @@
    "stem": "q27-breakfast-in-8-languages",
    "slot": "2026-12-10 13:00",
    "format": "Arabic in 8 languages (7-language table)",
-   "title": "Bread, Milk, Tea in Arabic and 8 Languages | Vocabulary",
+   "title": "Bread, Milk, Tea in Arabic and 9 Languages | Vocabulary",
    "thumb": [
     "BREAKFAST",
-    "IN 9 LANGUAGES",
+    "IN 10 LANGUAGES",
     ""
    ],
    "search": "tea in arabic",
-   "desc": "Bread, milk and tea in Arabic, with Hindi, Urdu, Turkish, Spanish, French, Indonesian and Malay. Roti and chai travel far!",
+   "desc": "Bread, milk and tea in Arabic, with Hindi, Urdu, Farsi, Turkish, Spanish, French, Indonesian and Malay. Roti and chai travel far!",
    "items": [
     [
      "khubz",
@@ -797,12 +839,12 @@
      "says": [
       [
        "narrator",
-       "Let's learn three breakfast words, and compare them in nine languages."
+       "Let's learn three breakfast words, and compare them in ten languages."
       ]
      ],
      "hook": {
       "line1": "BREAKFAST",
-      "line2": "IN 9 LANGUAGES",
+      "line2": "IN 10 LANGUAGES",
       "arabic": ""
      }
     },
@@ -824,6 +866,12 @@
          "Urdu",
          "روٹی",
          "roti",
+         false
+        ],
+        [
+         "Farsi",
+         "نان",
+         "nan",
          false
         ],
         [
@@ -888,6 +936,12 @@
          false
         ],
         [
+         "Farsi",
+         "شیر",
+         "shir",
+         false
+        ],
+        [
          "Turkish",
          "süt",
          "",
@@ -946,6 +1000,12 @@
          "Urdu",
          "چائے",
          "chai",
+         false
+        ],
+        [
+         "Farsi",
+         "چای",
+         "chay",
          false
         ],
         [

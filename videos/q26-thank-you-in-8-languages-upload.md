@@ -1,6 +1,6 @@
 # Short Short · Upload sheet — q26-thank-you-in-8-languages
 
-**File to upload:** `output/q26-thank-you-in-8-languages/thank-you-in-arabic-and-8-languages-shukriya.mp4` (vertical → **Short**)
+**File to upload:** `output/q26-thank-you-in-8-languages/thank-you-in-arabic-and-9-languages-shukriya.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q26-thank-you-in-8-languages.jpg`
 
 ## Fast way (Claude fills everything)
@@ -12,13 +12,13 @@
 ## Title
 
 ```
-Thank You in Arabic and 8 Languages (Shukriya!) | Phrases
+Thank You in Arabic and 9 Languages (Shukriya!) | Phrases
 ```
 
 ## Description
 
 ```
-Thank you in Arabic is shukran. Hindi and Urdu say shukriya and Turkish says teşekkürler: all from the same Arabic root.
+Thank you in Arabic is shukran. Hindi and Urdu say shukriya, Farsi says motashakeram and Turkish says teşekkürler: all from the same Arabic root.
 
 shukran — thank you — ⁧شكرا⁩
 

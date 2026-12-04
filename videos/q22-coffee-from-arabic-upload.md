@@ -1,6 +1,6 @@
 # Short Short · Upload sheet — q22-coffee-from-arabic
 
-**File to upload:** `output/q22-coffee-from-arabic/coffee-comes-from-arabic-1-word-in-7-languages.mp4` (vertical → **Short**)
+**File to upload:** `output/q22-coffee-from-arabic/coffee-comes-from-arabic-1-word-in-8-languages.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q22-coffee-from-arabic.jpg`
 
 ## Fast way (Claude fills everything)
@@ -12,13 +12,13 @@
 ## Title
 
 ```
-Coffee Comes From Arabic: 1 Word in 7 Languages | Vocabulary
+Coffee Comes From Arabic: 1 Word in 8 Languages | Vocabulary
 ```
 
 ## Description
 
 ```
-Coffee started as an Arabic word: qahwa. Seven languages took it, from Turkish kahve to Spanish café.
+Coffee started as an Arabic word: qahwa. Eight languages took it, from Farsi qahve and Turkish kahve to Spanish café.
 
 qahwa — coffee — ⁧قهوة⁩
 

@@ -1,4 +1,4 @@
-# Water in Arabic and 8 Other Languages
+# Water in Arabic and 9 Other Languages
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@
 | **Voices** | narrator = owner's clone (English only) · Arabic = the owner (and Koki as Lina) → **AI label: No** |
 | **Look** | semi-3D (pictures from earlier videos, the reading-series chalkboard, or Sami & Lina two-shots) |
 | **Real search** | water in arabic |
-| **YouTube title** | `Water in Arabic and 8 Other Languages \| Vocabulary` |
-| **Thumbnail text** | "WATER" / "IN 9 LANGUAGES" |
+| **YouTube title** | `Water in Arabic and 9 Other Languages \| Vocabulary` |
+| **Thumbnail text** | "WATER" / "IN 10 LANGUAGES" |
 | **Ends** | on the last answer (loops) |
 | **Recording** | reused (reuse_recordings.py) — no new recording |
 
@@ -20,7 +20,7 @@
 🖼️ **Image:** ماء + 7-language table
 
 ```say:narrator
-Every language has a word for it, so let's compare nine of them.
+Let's see how ten different languages say this one simple word.
 ```
 
 ### 🎬 Scene 2 — The word + 7 languages

@@ -1,4 +1,4 @@
-# Coffee Comes From Arabic: 1 Word in 7 Languages
+# Coffee Comes From Arabic: 1 Word in 8 Languages
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@
 | **Voices** | narrator = owner's clone (English only) · Arabic = the owner (and Koki as Lina) → **AI label: No** |
 | **Look** | semi-3D (pictures from earlier videos, the reading-series chalkboard, or Sami & Lina two-shots) |
 | **Real search** | words from arabic |
-| **YouTube title** | `Coffee Comes From Arabic: 1 Word in 7 Languages \| Vocabulary` |
+| **YouTube title** | `Coffee Comes From Arabic: 1 Word in 8 Languages \| Vocabulary` |
 | **Thumbnail text** | "COFFEE" / "FROM ARABIC" |
 | **Ends** | on the last answer (loops) |
 | **Recording** | reused (reuse_recordings.py) — no new recording |
@@ -20,7 +20,7 @@
 🖼️ **Image:** قهوة + 7-language table
 
 ```say:narrator
-Seven languages took this one word from Arabic.
+This little Arabic word has traveled all over the world.
 ```
 
 ### 🎬 Scene 2 — The word + 7 languages

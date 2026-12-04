@@ -1,4 +1,4 @@
-# Apa Kabar Comes From Arabic: News in 7 Languages
+# Apa Kabar Comes From Arabic: News in 8 Languages
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@
 | **Voices** | narrator = owner's clone (English only) · Arabic = the owner (and Koki as Lina) → **AI label: No** |
 | **Look** | semi-3D (pictures from earlier videos, the reading-series chalkboard, or Sami & Lina two-shots) |
 | **Real search** | apa kabar meaning |
-| **YouTube title** | `Apa Kabar Comes From Arabic: News in 7 Languages \| Vocabulary` |
+| **YouTube title** | `Apa Kabar Comes From Arabic: News in 8 Languages \| Vocabulary` |
 | **Thumbnail text** | "APA KABAR?" / "IT'S ARABIC" |
 | **Ends** | on the last answer (loops) |
 | **Recording** | reused (reuse_recordings.py) — no new recording |
@@ -20,7 +20,7 @@
 🖼️ **Image:** خبر + 7-language table
 
 ```say:narrator
-Five languages took this little word from Arabic.
+Six languages took this little word from Arabic.
 ```
 
 ### 🎬 Scene 2 — The word + 7 languages

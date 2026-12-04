@@ -1,6 +1,6 @@
 # Short Short · Upload sheet — q23-apa-kabar-from-arabic
 
-**File to upload:** `output/q23-apa-kabar-from-arabic/apa-kabar-comes-from-arabic-news-in-7-languages.mp4` (vertical → **Short**)
+**File to upload:** `output/q23-apa-kabar-from-arabic/apa-kabar-comes-from-arabic-news-in-8-languages.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q23-apa-kabar-from-arabic.jpg`
 
 ## Fast way (Claude fills everything)
@@ -12,13 +12,13 @@
 ## Title
 
 ```
-Apa Kabar Comes From Arabic: News in 7 Languages | Vocabulary
+Apa Kabar Comes From Arabic: News in 8 Languages | Vocabulary
 ```
 
 ## Description
 
 ```
-Khabar means news in Arabic, and five languages took it. In Malay and Indonesian, apa kabar? literally asks: what's the news?
+Khabar means news in Arabic, and six languages took it. In Malay and Indonesian, apa kabar? literally asks: what's the news?
 
 khabar — news — ⁧خبر⁩
 

@@ -72,7 +72,8 @@ def build_scene_images(stem, scenes, img_dir):
         elif "table" in img:   # word + English + 7-language table (owner 4 Dec: "arabic words in famous languages")
             run(sys.executable, ROOT / "tools/images/word_table.py", BOARD, out, json.dumps(img["table"], ensure_ascii=False))
             e.update({"shift": 0, "noshift": True, "motion": "still",
-                      "turn_y": 1575})   # YOUR TURN under the board: at 1400 it hid "yellow = from Arabic" (4 Dec)
+                      "turn_y": 1575,      # YOUR TURN under the board: at 1400 it hid "yellow = from Arabic" (4 Dec)
+                      "captions_mv": 1565})   # captions on the wall above the board → the whole board for the table
         elif "talk" in img:
             e.update({"clip": f"sets/scenes/{pre}-s{k:02d}", "clip_mode": "loop", "shift": 0, "noshift": True,
                       "talk": {"bg": f"library/backgrounds/{img['talk']}.png", "layers": TWO_SHOT}})
@@ -82,6 +83,10 @@ def build_scene_images(stem, scenes, img_dir):
         if sc.get("hook"):
             e["hook"] = {**sc["hook"], "seconds": 1.5}
         prompts.append(e)
+    for e in prompts:   # assemble merges a "same" scene's picture options but not its label/caption heights
+        if "same" in e:
+            src = prompts[e["same"] - 1]
+            e.update({k: src[k] for k in ("turn_y", "captions_mv") if k in src})
     return prompts
 
 

@@ -1,6 +1,6 @@
 # Short Short · Upload sheet — q25-water-in-8-languages
 
-**File to upload:** `output/q25-water-in-8-languages/water-in-arabic-and-8-other-languages.mp4` (vertical → **Short**)
+**File to upload:** `output/q25-water-in-8-languages/water-in-arabic-and-9-other-languages.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q25-water-in-8-languages.jpg`
 
 ## Fast way (Claude fills everything)
@@ -12,13 +12,13 @@
 ## Title
 
 ```
-Water in Arabic and 8 Other Languages | Vocabulary
+Water in Arabic and 9 Other Languages | Vocabulary
 ```
 
 ## Description
 
 ```
-Water in Arabic is ma'. Here it is in eight more languages: English, Hindi, Urdu, Turkish, Spanish, French, Indonesian and Malay.
+Water in Arabic is ma'. Here it is in nine more languages: English, Hindi, Urdu, Farsi, Turkish, Spanish, French, Indonesian and Malay.
 
 ma' — water — ⁧ماء⁩
 

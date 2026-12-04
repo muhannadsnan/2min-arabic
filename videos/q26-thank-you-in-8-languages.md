@@ -1,4 +1,4 @@
-# Thank You in Arabic and 8 Languages (Shukriya!)
+# Thank You in Arabic and 9 Languages (Shukriya!)
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@
 | **Voices** | narrator = owner's clone (English only) · Arabic = the owner (and Koki as Lina) → **AI label: No** |
 | **Look** | semi-3D (pictures from earlier videos, the reading-series chalkboard, or Sami & Lina two-shots) |
 | **Real search** | thank you in arabic |
-| **YouTube title** | `Thank You in Arabic and 8 Languages (Shukriya!) \| Phrases` |
-| **Thumbnail text** | "THANK YOU" / "IN 9 LANGUAGES" |
+| **YouTube title** | `Thank You in Arabic and 9 Languages (Shukriya!) \| Phrases` |
+| **Thumbnail text** | "THANK YOU" / "IN 10 LANGUAGES" |
 | **Ends** | on the last answer (loops) |
 | **Recording** | reused (reuse_recordings.py) — no new recording |
 
@@ -20,7 +20,7 @@
 🖼️ **Image:** شكرا + 7-language table
 
 ```say:narrator
-In three other languages, people say thank you the Arabic way.
+In four other languages, people say thank you the Arabic way.
 ```
 
 ### 🎬 Scene 2 — The word + 7 languages
@@ -37,5 +37,5 @@ In three other languages, people say thank you the Arabic way.
 🖼️ **Image:** same as scene 2
 
 ```say:narrator
-Hindi, Urdu and Turkish all took it from Arabic.
+Hindi, Urdu, Farsi and Turkish all took it from Arabic.
 ```

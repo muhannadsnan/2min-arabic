@@ -1,6 +1,6 @@
 # Short Short · Upload sheet — q27-breakfast-in-8-languages
 
-**File to upload:** `output/q27-breakfast-in-8-languages/bread-milk-tea-in-arabic-and-8-languages.mp4` (vertical → **Short**)
+**File to upload:** `output/q27-breakfast-in-8-languages/bread-milk-tea-in-arabic-and-9-languages.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q27-breakfast-in-8-languages.jpg`
 
 ## Fast way (Claude fills everything)
@@ -12,13 +12,13 @@
 ## Title
 
 ```
-Bread, Milk, Tea in Arabic and 8 Languages | Vocabulary
+Bread, Milk, Tea in Arabic and 9 Languages | Vocabulary
 ```
 
 ## Description
 
 ```
-Bread, milk and tea in Arabic, with Hindi, Urdu, Turkish, Spanish, French, Indonesian and Malay. Roti and chai travel far!
+Bread, milk and tea in Arabic, with Hindi, Urdu, Farsi, Turkish, Spanish, French, Indonesian and Malay. Roti and chai travel far!
 
 khubz — bread — ⁧خبز⁩
 halib — milk — ⁧حليب⁩

@@ -17,7 +17,7 @@ and hands over finals only (memory 2min-strategy-review-dec1).
 | Reading challenge ("Can you read these 3 Arabic words?", numbered) | q01, q09, q18 | ~1,000–1,100 views, 2/2 so far: the best pattern |
 | Names / word list with a twist | girls' names q06 | ~1,000 |
 | Words shared with Urdu/Hindi | q12 | 131 views in 2 h (early) |
-| Words from Arabic / Arabic in 8 languages (7-language table) | q22–q27 | new 4 Dec, first verdict a week after upload |
+| One word in many languages, from Arabic or not (language table) | q22–q27 | new 4 Dec, first verdict a week after upload |
 | One rule in 15 s | "Arabic has no word for is" | 14 views in 49 h: weak (it went public unfilled) |
 | 10-s Sami & Lina skit | q05, q13, q19 | 21 views in 22 h: weak so far |
 
@@ -46,18 +46,41 @@ verdict compare lengths inside one format.
   translations count as repetitive content (YPP risk). Language variants must be different Shorts (other words,
   other sentence), not copies.
 
-## The table formats (owner 4 Dec: "arabic words in famous languages")
+## Format: one word in many languages — from Arabic or not (owner 4 Dec)
 
-`{"table": {...}}` in a scene → `tools/images/word_table.py`: the big Arabic word, the transliteration (dim),
-**English as the next-biggest line**, a chalk line, then 7 rows: Hindi · Urdu (own scripts + romanization) · Turkish ·
-Spanish · French · Indonesian · Malay. A row is **yellow** when that language took the word from Arabic
-(legend "yellow = from Arabic"), white when it's a plain translation. `only_word: true` = the hook picture (just the word).
-- **A — words from Arabic** (coffee/qahwa, kabar/khabar, kitab/kursi/sukkar): hook "1 ARABIC WORD / 7 LANGUAGES".
-  Only true loanwords go yellow; check each etymology before lighting a row.
-- **B — Arabic in 8 languages** (water, thank you, breakfast words): hook "<WORD> / IN 9 LANGUAGES" (Arabic + English +
-  7). Light only the rows that really come from Arabic (shukriya, teşekkür).
+One Arabic word (or 2–3 words of one topic, one board each), its English, and how 8 languages say it. **Any row may or
+may not come from Arabic** — that's the fun: the viewer finds their own language and sees whether it borrowed the
+word. Yellow row = that language took the word from Arabic (legend "yellow = from Arabic"); white = its own word.
+Check every etymology before lighting a row (azúcar/sucre yes, şeker no; roti/chai/teh are not Arabic).
+- Hook by how many rows are yellow: mostly yellow → "1 ARABIC WORD / 8 LANGUAGES", "APA KABAR? / IT'S ARABIC",
+  "HIDDEN IN / YOUR LANGUAGE"; few or none → "<WORD> / IN 10 LANGUAGES" (Arabic + English + 8).
+- Shape (9–12 s): hook picture = the word alone (`only_word: true`) + one English line → the table + the owner's word
+  + pause 2–2.4 s → one payoff line (who took it from Arabic, or "which of these sounds most like your language?").
+- Pinned comment asks "how do you say it in your language?" (comments from every country).
+- Ideas: everyday words that travelled (sugar, cotton, lemon, algebra, coffee, book, time/waqt, world/dunya, kabar),
+  greetings (salam, shukran, marhaba), food (bread, rice, tea, milk), and the reverse: words Arabic took from others.
+
+**The table board** — `{"table": {...}}` in a scene → `tools/images/word_table.py`: the big Arabic word, the
+transliteration (dim italic), **English as the next-biggest line**, a chalk line, then the language rows.
+- **Languages (owner 4 Dec), in this order:** Hindi · Urdu · **Farsi** · Turkish · Spanish · French · Indonesian ·
+  Malay. Farsi was added for the Persian speakers everywhere: Iran, Afghanistan (Dari: our #3 YouTube country) and
+  Tajikistan, plus the diaspora. Write the Farsi word in Persian script (Naskh) with a simple romanization (qahve, ketab,
+  motashakeram). Hindi and Urdu use their own scripts + romanization. In the spec, every language keeps its own row
+  `[lang, word, roman, from_arabic]`; the renderer merges them.
+- **Merge identical rows (owner 4 Dec: "when the word is pronounced identically, like paani, just merge the two" ·
+  "same when indonesian/malay have identical spelling — makes more room"):** Hindi + Urdu with the same romanization
+  → one row "Hindi · Urdu" showing both scripts (पानी پانی paani); Indonesian + Malay with the same spelling → one row
+  "Indonesian · Malay" (kopi). Different ones keep two rows (kofi / kafi, kabar / khabar, kursi / kerusi). Count
+  merged rows as 2 languages in hooks and titles ("in 10 languages" = Arabic + English + the 8).
+- **Sizes (owner 4 Dec: "enlarge all the fonts by 50%, there is room at the top, they should fit in the board"):**
+  rows up to 1.7 × the first version (≥ 1.5 × whenever it fits), transliteration and legend 1.5 ×, English up to
+  1.5 ×, the big Arabic word up to 1.3 ×. If the block doesn't fit, the Arabic word shrinks first, then English, then
+  the rows; the block is centred inside the board. The renderer prints the scale it used. The Urdu row gets extra
+  room above and below (Nastaliq's tall ک and long ی tails); Farsi is drawn 1.15 × (Naskh letters look small).
+- **Captions go on the wall above the board** (`captions_mv` 1565) and **YOUR TURN under the board** (`turn_y` 1575),
+  so nothing covers the table or the legend. short_shorts.py sets both for table scenes and their `same` repeats.
 - Audience fit: Instagram followers are IN 33 %, SA 16 %, AE 9 %, TR 7 %, PK 7 %; YouTube (28 d) AE, IN, AF, MY, ID.
-  Hindi/Urdu/Turkish/Malay rows reach the biggest groups.
+  Hindi/Urdu/Farsi/Turkish/Malay rows reach the biggest groups.
 - Sentence cards (week-1 rebuild, Dec 2026): full-width card, Arabic, a smaller orange transliteration, English at the
   same size as the Arabic line, then 3 language rows. Owner 4 Dec: **Hindi · Turkish · Malay**, and a test of
   **French · Spanish · Turkish** over 2–4 weeks. Claude's proposal (owner's OK pending): alternate the two sets on

@@ -1,4 +1,4 @@
-# Bread, Milk, Tea in Arabic and 8 Languages
+# Bread, Milk, Tea in Arabic and 9 Languages
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@
 | **Voices** | narrator = owner's clone (English only) · Arabic = the owner (and Koki as Lina) → **AI label: No** |
 | **Look** | semi-3D (pictures from earlier videos, the reading-series chalkboard, or Sami & Lina two-shots) |
 | **Real search** | tea in arabic |
-| **YouTube title** | `Bread, Milk, Tea in Arabic and 8 Languages \| Vocabulary` |
-| **Thumbnail text** | "BREAKFAST" / "IN 9 LANGUAGES" |
+| **YouTube title** | `Bread, Milk, Tea in Arabic and 9 Languages \| Vocabulary` |
+| **Thumbnail text** | "BREAKFAST" / "IN 10 LANGUAGES" |
 | **Ends** | on the last answer (loops) |
 | **Recording** | reused (reuse_recordings.py) — no new recording |
 
@@ -20,7 +20,7 @@
 🖼️ **Image:** خبز + 7-language table
 
 ```say:narrator
-Let's learn three breakfast words, and compare them in nine languages.
+Let's learn three breakfast words, and compare them in ten languages.
 ```
 
 ### 🎬 Scene 2 — Bread

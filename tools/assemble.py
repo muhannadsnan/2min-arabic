@@ -415,7 +415,10 @@ def main():
     # filmed clips (hello / goodbye) always keep the normal low position, on the chest — the owner's face fills the
     # upper half (owner 2026-11-20: the goodbye caption sat on his face in a "captions": "card" outro scene)
     filmed = ",".join(f"{v['start']:.2f}-{v['end']:.2f}:540" for v in tl.get("videos", []) if v.get("caption"))
-    at = ",".join(x for x in (filmed, at) if x)
+    # "captions_mv" (short Shorts' word tables, 4 Dec): a fixed height, e.g. on the wall above the chalkboard
+    mv = ",".join(f"{s['start']:.2f}-{s['end']:.2f}:{opts[i]['captions_mv']}" for i, s in enumerate(tl["scenes"], 1)
+                  if opts.get(i, {}).get("captions_mv"))
+    at = ",".join(x for x in (filmed, mv, at) if x)
     run([sys.executable, str(HERE / "captions" / "srt_to_burnin_ass.py"), str(en_srt), str(ass)] + ([f"high={high}"] if high else []) + ([f"top={top}"] if top else []) + ([f"at={at}"] if at else []))
 
     # 3. final: YOUR TURN during pauses, captions, voiceover at -14 LUFS (mono measured -17 → dual-mono -14)
