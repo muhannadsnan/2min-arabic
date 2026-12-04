@@ -69,6 +69,10 @@ def build_scene_images(stem, scenes, img_dir):
         elif "pair" in img:
             run(sys.executable, ROOT / "tools/images/letter_word.py", out, img["pair"], "--board", BOARD)
             e.update({"shift": 0, "noshift": True, "motion": "still"})
+        elif "table" in img:   # word + English + 7-language table (owner 4 Dec: "arabic words in famous languages")
+            run(sys.executable, ROOT / "tools/images/word_table.py", BOARD, out, json.dumps(img["table"], ensure_ascii=False))
+            e.update({"shift": 0, "noshift": True, "motion": "still",
+                      "turn_y": 1575})   # YOUR TURN under the board: at 1400 it hid "yellow = from Arabic" (4 Dec)
         elif "talk" in img:
             e.update({"clip": f"sets/scenes/{pre}-s{k:02d}", "clip_mode": "loop", "shift": 0, "noshift": True,
                       "talk": {"bg": f"library/backgrounds/{img['talk']}.png", "layers": TWO_SHOT}})
@@ -96,7 +100,7 @@ def script_text(s):
     for k, sc in enumerate(s["scenes"], 1):
         out.append(f"### 🎬 Scene {k} — {sc['name']}\n")
         img = sc["img"]
-        desc = img.get("file") or img.get("board") or img.get("sweep") or (img.get("mark") or [""])[0] or img.get("pair") or \
+        desc = img.get("file") or img.get("board") or img.get("sweep") or (img["table"]["ar"] + " + 7-language table" if "table" in img else "") or (img.get("mark") or [""])[0] or img.get("pair") or \
             (f"Sami and Lina, {img['talk']}" if "talk" in img else f"same as scene {img.get('same')}")
         out.append(f"🖼️ **Image:** {desc}")
         if sc.get("card"):

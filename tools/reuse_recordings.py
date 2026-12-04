@@ -20,12 +20,16 @@ def main():
     lines = re.findall(r"```say:([\w-]+)\n(.+?)\n```", script.read_text(encoding="utf-8"), re.S)
     wanted = [(sp, t.strip()) for sp, t in lines if sp in SPEAKERS]
     best = {}
-    for f in sorted((ROOT / "footage" / "recordings").glob("*/map.json")):
+    # oldest map first: a NEWER take wins unless it is clearly worse (owner 30 Nov: the early takes sound weak, so
+    # sheet C re-recorded them — on 4 Dec a tie still picked the old take)
+    for f in sorted((ROOT / "footage" / "recordings").glob("*/map.json"), key=lambda p: p.stat().st_mtime):
         if f.parent.name == script.stem:
             continue
         for r in json.loads(f.read_text(encoding="utf-8")):
             key = (r["speaker"], r["text"])
-            if r.get("file") and (ROOT / r["file"]).exists() and (key not in best or r["cer"] < best[key]["cer"]):
+            if not (r.get("file") and (ROOT / r["file"]).exists()):
+                continue
+            if key not in best or r["cer"] < best[key]["cer"] or (r["cer"] < 0.35 and r["cer"] <= best[key]["cer"] + 0.15):
                 best[key] = r
     out, missing = [], []
     for n, key in enumerate(dict.fromkeys(wanted), 1):

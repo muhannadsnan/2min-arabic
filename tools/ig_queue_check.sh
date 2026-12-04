@@ -35,7 +35,7 @@ if t=$(count ig-trial '^trial-.*-v2[.]bin$'); then
   note "trial check: $t language versions left"
   [ "$t" -le 1 ] && notify-send -u critical "2 Minute Arabic" "Instagram trials: $t left — tomorrow there's nothing to post. Ask Claude for the next video's 5 languages."
 fi
-if c=$(count ig-carousel '^carousel-.*[.]bin$'); then
+if false && c=$(count ig-carousel '^carousel-.*[.]bin$'); then   # carousels STOPPED 1 Dec 2026 — no queue warnings (owner got one 4 Dec)
   note "carousel check: $c left"
   [ "$c" -le 1 ] && notify-send -u critical "2 Minute Arabic" "Instagram carousels: $c left (Sundays). Ask Claude for the next carousels."
 fi

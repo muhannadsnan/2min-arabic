@@ -430,6 +430,8 @@ def main():
     # YOUR TURN right under the white card, so the eye catches both at once (owner, 2026-10-28); 1400 without a card
     def turn_y(p):
         sc = next((k for k, s in enumerate(tl["scenes"], 1) if s["start"] <= p["start"] + 0.01 < s["end"]), None)
+        if opts.get(sc, {}).get("turn_y"):   # per scene (short Shorts' word tables: under the board, 4 Dec)
+            return opts[sc]["turn_y"]
         return card_bottom[sc] - 12 if sc in card_bottom else 1400
     turns = [(p, turn_y(p)) for p in tl["pauses"]]
     if turns:

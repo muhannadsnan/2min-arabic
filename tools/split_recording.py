@@ -33,6 +33,30 @@ AUDIO_EXT = {".m4a", ".mp3", ".wav", ".ogg", ".mov", ".mp4", ".aac", ".flac", ".
 SR = 48000
 
 
+_UNITS = ["صفر", "واحد", "اثنان", "ثلاثة", "أربعة", "خمسة", "ستة", "سبعة", "ثمانية", "تسعة", "عشرة"]
+_TENS = {2: "عشرون", 3: "ثلاثون", 4: "أربعون", 5: "خمسون", 6: "ستون", 7: "سبعون", 8: "ثمانون", 9: "تسعون"}
+
+
+def spell_ar(n):
+    """0–100 the way our sheets write them (sheet C part 2, 4 Dec 2026)."""
+    if n <= 10:
+        return _UNITS[n]
+    if n in (11, 12):
+        return "أحد عشر" if n == 11 else "اثنا عشر"
+    if n < 20:
+        return f"{_UNITS[n - 10]} عشر"
+    if n == 100:
+        return "مئة"
+    t, u = divmod(n, 10)
+    return _TENS[t] if u == 0 else f"{_UNITS[u]} و{_TENS[t]}"
+
+
+def words_for_digits(text):
+    """Whisper often writes a spoken number as digits ("23", "٢٣") — compare it as the words that were said."""
+    text = text.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))
+    return re.sub(r"\d+", lambda m: spell_ar(int(m.group())) if int(m.group()) <= 100 else m.group(), text)
+
+
 def run(cmd):
     subprocess.run(cmd, check=True)
 
@@ -158,7 +182,7 @@ def main():
         expected = unique_lines(script)
         numbers = list(range(1, len(expected) + 1))
     K, P = len(expected), len(segs)
-    score = {(k, span): cer(expected[k][1], heard) for k in range(K) for span, heard in spans.items()}
+    score = {(k, span): cer(expected[k][1], words_for_digits(heard)) for k in range(K) for span, heard in spans.items()}
     # order-preserving alignment (dynamic programming): each line gets one span, spans in order, skipped pieces
     # (false starts, repeated takes) cost a little; among equal matches the LATER take wins (retakes).
     SKIP, MISSING = 0.08, 1.0

@@ -1,0 +1,995 @@
+{
+ "week": "languages pilot (owner 4 Dec: words from Arabic + Arabic in 8 languages, 7-language table)",
+ "shorts": [
+  {
+   "stem": "q22-coffee-from-arabic",
+   "slot": "2026-12-06 09:00",
+   "format": "words from Arabic (7-language table)",
+   "title": "Coffee Comes From Arabic: 1 Word in 7 Languages | Vocabulary",
+   "thumb": [
+    "COFFEE",
+    "FROM ARABIC",
+    ""
+   ],
+   "search": "words from arabic",
+   "desc": "Coffee started as an Arabic word: qahwa. Seven languages took it, from Turkish kahve to Spanish café.",
+   "items": [
+    [
+     "qahwa",
+     "coffee",
+     "قهوة"
+    ]
+   ],
+   "tags": [
+    "coffee in arabic",
+    "words from arabic",
+    "qahwa",
+    "قهوة",
+    "قهوة meaning",
+    "coffee in different languages",
+    "english words from arabic"
+   ],
+   "pinned": "How do you say coffee in your language? 👇",
+   "scenes": [
+    {
+     "name": "Hook: one word",
+     "img": {
+      "table": {
+       "ar": "قهوة",
+       "only_word": true
+      }
+     },
+     "says": [
+      [
+       "narrator",
+       "Seven languages took this one word from Arabic."
+      ]
+     ],
+     "hook": {
+      "line1": "1 ARABIC WORD",
+      "line2": "7 LANGUAGES",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "The word + 7 languages",
+     "img": {
+      "table": {
+       "ar": "قهوة",
+       "tr": "qahwa",
+       "en": "coffee",
+       "rows": [
+        [
+         "Hindi",
+         "कॉफ़ी",
+         "kofi",
+         true
+        ],
+        [
+         "Urdu",
+         "کافی",
+         "kafi",
+         true
+        ],
+        [
+         "Turkish",
+         "kahve",
+         "",
+         true
+        ],
+        [
+         "Spanish",
+         "café",
+         "",
+         true
+        ],
+        [
+         "French",
+         "café",
+         "",
+         true
+        ],
+        [
+         "Indonesian",
+         "kopi",
+         "",
+         true
+        ],
+        [
+         "Malay",
+         "kopi",
+         "",
+         true
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "قهوة"
+      ]
+     ],
+     "pause": 2.2
+    },
+    {
+     "name": "Payoff",
+     "img": {
+      "same": 2
+     },
+     "says": [
+      [
+       "narrator",
+       "The English word coffee started right here, in Arabic."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "q25-water-in-8-languages",
+   "slot": "2026-12-07 09:00",
+   "format": "Arabic in 8 languages (7-language table)",
+   "title": "Water in Arabic and 8 Other Languages | Vocabulary",
+   "thumb": [
+    "WATER",
+    "IN 9 LANGUAGES",
+    ""
+   ],
+   "search": "water in arabic",
+   "desc": "Water in Arabic is ma'. Here it is in eight more languages: English, Hindi, Urdu, Turkish, Spanish, French, Indonesian and Malay.",
+   "items": [
+    [
+     "ma'",
+     "water",
+     "ماء"
+    ]
+   ],
+   "tags": [
+    "water in arabic",
+    "how to say water in arabic",
+    "water in different languages",
+    "ماء",
+    "ماء meaning",
+    "arabic words for beginners",
+    "learn arabic words"
+   ],
+   "pinned": "How do you say water in your language? 👇",
+   "scenes": [
+    {
+     "name": "Hook: one word",
+     "img": {
+      "table": {
+       "ar": "ماء",
+       "only_word": true
+      }
+     },
+     "says": [
+      [
+       "narrator",
+       "Every language has a word for it, so let's compare nine of them."
+      ]
+     ],
+     "hook": {
+      "line1": "WATER",
+      "line2": "IN 9 LANGUAGES",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "The word + 7 languages",
+     "img": {
+      "table": {
+       "ar": "ماء",
+       "tr": "ma'",
+       "en": "water",
+       "rows": [
+        [
+         "Hindi",
+         "पानी",
+         "paani",
+         false
+        ],
+        [
+         "Urdu",
+         "پانی",
+         "paani",
+         false
+        ],
+        [
+         "Turkish",
+         "su",
+         "",
+         false
+        ],
+        [
+         "Spanish",
+         "agua",
+         "",
+         false
+        ],
+        [
+         "French",
+         "eau",
+         "",
+         false
+        ],
+        [
+         "Indonesian",
+         "air",
+         "",
+         false
+        ],
+        [
+         "Malay",
+         "air",
+         "",
+         false
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "ماء"
+      ]
+     ],
+     "pause": 2.4
+    },
+    {
+     "name": "Payoff",
+     "img": {
+      "same": 2
+     },
+     "says": [
+      [
+       "narrator",
+       "Which of these words sounds the most like your own language?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "q23-apa-kabar-from-arabic",
+   "slot": "2026-12-08 17:00",
+   "format": "words from Arabic (7-language table)",
+   "title": "Apa Kabar Comes From Arabic: News in 7 Languages | Vocabulary",
+   "thumb": [
+    "APA KABAR?",
+    "IT'S ARABIC",
+    ""
+   ],
+   "search": "apa kabar meaning",
+   "desc": "Khabar means news in Arabic, and five languages took it. In Malay and Indonesian, apa kabar? literally asks: what's the news?",
+   "items": [
+    [
+     "khabar",
+     "news",
+     "خبر"
+    ]
+   ],
+   "tags": [
+    "apa kabar meaning",
+    "khabar meaning",
+    "words from arabic",
+    "malay words from arabic",
+    "indonesian words from arabic",
+    "خبر",
+    "خبر meaning"
+   ],
+   "pinned": "Does your language use khabar too? 👇",
+   "scenes": [
+    {
+     "name": "Hook: one word",
+     "img": {
+      "table": {
+       "ar": "خبر",
+       "only_word": true
+      }
+     },
+     "says": [
+      [
+       "narrator",
+       "Five languages took this little word from Arabic."
+      ]
+     ],
+     "hook": {
+      "line1": "APA KABAR?",
+      "line2": "IT'S ARABIC",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "The word + 7 languages",
+     "img": {
+      "table": {
+       "ar": "خبر",
+       "tr": "khabar",
+       "en": "news",
+       "rows": [
+        [
+         "Hindi",
+         "ख़बर",
+         "khabar",
+         true
+        ],
+        [
+         "Urdu",
+         "خبر",
+         "khabar",
+         true
+        ],
+        [
+         "Turkish",
+         "haber",
+         "",
+         true
+        ],
+        [
+         "Spanish",
+         "noticias",
+         "",
+         false
+        ],
+        [
+         "French",
+         "nouvelles",
+         "",
+         false
+        ],
+        [
+         "Indonesian",
+         "kabar",
+         "",
+         true
+        ],
+        [
+         "Malay",
+         "khabar",
+         "",
+         true
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "خبر"
+      ]
+     ],
+     "pause": 2.2
+    },
+    {
+     "name": "Payoff",
+     "img": {
+      "same": 2
+     },
+     "says": [
+      [
+       "narrator",
+       "In Malay and Indonesian, how are you literally asks for your news."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "q24-book-chair-sugar",
+   "slot": "2026-12-09 17:00",
+   "format": "words from Arabic (7-language table)",
+   "title": "Book, Chair, Sugar: Arabic Words in Your Language | Vocabulary",
+   "thumb": [
+    "HIDDEN IN",
+    "YOUR LANGUAGE",
+    ""
+   ],
+   "search": "arabic words in other languages",
+   "desc": "Three Arabic words hiding in other languages: kitab (book), kursi (chair) and sukar (sugar). Yellow = the word came from Arabic.",
+   "items": [
+    [
+     "kitab",
+     "book",
+     "كتاب"
+    ],
+    [
+     "kursi",
+     "chair",
+     "كرسي"
+    ],
+    [
+     "sukar",
+     "sugar",
+     "سكر"
+    ]
+   ],
+   "tags": [
+    "arabic words in other languages",
+    "words from arabic",
+    "kitab meaning",
+    "كتاب",
+    "كرسي",
+    "سكر",
+    "book in arabic"
+   ],
+   "pinned": "Which of these three is in your language? 👇",
+   "scenes": [
+    {
+     "name": "Hook: word 1",
+     "img": {
+      "table": {
+       "ar": "كتاب",
+       "only_word": true
+      }
+     },
+     "says": [
+      [
+       "narrator",
+       "These three Arabic words are hiding in other languages."
+      ]
+     ],
+     "hook": {
+      "line1": "HIDDEN IN",
+      "line2": "YOUR LANGUAGE",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "Book",
+     "img": {
+      "table": {
+       "ar": "كتاب",
+       "tr": "kitab",
+       "en": "book",
+       "rows": [
+        [
+         "Hindi",
+         "किताब",
+         "kitab",
+         true
+        ],
+        [
+         "Urdu",
+         "کتاب",
+         "kitab",
+         true
+        ],
+        [
+         "Turkish",
+         "kitap",
+         "",
+         true
+        ],
+        [
+         "Spanish",
+         "libro",
+         "",
+         false
+        ],
+        [
+         "French",
+         "livre",
+         "",
+         false
+        ],
+        [
+         "Indonesian",
+         "buku",
+         "",
+         false
+        ],
+        [
+         "Malay",
+         "buku",
+         "",
+         false
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "كتاب"
+      ]
+     ],
+     "pause": 2.0
+    },
+    {
+     "name": "Chair",
+     "img": {
+      "table": {
+       "ar": "كرسي",
+       "tr": "kursi",
+       "en": "chair",
+       "rows": [
+        [
+         "Hindi",
+         "कुर्सी",
+         "kursi",
+         true
+        ],
+        [
+         "Urdu",
+         "کرسی",
+         "kursi",
+         true
+        ],
+        [
+         "Turkish",
+         "sandalye",
+         "",
+         false
+        ],
+        [
+         "Spanish",
+         "silla",
+         "",
+         false
+        ],
+        [
+         "French",
+         "chaise",
+         "",
+         false
+        ],
+        [
+         "Indonesian",
+         "kursi",
+         "",
+         true
+        ],
+        [
+         "Malay",
+         "kerusi",
+         "",
+         true
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "كرسي"
+      ]
+     ],
+     "pause": 2.0
+    },
+    {
+     "name": "Sugar",
+     "img": {
+      "table": {
+       "ar": "سكر",
+       "tr": "sukar",
+       "en": "sugar",
+       "rows": [
+        [
+         "Hindi",
+         "चीनी",
+         "chini",
+         false
+        ],
+        [
+         "Urdu",
+         "چینی",
+         "chini",
+         false
+        ],
+        [
+         "Turkish",
+         "şeker",
+         "",
+         false
+        ],
+        [
+         "Spanish",
+         "azúcar",
+         "",
+         true
+        ],
+        [
+         "French",
+         "sucre",
+         "",
+         true
+        ],
+        [
+         "Indonesian",
+         "gula",
+         "",
+         false
+        ],
+        [
+         "Malay",
+         "gula",
+         "",
+         false
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "سكر"
+      ]
+     ],
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "stem": "q26-thank-you-in-8-languages",
+   "slot": "2026-12-10 09:00",
+   "format": "Arabic in 8 languages (7-language table)",
+   "title": "Thank You in Arabic and 8 Languages (Shukriya!) | Phrases",
+   "thumb": [
+    "THANK YOU",
+    "IN 9 LANGUAGES",
+    ""
+   ],
+   "search": "thank you in arabic",
+   "desc": "Thank you in Arabic is shukran. Hindi and Urdu say shukriya and Turkish says teşekkürler: all from the same Arabic root.",
+   "items": [
+    [
+     "shukran",
+     "thank you",
+     "شكرا"
+    ]
+   ],
+   "tags": [
+    "thank you in arabic",
+    "shukran",
+    "thank you in different languages",
+    "shukriya meaning",
+    "shukran meaning",
+    "شكرا",
+    "شكرا meaning"
+   ],
+   "pinned": "How do you say thank you in your language? 👇",
+   "scenes": [
+    {
+     "name": "Hook: one word",
+     "img": {
+      "table": {
+       "ar": "شكرا",
+       "only_word": true
+      }
+     },
+     "says": [
+      [
+       "narrator",
+       "In three other languages, people say thank you the Arabic way."
+      ]
+     ],
+     "hook": {
+      "line1": "THANK YOU",
+      "line2": "IN 9 LANGUAGES",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "The word + 7 languages",
+     "img": {
+      "table": {
+       "ar": "شكرا",
+       "tr": "shukran",
+       "en": "thank you",
+       "rows": [
+        [
+         "Hindi",
+         "शुक्रिया",
+         "shukriya",
+         true
+        ],
+        [
+         "Urdu",
+         "شکریہ",
+         "shukriya",
+         true
+        ],
+        [
+         "Turkish",
+         "teşekkürler",
+         "",
+         true
+        ],
+        [
+         "Spanish",
+         "gracias",
+         "",
+         false
+        ],
+        [
+         "French",
+         "merci",
+         "",
+         false
+        ],
+        [
+         "Indonesian",
+         "terima kasih",
+         "",
+         false
+        ],
+        [
+         "Malay",
+         "terima kasih",
+         "",
+         false
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "شكرا"
+      ]
+     ],
+     "pause": 2.4
+    },
+    {
+     "name": "Payoff",
+     "img": {
+      "same": 2
+     },
+     "says": [
+      [
+       "narrator",
+       "Hindi, Urdu and Turkish all took it from Arabic."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "q27-breakfast-in-8-languages",
+   "slot": "2026-12-10 13:00",
+   "format": "Arabic in 8 languages (7-language table)",
+   "title": "Bread, Milk, Tea in Arabic and 8 Languages | Vocabulary",
+   "thumb": [
+    "BREAKFAST",
+    "IN 9 LANGUAGES",
+    ""
+   ],
+   "search": "tea in arabic",
+   "desc": "Bread, milk and tea in Arabic, with Hindi, Urdu, Turkish, Spanish, French, Indonesian and Malay. Roti and chai travel far!",
+   "items": [
+    [
+     "khubz",
+     "bread",
+     "خبز"
+    ],
+    [
+     "halib",
+     "milk",
+     "حليب"
+    ],
+    [
+     "shay",
+     "tea",
+     "شاي"
+    ]
+   ],
+   "tags": [
+    "breakfast in arabic",
+    "tea in arabic",
+    "bread in arabic",
+    "milk in arabic",
+    "chai in arabic",
+    "خبز",
+    "شاي"
+   ],
+   "pinned": "What do you drink at breakfast: chai, milk or coffee? 👇",
+   "scenes": [
+    {
+     "name": "Hook: word 1",
+     "img": {
+      "table": {
+       "ar": "خبز",
+       "only_word": true
+      }
+     },
+     "says": [
+      [
+       "narrator",
+       "Let's learn three breakfast words, and compare them in nine languages."
+      ]
+     ],
+     "hook": {
+      "line1": "BREAKFAST",
+      "line2": "IN 9 LANGUAGES",
+      "arabic": ""
+     }
+    },
+    {
+     "name": "Bread",
+     "img": {
+      "table": {
+       "ar": "خبز",
+       "tr": "khubz",
+       "en": "bread",
+       "rows": [
+        [
+         "Hindi",
+         "रोटी",
+         "roti",
+         false
+        ],
+        [
+         "Urdu",
+         "روٹی",
+         "roti",
+         false
+        ],
+        [
+         "Turkish",
+         "ekmek",
+         "",
+         false
+        ],
+        [
+         "Spanish",
+         "pan",
+         "",
+         false
+        ],
+        [
+         "French",
+         "pain",
+         "",
+         false
+        ],
+        [
+         "Indonesian",
+         "roti",
+         "",
+         false
+        ],
+        [
+         "Malay",
+         "roti",
+         "",
+         false
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "خبز"
+      ]
+     ],
+     "pause": 2.0
+    },
+    {
+     "name": "Milk",
+     "img": {
+      "table": {
+       "ar": "حليب",
+       "tr": "halib",
+       "en": "milk",
+       "rows": [
+        [
+         "Hindi",
+         "दूध",
+         "doodh",
+         false
+        ],
+        [
+         "Urdu",
+         "دودھ",
+         "doodh",
+         false
+        ],
+        [
+         "Turkish",
+         "süt",
+         "",
+         false
+        ],
+        [
+         "Spanish",
+         "leche",
+         "",
+         false
+        ],
+        [
+         "French",
+         "lait",
+         "",
+         false
+        ],
+        [
+         "Indonesian",
+         "susu",
+         "",
+         false
+        ],
+        [
+         "Malay",
+         "susu",
+         "",
+         false
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "حليب"
+      ]
+     ],
+     "pause": 2.0
+    },
+    {
+     "name": "Tea",
+     "img": {
+      "table": {
+       "ar": "شاي",
+       "tr": "shay",
+       "en": "tea",
+       "rows": [
+        [
+         "Hindi",
+         "चाय",
+         "chai",
+         false
+        ],
+        [
+         "Urdu",
+         "چائے",
+         "chai",
+         false
+        ],
+        [
+         "Turkish",
+         "çay",
+         "",
+         false
+        ],
+        [
+         "Spanish",
+         "té",
+         "",
+         false
+        ],
+        [
+         "French",
+         "thé",
+         "",
+         false
+        ],
+        [
+         "Indonesian",
+         "teh",
+         "",
+         false
+        ],
+        [
+         "Malay",
+         "teh",
+         "",
+         false
+        ]
+       ]
+      }
+     },
+     "says": [
+      [
+       "teacher",
+       "شاي"
+      ]
+     ],
+     "pause": 2.0
+    }
+   ]
+  }
+ ]
+}
