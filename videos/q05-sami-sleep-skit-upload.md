@@ -18,9 +18,10 @@ Early or Late in Arabic? Sami's Honest Answer | Conversation
 ## Description
 
 ```
-Do you sleep early or late? Sami has a very honest answer, and Lina has the opposite one.
+Do you sleep early or late? Lina sleeps early. Sami has a very honest answer.
 
 anamu mubakiran — I sleep early — ⁧أنام مبكرا⁩
+wa anta ya sami? — and you, Sami? — ⁧وأنت يا سامي؟⁩
 anamu muta'akhiran — I sleep late — ⁧أنام متأخرا⁩
 
 Full course from zero: see the related video 👆

@@ -2,6 +2,8 @@
 
 **File to upload:** `output/q25-water-in-8-languages/water-in-arabic-and-9-other-languages.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q25-water-in-8-languages.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `6SBnWM7eR_g` (auto-fill, scheduled 2026-12-07 09:00 Oslo)
+> ✅ **Uploaded + filled by Claude** — video id `6SBnWM7eR_g`
 
 ## Fast way (Claude fills everything)
 

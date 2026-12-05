@@ -99,20 +99,31 @@ def wrap_long(draw, line, max_w):
     return [(txt[:cut], font_path, size, color, kw, stroke), (txt[cut + 1:], font_path, size, color, kw, stroke)]
 
 
-def render_card(text: str, path: pathlib.Path, all_bold: bool = False):
+def render_card(text: str, path: pathlib.Path, all_bold: bool = False, wide: bool = False):
     """A cream rounded card: Arabic (big) / transliteration (italic) / English — or plain title lines.
-    all_bold: every line bold (convention for scene 1, the card that names today's subject — owner, 2026-10-02)."""
+    all_bold: every line bold (convention for scene 1, the card that names today's subject — owner, 2026-10-02).
+    wide (short Shorts' sentence card, owner 4 Dec): full width, the Arabic stays the biggest line (a long sentence wraps
+    onto two lines instead of shrinking below the transliteration — q13's Arabic was the smallest line), the
+    transliteration smaller and not bold, the English unchanged (the next biggest after the Arabic)."""
     parts = [clean(p) for p in text.split(" · ") if clean(p)]
     img = Image.new("RGBA", (W, 700), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     lines = []  # (text, font_path, size, color, kw, stroke)
+    margin = 24 if wide else 60
     if parts and ARABIC.search(parts[0]) and not re.search(r"[A-Za-z]", parts[0]):
         arabic = parts[0].replace("…", "").strip()  # the Arabic font has no ellipsis: show the word only
-        digits = all("\u0660" <= ch <= "\u0669" for ch in arabic)   # a digit card (x04): big, straight Kufi digits
-        lines.append((arabic, KUFI if digits else AR_FONT, 150 if digits else 130, TEAL, {"direction": "rtl", "language": "ar"}, 0))
+        digits = all("٠" <= ch <= "٩" for ch in arabic)   # a digit card (x04): big, straight Kufi digits
+        ar_kw = {"direction": "rtl", "language": "ar"}
+        if wide and not digits and " " in arabic and fit(d, arabic, AR_FONT, 120, W - 2 * margin - 80, 0, **ar_kw)[0].size < 96:
+            mid = len(arabic) / 2   # the first words (logical order) go on the first line
+            cut = min((k for k, ch in enumerate(arabic) if ch == " "), key=lambda k: abs(k - mid))
+            lines += [(arabic[:cut], AR_FONT, 104, TEAL, ar_kw, 0), (arabic[cut + 1:], AR_FONT, 104, TEAL, ar_kw, 0)]
+        else:
+            lines.append((arabic, KUFI if digits else AR_FONT, 150 if digits else (120 if wide else 130), TEAL, ar_kw, 0))
         rest = parts[1:]
         if rest:
-            lines.append((rest[0], LATIN_BOLD_ITALIC, 66, TERRACOTTA, {}, 0))
+            lines.append((rest[0], LATIN_ITALIC if wide else LATIN_BOLD_ITALIC, 50 if wide else 66, TERRACOTTA, {},
+                          THICK if wide else 0))
         for extra in rest[1:]:
             if extra.startswith(("NEW", "Your answer", "Syrian dialect", "Standard Arabic")):   # highlights stand out
                 lines.append((extra, LATIN_BOLD, 56, TERRACOTTA if extra.startswith(("NEW", "Syrian")) else TEAL, {}, 0))
@@ -125,21 +136,73 @@ def render_card(text: str, path: pathlib.Path, all_bold: bool = False):
             else:
                 lines.append((p, LATIN_BOLD if i == 0 else LATIN, 76 if i == 0 else 60, TEAL if i == 0 else CHARCOAL, {},
                               0 if i == 0 else THICK))
+    max_w = W - 2 * margin - 80
     if not all_bold:   # scene 1 stays one line (owner, 2026-10-02): it shrinks instead
-        lines = [part for line in lines for part in wrap_long(d, line, W - 200)]
-    y, drawn = 50, []
-    for txt, font_path, size, color, kw, stroke in lines:
-        font, box = fit(d, txt, font_path, size, W - 200, stroke, **kw)
+        lines = [part for line in lines for part in wrap_long(d, line, max_w)]
+    y, drawn = 50 if not wide else 40, []
+    for k, (txt, font_path, size, color, kw, stroke) in enumerate(lines):
+        font, box = fit(d, txt, font_path, size, max_w, stroke, **kw)
+        if wide and k and lines[k - 1][1] == font_path and lines[k - 1][3] == color:   # 2nd line of the same block
+            y -= 18 if kw else 14
         drawn.append((txt, font, box, color, kw, y, stroke))
-        y += (box[3] - box[1]) + 34
-    height = y + 16
+        y += (box[3] - box[1]) + (24 if wide else 34)
+    height = y + (6 if wide else 16)
     card = Image.new("RGBA", (W, height), (0, 0, 0, 0))
     d = ImageDraw.Draw(card)
-    d.rounded_rectangle((60, 10, W - 60, height - 10), radius=40, fill=CREAM)
+    d.rounded_rectangle((margin, 10, W - margin, height - 10), radius=40, fill=CREAM)
     for txt, font, box, color, kw, ty, stroke in drawn:
         d.text(((W - (box[2] - box[0])) / 2 - box[0], ty - box[1]), txt, font=font, fill=color,
                stroke_width=stroke, stroke_fill=color, **kw)
     card.save(path)
+    return height
+
+
+STRIP_BOTTOM = 1620   # the language strip ends above the Shorts title overlay; text stays left of the buttons column
+STRIP_RIGHT = 930
+RED = (240, 110, 95)
+
+
+def render_strip(rows, path: pathlib.Path):
+    """The card's sentence in 3 more languages (owner 4 Dec: "a full width table at the bottom, even if covering a tiny
+    area from the image"): a dark band, per row a small language label over the sentence. [..] in a sentence = red,
+    like the red ending on the board (Hindi/Urdu rehte → rehti)."""
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    lab_f = ImageFont.truetype(str(LATIN_BOLD), 22)
+    x0, max_w, items, y = 46, STRIP_RIGHT - 46, [], 18
+    for label, text in rows:
+        plain = text.replace("[", "").replace("]", "")
+        size = 44
+        while size > 33 and probe.textlength(plain, font=ImageFont.truetype(str(LATIN_BOLD), size)) > max_w:
+            size -= 2
+        font = ImageFont.truetype(str(LATIN_BOLD), size)
+        parts = [text]
+        if probe.textlength(plain, font=font) > max_w and " " in text:   # still too long at 34 px: two lines
+            mid = len(text) / 2
+            cut = min((k for k, ch in enumerate(text) if ch == " "), key=lambda k: abs(k - mid))
+            parts = [text[:cut], text[cut + 1:]]
+            size = 40
+            while size > 34 and max(probe.textlength(p.replace("[", "").replace("]", ""), font=ImageFont.truetype(str(LATIN_BOLD), size)) for p in parts) > max_w:
+                size -= 2
+            font = ImageFont.truetype(str(LATIN_BOLD), size)
+        items.append((label.upper(), y, parts, font))
+        y += 26 + len(parts) * (font.size + 10) + 10
+    height = y + 6
+    img = Image.new("RGBA", (W, height), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((20, 0, W - 20, height), radius=30, fill=(18, 48, 46, 222))
+    for label, ly, parts, font in items:
+        d.text((x0, ly), label, font=lab_f, fill=(150, 205, 195))
+        ty = ly + 26
+        for part in parts:
+            x, red = x0, False
+            for chunk in re.split(r"(\[|\])", part):
+                if chunk in ("[", "]"):
+                    red = chunk == "["
+                    continue
+                d.text((x, ty), chunk, font=font, fill=RED if red else (255, 255, 255))
+                x += d.textlength(chunk, font=font)
+            ty += font.size + 10
+    img.save(path)
     return height
 
 
@@ -249,6 +312,7 @@ def main():
     # 1. one video segment per scene: image + slow zoom + badge + card
     concat, contact = [], []
     card_bottom = {}   # scene → y of its card's lower edge (the YOUR TURN label sits right under it)
+    strip_top = {}     # scene → y of its language strip's upper edge
     prompts = img_dir / "prompts.json"
     entries = json.loads(prompts.read_text(encoding="utf-8")) if prompts.exists() else []
     # progress stars need a row at the top: badge and cards move down by TOP (owner, 2026-10-17)
@@ -264,6 +328,7 @@ def main():
     # 3D videos (Day 6+, owner 2026-10-05): only the opener moves; every other scene is a clear still picture and
     # consecutive scenes cross-fade softly (XF s). Older flat videos keep the slow zoom and hard cuts.
     style3d = any(p.get("style") == "3d" for p in entries)
+    wide_cards = any(p.get("cards") == "wide" for p in entries)   # short Shorts' sentence card (owner 4 Dec)
     XF = 0.3 if style3d else 0.0
     xf_frames = round(XF * FPS)
     n_scenes = len(tl["scenes"])
@@ -342,7 +407,7 @@ def main():
         last = "b1"
         if screens[i - 1]:
             card = out_dir / "cards" / f"s{i:02d}.png"
-            render_card(screens[i - 1], card, all_bold=(i == 1))
+            render_card(screens[i - 1], card, all_bold=(i == 1) and not wide_cards, wide=wide_cards)
             card_bottom[i] = CARD_Y + Image.open(card).getbbox()[3]
             overlays += ["-i", str(card)]
             hook_s = float(o.get("hook", {}).get("seconds", 1.5)) if (i == 1 and o.get("hook")) else 0
@@ -364,6 +429,16 @@ def main():
                       f"{sign}{W}*pow(1-(t-{XF})/{CARD_SLIDE},2),0))'")
             chain += f";[b1][2:v]overlay=x={cx}:y={CARD_Y}" + (f":enable='gte(t,{hook_s:.2f})'" if hook_s else "") + "[b2]"
             last = "b2"
+            # the card's sentence in 3 more languages at the bottom (short Shorts, owner 4 Dec) — this scene's own
+            # "strip" only: a "same" scene without a card must not inherit it
+            if opts.get(i, {}).get("strip"):
+                strip = out_dir / "cards" / f"s{i:02d}-strip.png"
+                sh = render_strip(opts[i]["strip"], strip)
+                strip_top[i] = STRIP_BOTTOM - sh
+                overlays += ["-i", str(strip)]
+                chain += (f";[b2][3:v]overlay=x=0:y={STRIP_BOTTOM - sh}"
+                          + (f":enable='gte(t,{hook_s:.2f})'" if hook_s else "") + "[b3]")
+                last = "b3"
         seg = seg_dir / f"s{i:02d}.mp4"
         run(["ffmpeg", "-v", "error", "-y", *src, *overlays, "-filter_complex", chain,
              "-map", f"[{last}]", "-frames:v", str(frames + extra), "-c:v", "libx264", "-crf", "18", "-preset", "medium",
@@ -419,7 +494,11 @@ def main():
     mv = ",".join(f"{s['start']:.2f}-{s['end']:.2f}:{opts[i]['captions_mv']}" for i, s in enumerate(tl["scenes"], 1)
                   if opts.get(i, {}).get("captions_mv"))
     at = ",".join(x for x in (filmed, mv, at) if x)
-    run([sys.executable, str(HERE / "captions" / "srt_to_burnin_ass.py"), str(en_srt), str(ass)] + ([f"high={high}"] if high else []) + ([f"top={top}"] if top else []) + ([f"at={at}"] if at else []))
+    # captions start when the hook ends (short Shorts with a wide card, 5 Dec: under the tall card the first chunk
+    # peeked out of the hook band's soft lower edge — q19 "Guess Sami's"); the hook words carry the first 1.5 s
+    h1 = opts.get(1, {}).get("hook") if wide_cards else None
+    cap_from = [f"from={float(h1.get('seconds', 1.5)):.2f}"] if h1 else []
+    run([sys.executable, str(HERE / "captions" / "srt_to_burnin_ass.py"), str(en_srt), str(ass)] + ([f"high={high}"] if high else []) + ([f"top={top}"] if top else []) + ([f"at={at}"] if at else []) + cap_from)
 
     # 3. final: YOUR TURN during pauses, captions, voiceover at -14 LUFS (mono measured -17 → dual-mono -14)
     enable = "+".join(f"between(t,{p['start']:.2f},{p['end']:.2f})" for p in tl["pauses"]) or "0"
@@ -435,6 +514,8 @@ def main():
         sc = next((k for k, s in enumerate(tl["scenes"], 1) if s["start"] <= p["start"] + 0.01 < s["end"]), None)
         if opts.get(sc, {}).get("turn_y"):   # per scene (short Shorts' word tables: under the board, 4 Dec)
             return opts[sc]["turn_y"]
+        if sc in strip_top and opts.get(sc, {}).get("talk"):   # skits: a tall wide card puts the label on the heads
+            return strip_top[sc] - 160                          # (q13, 5 Dec) → right above the strip, on the chests
         return card_bottom[sc] - 12 if sc in card_bottom else 1400
     turns = [(p, turn_y(p)) for p in tl["pauses"]]
     if turns:

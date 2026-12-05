@@ -81,10 +81,36 @@ transliteration (dim italic), **English as the next-biggest line**, a chalk line
   so nothing covers the table or the legend. short_shorts.py sets both for table scenes and their `same` repeats.
 - Audience fit: Instagram followers are IN 33 %, SA 16 %, AE 9 %, TR 7 %, PK 7 %; YouTube (28 d) AE, IN, AF, MY, ID.
   Hindi/Urdu/Farsi/Turkish/Malay rows reach the biggest groups.
-- Sentence cards (week-1 rebuild, Dec 2026): full-width card, Arabic, a smaller orange transliteration, English at the
-  same size as the Arabic line, then 3 language rows. Owner 4 Dec: **Hindi · Turkish · Malay**, and a test of
-  **French · Spanish · Turkish** over 2–4 weeks. Claude's proposal (owner's OK pending): alternate the two sets on
-  *different* Shorts instead of a second copy of each video; the verdict goes into docs/12.
+## Sentence Shorts: wide card + language strip (owner 4 Dec, built 5 Dec)
+
+**Which Shorts get what (owner 5 Dec: "to the ones that apply, not to all"):**
+- **Table** only in the one-word-in-many-languages format above. Don't bolt it onto other word Shorts: their words
+  are mostly not shared (cat, lion, horse — a dictionary with no "aha"), a table doubles a 10-s format, and a word that
+  already has its own table Short that week (sugar, coffee) would repeat it. A good word found there (gazelle ← ghazal,
+  admiral ← amir) becomes its own table Short instead.
+- **Strip** on every sentence card (skits, rules, questions): the sentence in 3 more languages at the bottom.
+- **Nothing** on the speed formats (4 words in 10 s, opposites), names and the reading challenge (the control).
+
+**Wide card** (`"cards": "wide"` in the short's spec → assemble.py `render_card(wide=True)`): full width; the Arabic is
+always the biggest line (a long sentence wraps onto two lines at 104 px instead of shrinking — q13's Arabic had become
+the smallest line); the transliteration smaller (50 px italic, not bold); English unchanged (60 px), the next biggest.
+Check that the card's lower edge stays above the heads in two-shots (≈ 760 px; heads start ≈ 780).
+
+**Language strip** (`"strip": [[language, sentence], …]` per scene → `render_strip`): a dark band ending at y 1620
+(above the Shorts title overlay), text left of x 930 (the buttons column), per row a small label over one line
+(shrinks to ~33 px, wraps only if still too long — keep translations short). Only on scenes with their own card; it
+appears with the card (after the hook). `[..]` in a sentence = red, like the red ending on the board (q16: Hindi/Urdu
+reh[ti] — the same "only the ending changes" rule; Turkish and Malay don't change at all → a real comparison).
+- **Set A (now):** Hindi · Urdu (one row in Roman letters — spoken the same) · Turkish · Malay. Gender shows in
+  Hindi/Urdu: Lina "soti hoon", Sami "sota hoon" — use it.
+- **Set B (owner 4 Dec: French · Spanish · Turkish, to test 2–4 weeks):** a whole week on set B, not mixed inside a
+  week and never as a second copy of a video; compare the weeks in docs/12.
+
+**Skits: Lina asks (owner 5 Dec: "lina should be the one asking sami… not my own voice for both question and
+answer").** Never let the owner's `teacher` voice ask Sami in a two-shot — it sounds like Sami talks to himself. Shape:
+Lina says her own answer (Koki's line) → Lina: «وَأَنْتَ يَا سَامِي؟» (recorded, _lina-koki-7/02) → Sami's funny
+answer last (the loop point). Koki's direct questions to Sami (ما رياضتك المفضلة يا سامي؟ …) go on her next sheet
+for skits that need them.
 
 ## Spec → files
 

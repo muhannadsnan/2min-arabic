@@ -18,9 +18,10 @@ Your Favorite Sport in Arabic? Sami's Answer | Conversation
 ## Description
 
 ```
-Ask Sami about his favorite sport. He loves football… in his own special way.
+Lina's favorite sport is swimming. Sami loves football… in his own special way.
 
-ma riyadatuk almufadala? — what's your favorite sport? — ⁧ما رياضتك المفضلة؟⁩
+riyadati almufadala asibaha — my favorite sport is swimming — ⁧رياضتي المفضلة السباحة⁩
+wa anta ya sami? — and you, Sami? — ⁧وأنت يا سامي؟⁩
 kurat alqadam — football — ⁧كرة القدم⁩
 
 Full course from zero: see the related video 👆

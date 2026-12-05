@@ -9,7 +9,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 spec, folder, want = sys.argv[1], sys.argv[2], set(sys.argv[3:])
 W = pathlib.Path.home() / "Downloads" / "to confirm" / folder; W.mkdir(parents=True, exist_ok=True)
 k = 0
-for s in json.loads(pathlib.Path(spec).read_text(encoding="utf-8"))["shorts"]:
+# posting order = slot order (slots move: on 4 Dec the skits went to Thu/Fri and kept their old numbers)
+for s in sorted(json.loads(pathlib.Path(spec).read_text(encoding="utf-8"))["shorts"], key=lambda s: s["slot"]):
     q = s["stem"].split("-")[0]
     if "Uploaded + filled by Claude" in (ROOT / "videos" / f"{s['stem']}-upload.md").read_text(encoding="utf-8"):
         continue                         # already on YouTube (e.g. Reading Challenge 1)

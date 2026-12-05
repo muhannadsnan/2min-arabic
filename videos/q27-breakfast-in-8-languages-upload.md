@@ -2,6 +2,8 @@
 
 **File to upload:** `output/q27-breakfast-in-8-languages/bread-milk-tea-in-arabic-and-9-languages.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q27-breakfast-in-8-languages.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `92QLlQnAYmw` (auto-fill, scheduled 2026-12-10 13:00 Oslo)
+> ✅ **Uploaded + filled by Claude** — video id `92QLlQnAYmw`
 
 ## Fast way (Claude fills everything)
 

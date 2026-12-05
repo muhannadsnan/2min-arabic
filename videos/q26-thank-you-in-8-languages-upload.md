@@ -2,6 +2,8 @@
 
 **File to upload:** `output/q26-thank-you-in-8-languages/thank-you-in-arabic-and-9-languages-shukriya.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q26-thank-you-in-8-languages.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `fBkSWzA09to` (auto-fill, scheduled 2026-12-10 09:00 Oslo)
+> ✅ **Uploaded + filled by Claude** — video id `fBkSWzA09to`
 
 ## Fast way (Claude fills everything)
 

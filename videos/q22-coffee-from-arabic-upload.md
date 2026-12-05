@@ -2,6 +2,8 @@
 
 **File to upload:** `output/q22-coffee-from-arabic/coffee-comes-from-arabic-1-word-in-8-languages.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q22-coffee-from-arabic.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `kyhZnEtcz7M` (auto-fill, scheduled 2026-12-06 09:00 Oslo)
+> ✅ **Uploaded + filled by Claude** — video id `kyhZnEtcz7M`
 
 ## Fast way (Claude fills everything)
 

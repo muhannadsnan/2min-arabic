@@ -81,6 +81,10 @@ for block in open(sys.argv[1], encoding="utf-8").read().strip().split("\n\n"):
 HIGH = [tuple(map(float, r.split("-"))) for a in sys.argv[3:] if a.startswith("high=") for r in a[5:].split(",") if r]
 TOP = [tuple(map(float, r.split("-"))) for a in sys.argv[3:] if a.startswith("top=") for r in a[4:].split(",") if r]
 AT = [(*map(float, r.split(":")[0].split("-")), int(r.split(":")[1])) for a in sys.argv[3:] if a.startswith("at=") for r in a[3:].split(",") if r]
+# from=t (5 Dec): no caption before t — the hook's big words cover the first ~1.5 s; a chunk that started under the hook
+# band used to stay at that height after the hook ended (or peek out of the band's soft edge, q19)
+FROM = next((float(a[5:]) for a in sys.argv[3:] if a.startswith("from=")), 0.0)
+events = [(max(a, FROM), b, p) for a, b, p in events if b > FROM + 0.25]
 with open(sys.argv[2], "w", encoding="utf-8") as f:
     f.write(HEADER)
     for a, b, p in events:

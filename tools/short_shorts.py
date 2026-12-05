@@ -7,7 +7,9 @@ boards, prompts.json and upload sheets — ready for make_audio → (talk_scenes
 Spec: {"week": "...", "shorts": [ {...}, ... ]}. Each short:
   stem, slot ("2026-12-07 13:00", Oslo), format, title, thumb [line1, line2, arabic], search "…", desc "…",
   items [[translit, meaning, arabic]], tags [...], pinned "…", existing (true = script already made: sheet only),
-  scenes [{name, img, card [ar, tr, en] | null, says [[speaker, text]], pause s | null, captions, hook {…}}],
+  scenes [{name, img, card [ar, tr, en] | null, says [[speaker, text]], pause s | null, captions, hook {…},
+          strip [[language, sentence], …] (the card in 3 more languages at the bottom; [..] = red)}],
+  cards "wide" (sentence Shorts: full-width card, Arabic the biggest line — owner 4 Dec),
   sfx [[scene, name]], band (hook band end for two-shots)
 img: {"file": path, "shift": f} · {"board": word} · {"sweep": word} · {"mark": [word, "4+5"]} · {"pair": "a|b"}
      · {"talk": bg-name} (two-shot Sami + Lina) · {"same": n}
@@ -82,6 +84,8 @@ def build_scene_images(stem, scenes, img_dir):
         e["captions"] = sc.get("captions") or ("card" if sc.get("card") else "top")
         if sc.get("hook"):
             e["hook"] = {**sc["hook"], "seconds": 1.5}
+        if sc.get("strip"):   # the card's sentence in 3 more languages, at the bottom (owner 4 Dec)
+            e["strip"] = sc["strip"]
         prompts.append(e)
     for e in prompts:   # assemble merges a "same" scene's picture options but not its label/caption heights
         if "same" in e:
@@ -197,7 +201,8 @@ def main():
         if not s.get("existing") and not a.sheets_only:
             img_dir = ROOT / "images" / s["stem"]; img_dir.mkdir(parents=True, exist_ok=True)
             script.write_text(script_text(s), encoding="utf-8")
-            prompts = [{"style": "semi"}] + ([{"sfx": s["sfx"]}] if s.get("sfx") else []) + build_scene_images(s["stem"], s["scenes"], img_dir)
+            prompts = [{"style": "semi"}] + ([{"sfx": s["sfx"]}] if s.get("sfx") else []) + \
+                ([{"cards": s["cards"]}] if s.get("cards") else []) + build_scene_images(s["stem"], s["scenes"], img_dir)
             for e in prompts:
                 if e.get("hook") and s.get("band"):
                     e["hook"]["band"] = s["band"]

@@ -2,6 +2,8 @@
 
 **File to upload:** `output/q24-book-chair-sugar/book-chair-sugar-arabic-words-in-your-language.mp4` (vertical → **Short**)
 **Thumbnail:** Upload file → `data/short-shorts/thumbs/q24-book-chair-sugar.jpg`
+> ✅ **Uploaded + filled by Claude** — video id `ArmmbRz7lZI` (auto-fill, scheduled 2026-12-09 17:00 Oslo)
+> ✅ **Uploaded + filled by Claude** — video id `ArmmbRz7lZI`
 
 ## Fast way (Claude fills everything)
 

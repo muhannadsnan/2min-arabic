@@ -18,11 +18,11 @@ Favorite Color in Arabic? Sami's Answer | Conversation
 ## Description
 
 ```
-Guess Sami's favorite color before he says it. Then Lina tells you hers.
+Guess Sami's favorite color before he says it. Lina goes first.
 
-ma lawnuk almufadal? — what's your favorite color? — ⁧ما لونك المفضل؟⁩
+lawni almufadal alakhdar — my favorite color is green — ⁧لوني المفضل الأخضر⁩
+wa anta ya sami? — and you, Sami? — ⁧وأنت يا سامي؟⁩
 alahmar — red — ⁧الأحمر⁩
-alakhdar — green — ⁧الأخضر⁩
 
 Full course from zero: see the related video 👆
 

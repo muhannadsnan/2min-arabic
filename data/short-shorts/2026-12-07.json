@@ -1111,12 +1111,17 @@
    ],
    "band": 840,
    "search": "favorite sport in arabic, football in arabic",
-   "desc": "Ask Sami about his favorite sport. He loves football… in his own special way.",
+   "desc": "Lina's favorite sport is swimming. Sami loves football… in his own special way.",
    "items": [
     [
-     "ma riyadatuk almufadala?",
-     "what's your favorite sport?",
-     "ما رياضتك المفضلة؟"
+     "riyadati almufadala assibaha",
+     "my favorite sport is swimming",
+     "رياضتي المفضلة السباحة"
+    ],
+    [
+     "wa anta ya sami?",
+     "and you, Sami?",
+     "وأنت يا سامي؟"
     ],
     [
      "kurat alqadam",
@@ -1138,20 +1143,25 @@
    "pinned": "And yours? Answer in Arabic 👇 (رياضتي المفضلة … = my favorite sport is …)",
    "sfx": [
     [
-     2,
+     3,
      "boing"
     ]
    ],
    "scenes": [
     {
-     "name": "The question",
+     "name": "Lina's sport",
      "img": {
       "talk": "cafe-terrace"
      },
+     "hook": {
+      "line1": "YOUR FAVORITE",
+      "line2": "SPORT?",
+      "arabic": "رياضة"
+     },
      "card": [
-      "ما رياضتك المفضلة؟",
-      "maa riyaaDatuk al-mufaDDala?",
-      "What's your favorite sport?"
+      "رياضتي المفضلة السباحة",
+      "riyaaDatii al-mufaDDala as-sibaaHa",
+      "My favorite sport is swimming."
      ],
      "says": [
       [
@@ -1159,15 +1169,55 @@
        "Sami loves sports, in his own special way."
       ],
       [
-       "teacher",
-       "ما رياضتك المفضلة؟"
+       "lina",
+       "رياضتي المفضلة السباحة."
       ]
      ],
-     "hook": {
-      "line1": "YOUR FAVORITE",
-      "line2": "SPORT?",
-      "arabic": "رياضة"
-     }
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Mera pasandeeda khel tairaki hai."
+      ],
+      [
+       "Turkish",
+       "En sevdiğim spor yüzme."
+      ],
+      [
+       "Malay",
+       "Sukan kegemaran saya ialah renang."
+      ]
+     ]
+    },
+    {
+     "name": "Lina asks Sami",
+     "img": {
+      "talk": "cafe-terrace"
+     },
+     "card": [
+      "وأنت يا سامي؟",
+      "wa-anta yaa saamii?",
+      "And you, Sami?"
+     ],
+     "says": [
+      [
+       "lina",
+       "وَأَنْتَ يَا سَامِي؟"
+      ]
+     ],
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Aur tum, Sami?"
+      ],
+      [
+       "Turkish",
+       "Ya sen, Sami?"
+      ],
+      [
+       "Malay",
+       "Awak pula, Sami?"
+      ]
+     ]
     },
     {
      "name": "Sami's answer",
@@ -1185,9 +1235,24 @@
        "رياضتي المفضلة؟ مشاهدة كرة القدم… على التلفاز!"
       ]
      ],
-     "pause": 1.0
+     "pause": 1.0,
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Mera pasandeeda khel? Football dekhna… TV par!"
+      ],
+      [
+       "Turkish",
+       "En sevdiğim spor mu? Futbol izlemek… TV'de!"
+      ],
+      [
+       "Malay",
+       "Sukan kegemaran saya? Tonton bola sepak… di TV!"
+      ]
+     ]
     }
-   ]
+   ],
+   "cards": "wide"
   },
   {
    "stem": "q14-secretly-arabic-01",
@@ -1466,12 +1531,17 @@
    ],
    "band": 840,
    "search": "do you sleep early or late in arabic, arabic conversation for beginners",
-   "desc": "Do you sleep early or late? Sami has a very honest answer, and Lina has the opposite one.",
+   "desc": "Do you sleep early or late? Lina sleeps early. Sami has a very honest answer.",
    "items": [
     [
      "anamu mubakiran",
      "I sleep early",
      "أنام مبكرا"
+    ],
+    [
+     "wa anta ya sami?",
+     "and you, Sami?",
+     "وأنت يا سامي؟"
     ],
     [
      "anamu muta'akhiran",
@@ -1494,20 +1564,25 @@
    "pinned": "And you? Answer in Arabic 👇 أنام مبكرا (early) or أنام متأخرا (late)?",
    "sfx": [
     [
-     2,
+     3,
      "boing"
     ]
    ],
    "scenes": [
     {
-     "name": "The question",
+     "name": "Lina's answer",
      "img": {
       "talk": "home-living"
      },
+     "hook": {
+      "line1": "EARLY",
+      "line2": "OR LATE?",
+      "arabic": "متأخرا"
+     },
      "card": [
-      "هل تنام مبكرا أم متأخرا؟",
-      "hal tanaamu mubakkiran am muta'akhkhiran?",
-      "Do you sleep early or late?"
+      "أنا؟ أنام مبكرا!",
+      "ana? anaamu mubakkiran!",
+      "Me? I sleep early!"
      ],
      "says": [
       [
@@ -1515,15 +1590,55 @@
        "Sami has a very honest answer to this question."
       ],
       [
-       "teacher",
-       "هل تنام مبكرا أم متأخرا؟"
+       "lina",
+       "أنا؟ أنام مبكرا!"
       ]
      ],
-     "hook": {
-      "line1": "EARLY",
-      "line2": "OR LATE?",
-      "arabic": "متأخرا"
-     }
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Main? Main jaldi soti hoon!"
+      ],
+      [
+       "Turkish",
+       "Ben mi? Erken yatarım!"
+      ],
+      [
+       "Malay",
+       "Saya? Saya tidur awal!"
+      ]
+     ]
+    },
+    {
+     "name": "Lina asks Sami",
+     "img": {
+      "talk": "home-living"
+     },
+     "card": [
+      "وأنت يا سامي؟",
+      "wa-anta yaa saamii?",
+      "And you, Sami?"
+     ],
+     "says": [
+      [
+       "lina",
+       "وَأَنْتَ يَا سَامِي؟"
+      ]
+     ],
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Aur tum, Sami?"
+      ],
+      [
+       "Turkish",
+       "Ya sen, Sami?"
+      ],
+      [
+       "Malay",
+       "Awak pula, Sami?"
+      ]
+     ]
     },
     {
      "name": "Sami's answer",
@@ -1540,44 +1655,25 @@
        "sami",
        "أنا؟ أنام متأخرا… وأستيقظ متأخرا!"
       ]
-     ]
-    },
-    {
-     "name": "Sami asks Lina",
-     "img": {
-      "talk": "home-living"
-     },
-     "card": [
-      "وأنتِ يا لينا؟",
-      "wa-anti yaa liinaa?",
-      "And you, Lina?"
      ],
-     "says": [
+     "pause": 1.0,
+     "strip": [
       [
-       "sami",
-       "وأنتِ يا لينا؟"
+       "Hindi · Urdu",
+       "Main? Der se sota hoon… aur der se uthta hoon!"
+      ],
+      [
+       "Turkish",
+       "Ben mi? Geç yatarım… ve geç kalkarım!"
+      ],
+      [
+       "Malay",
+       "Saya? Tidur lewat… dan bangun lewat!"
       ]
      ]
-    },
-    {
-     "name": "Lina's answer",
-     "img": {
-      "talk": "home-living"
-     },
-     "card": [
-      "أنا؟ أنام مبكرا!",
-      "ana? anaamu mubakkiran!",
-      "Me? I sleep early!"
-     ],
-     "says": [
-      [
-       "lina",
-       "أنا؟ أنام مبكرا!"
-      ]
-     ],
-     "pause": 1.0
     }
-   ]
+   ],
+   "cards": "wide"
   },
   {
    "stem": "q02-4-animals-10-seconds",
@@ -1703,6 +1799,20 @@
        "teacher",
        "أين تسكن؟"
       ]
+     ],
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Tum kahan rehte ho?"
+      ],
+      [
+       "Turkish",
+       "Nerede yaşıyorsun?"
+      ],
+      [
+       "Malay",
+       "Awak tinggal di mana?"
+      ]
      ]
     },
     {
@@ -1723,6 +1833,20 @@
        "teacher",
        "أين تسكنين؟"
       ]
+     ],
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Tum kahan reh[ti] ho?"
+      ],
+      [
+       "Turkish",
+       "Nerede yaşıyorsun?"
+      ],
+      [
+       "Malay",
+       "Awak tinggal di mana?"
+      ]
      ]
     },
     {
@@ -1738,7 +1862,8 @@
      ],
      "pause": 1.0
     }
-   ]
+   ],
+   "cards": "wide"
   },
   {
    "stem": "q17-4-opposites",
@@ -2027,22 +2152,22 @@
    ],
    "band": 840,
    "search": "favorite color in arabic, colors in arabic",
-   "desc": "Guess Sami's favorite color before he says it. Then Lina tells you hers.",
+   "desc": "Guess Sami's favorite color before he says it. Lina goes first.",
    "items": [
     [
-     "ma lawnuk almufadal?",
-     "what's your favorite color?",
-     "ما لونك المفضل؟"
+     "lawni almufadal alakhdar",
+     "my favorite color is green",
+     "لوني المفضل الأخضر"
+    ],
+    [
+     "wa anta ya sami?",
+     "and you, Sami?",
+     "وأنت يا سامي؟"
     ],
     [
      "alahmar",
      "red",
      "الأحمر"
-    ],
-    [
-     "alakhdar",
-     "green",
-     "الأخضر"
     ]
    ],
    "tags": [
@@ -2061,20 +2186,25 @@
    "pinned": "Your favorite color in Arabic? 👇 (لوني المفضل … = my favorite color is …)",
    "sfx": [
     [
-     2,
+     3,
      "boing"
     ]
    ],
    "scenes": [
     {
-     "name": "The question",
+     "name": "Lina's color",
      "img": {
       "talk": "rooftop"
      },
+     "hook": {
+      "line1": "GUESS",
+      "line2": "HIS COLOR",
+      "arabic": "لون"
+     },
      "card": [
-      "ما لونك المفضل؟",
-      "maa lawnuk al-mufaddal?",
-      "What's your favorite color?"
+      "لوني المفضل الأخضر، مثل الشجرة",
+      "lawni al-mufaddal al-akhDar, mithl ash-shajara",
+      "My favorite color is green, like a tree."
      ],
      "says": [
       [
@@ -2082,15 +2212,55 @@
        "Guess Sami's favorite color before he says it."
       ],
       [
-       "teacher",
-       "ما لونك المفضل؟"
+       "lina",
+       "لَوْنِي الْمُفَضَّلُ الْأَخْضَرُ، مِثْلَ الشَّجَرَةِ."
       ]
      ],
-     "hook": {
-      "line1": "GUESS",
-      "line2": "HIS COLOR",
-      "arabic": "لون"
-     }
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Mera pasandeeda rang hara hai, ped jaisa."
+      ],
+      [
+       "Turkish",
+       "En sevdiğim renk yeşil, ağaç gibi."
+      ],
+      [
+       "Malay",
+       "Warna kegemaran saya hijau, seperti pokok."
+      ]
+     ]
+    },
+    {
+     "name": "Lina asks Sami",
+     "img": {
+      "talk": "rooftop"
+     },
+     "card": [
+      "وأنت يا سامي؟",
+      "wa-anta yaa saamii?",
+      "And you, Sami?"
+     ],
+     "says": [
+      [
+       "lina",
+       "وَأَنْتَ يَا سَامِي؟"
+      ]
+     ],
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Aur tum, Sami?"
+      ],
+      [
+       "Turkish",
+       "Ya sen, Sami?"
+      ],
+      [
+       "Malay",
+       "Awak pula, Sami?"
+      ]
+     ]
     },
     {
      "name": "Sami's answer",
@@ -2107,44 +2277,25 @@
        "sami",
        "لوني المفضل؟ الأحمر… طبعا!"
       ]
-     ]
-    },
-    {
-     "name": "Sami asks Lina",
-     "img": {
-      "talk": "rooftop"
-     },
-     "card": [
-      "وأنتِ يا لينا، ما لونكِ المفضل؟",
-      "wa-anti yaa liinaa, maa lawnuki al-mufaddal?",
-      "And you, Lina? What's your favorite color?"
      ],
-     "says": [
+     "pause": 1.0,
+     "strip": [
       [
-       "sami",
-       "وأنتِ يا لينا، ما لونكِ المفضل؟"
+       "Hindi · Urdu",
+       "Mera pasandeeda rang? Laal… bilkul!"
+      ],
+      [
+       "Turkish",
+       "En sevdiğim renk mi? Kırmızı… tabii ki!"
+      ],
+      [
+       "Malay",
+       "Warna kegemaran saya? Merah… sudah tentu!"
       ]
      ]
-    },
-    {
-     "name": "Lina's answer",
-     "img": {
-      "talk": "rooftop"
-     },
-     "card": [
-      "لوني المفضل الأخضر، مثل الشجرة",
-      "lawni al-mufaddal al-akhDar, mithl ash-shajara",
-      "My favorite color is green, like a tree."
-     ],
-     "says": [
-      [
-       "lina",
-       "لَوْنِي الْمُفَضَّلُ الْأَخْضَرُ، مِثْلَ الشَّجَرَةِ."
-      ]
-     ],
-     "pause": 1.0
     }
-   ]
+   ],
+   "cards": "wide"
   },
   {
    "stem": "q20-favorite-animal-question",
@@ -2298,9 +2449,24 @@
        "وأنت، ما حيوانك المفضل؟"
       ]
      ],
-     "pause": 1.5
+     "pause": 1.5,
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Aur aap? Aapka pasandeeda jaanwar kaunsa hai?"
+      ],
+      [
+       "Turkish",
+       "Ya sen? En sevdiğin hayvan hangisi?"
+      ],
+      [
+       "Malay",
+       "Awak pula? Apa haiwan kegemaran awak?"
+      ]
+     ]
     }
-   ]
+   ],
+   "cards": "wide"
   },
   {
    "stem": "q21-innahu-innaha",
@@ -2374,6 +2540,20 @@
        "teacher",
        "ما هذا؟ … إنه كتاب."
       ]
+     ],
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Yeh kya hai? … Yeh kitaab hai."
+      ],
+      [
+       "Turkish",
+       "Bu ne? … Bu bir kitap."
+      ],
+      [
+       "Malay",
+       "Apa ini? … Ini buku."
+      ]
      ]
     },
     {
@@ -2396,9 +2576,24 @@
        "Coffee ends with a round letter, so it is a she word."
       ]
      ],
-     "pause": 1.0
+     "pause": 1.0,
+     "strip": [
+      [
+       "Hindi · Urdu",
+       "Yeh kya hai? … Yeh coffee hai."
+      ],
+      [
+       "Turkish",
+       "Bu ne? … Bu kahve."
+      ],
+      [
+       "Malay",
+       "Apa ini? … Ini kopi."
+      ]
+     ]
     }
-   ]
+   ],
+   "cards": "wide"
   }
  ]
 }
