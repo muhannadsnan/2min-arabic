@@ -34,7 +34,10 @@ def main():
     lines = LIST.read_text(encoding="utf-8").splitlines()
     # GitHub starts scheduled runs late or skips them (31 Oct: 5 h late) → the workflow runs several times a day and
     # only the first one posts: "# last posted: YYYY-MM-DD" (Oslo date) in the list
-    today = f"# last posted: {datetime.datetime.now(ZoneInfo('Europe/Oslo')):%Y-%m-%d}"
+    now = datetime.datetime.now(ZoneInfo('Europe/Oslo'))
+    today = f"# last posted: {now:%Y-%m-%d}"
+    if now.hour < 11 and "--force" not in sys.argv:   # 8–14 Dec: GitHub's backup runs came 13–15 h late (01:30–05:30 Oslo)
+        print(f"too early ({now:%H:%M} Oslo) — the hit posts from 11:00, main trigger 12:00"); return   # and took the day's post
     if today in lines and "--force" not in sys.argv:
         print(f"already posted today ({today[16:]})"); return
     todo = [i for i, l in enumerate(lines) if l.strip() and not l.startswith("#")]
